@@ -1,0 +1,127 @@
+{
+  "sector": "Sector 03 — Sports, Recreation & Research Infrastructure",
+  "generatedAt": "2027-01-01",
+  "note": "URLs below are official public reference links provided for architectural alignment or returned by web search. Direct binary image downloads were NOT executed in this workspace; copyrighted photos remain external references only.",
+  "references": [
+    {
+      "assetId": "IITH-OSM-1242150847",
+      "url": "https://www.archdaily.com/1039548/sports-and-cultural-complex-iit-hyderabad-iith-campus-design-team-of-the-university-of-tokyo-plus-nihon-sekkei-plus-apl-design-workshop",
+      "source": "ArchDaily",
+      "architect": "IITH Campus Design Team (University of Tokyo) + Nihon Sekkei + APL Design Workshop",
+      "angle": "Project overview & folded-plate roof details",
+      "licence": "Copyrighted reference only",
+      "status": "REFERENCED_VIA_SEARCH",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-OSM-1242150847",
+      "url": "https://www.archdaily.com/1039548/sports-and-cultural-complex-iit-hyderabad-iith-campus-design-team-of-the-university-of-tokyo-plus-nihon-sekkei-plus-apl-design-workshop/gallery",
+      "source": "ArchDaily Gallery",
+      "architect": "U. Tokyo + Nihon Sekkei + APL",
+      "angle": "Multi-angle gallery",
+      "licence": "Copyrighted reference only",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "MEDIUM"
+    },
+    {
+      "assetId": "IITH-OSM-1242150847",
+      "url": "https://www.enr.com/articles/60043-award-of-merit-sports-entertainment-indian-institute-of-technology-hyderabad-sports-and-culture-complex",
+      "source": "ENR",
+      "architect": "U. Tokyo + Nihon Sekkei + APL",
+      "angle": "Structural clear-span overview",
+      "licence": "Copyrighted reference only",
+      "status": "REFERENCED_VIA_SEARCH",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-OSM-1242150847",
+      "url": "https://sports.iith.ac.in/facilitites.html",
+      "source": "IIT Hyderabad Sports",
+      "angle": "Facility inventory",
+      "licence": "Official institutional site",
+      "status": "REFERENCED_VIA_SEARCH",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-S03-TIHAN-TRACK",
+      "url": "https://tihan.iith.ac.in/images/testtrack.jpg",
+      "source": "TiHAN IITH",
+      "angle": "Autonomous Vehicle Test Track",
+      "licence": "Official institutional photo",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-S03-TIHAN-TRACK",
+      "url": "https://tihan.iith.ac.in/images/testtrack%20(2).jpeg",
+      "source": "TiHAN IITH",
+      "angle": "Alternate Test Track angle",
+      "licence": "Official institutional photo",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-S03-TIHAN-HANGAR",
+      "url": "https://tihan.iith.ac.in/images/Hanger1.jpg",
+      "source": "TiHAN IITH",
+      "angle": "Hangar interior",
+      "licence": "Official institutional photo",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-S03-TIHAN-DRONE-PAD",
+      "url": "https://tihan.iith.ac.in/images/heavypayload.jpg",
+      "source": "TiHAN IITH",
+      "angle": "Heavy-payload UAV test",
+      "licence": "Official institutional photo",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "MEDIUM"
+    },
+    {
+      "assetId": "IITH-OSM-1110938615",
+      "url": "https://trp.iith.ac.in/TRP%20Brochure%20May%202024.pdf",
+      "source": "TRP IITH Brochure May 2024",
+      "angle": "Architectural specification & layout",
+      "licence": "Official institutional brochure",
+      "status": "REFERENCED_VIA_SEARCH",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "IITH-OSM-1110938615",
+      "url": "https://trp.iith.ac.in/gallery/index.html",
+      "source": "TRP IITH Gallery",
+      "angle": "Exterior/Interior gallery",
+      "licence": "Official institutional site",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "MEDIUM"
+    },
+    {
+      "assetId": "GEO-CAMPUS-MAP",
+      "url": "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3",
+      "source": "IITH Official Campus Map (North = RIGHT)",
+      "angle": "Top-down orientation",
+      "licence": "Official institutional PDF",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "HIGH"
+    },
+    {
+      "assetId": "GEO-MASTER-PLAN",
+      "url": "https://www.iith.ac.in/assets/files/tenders/IITHCMDCIV2025-26NIT-19.pdf#page=42",
+      "source": "IITH Master Plan Tender PDF",
+      "angle": "Master plan",
+      "licence": "Official institutional PDF",
+      "status": "URL_CATALOGUED_NOT_DOWNLOADED",
+      "confidence": "MEDIUM"
+    },
+    {
+      "assetId": "GEO-OSM",
+      "url": "https://www.openstreetmap.org/",
+      "source": "OpenStreetMap (ODbL)",
+      "angle": "Surveyed building & road vectors",
+      "licence": "ODbL",
+      "status": "EXTRACTED_LOCALLY",
+      "confidence": "HIGH"
+    }
+  ]
+}

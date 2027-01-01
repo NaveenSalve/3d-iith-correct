@@ -1,0 +1,244 @@
+{
+  "auditTitle": "IIT Hyderabad Campus360 — Sector 01 Pre-Upgrade GLB Audit",
+  "auditedFile": "IITH_Sector_01_Academic_Core.glb",
+  "backupFile": "IITH_Campus360/backups/IITH_Sector_01_Academic_Core_BACKUP.glb",
+  "auditTimestamp": "2027-01-01T11:44:53.882Z",
+  "glbHeader": {
+    "magic": "glTF",
+    "version": 2,
+    "fileSizeBytes": 2307636,
+    "fileSizeKB": 2253.6
+  },
+  "totals": {
+    "nodes": 738,
+    "meshes": 420,
+    "materials": 17,
+    "textures": 0,
+    "images": 0,
+    "totalVertices": 61564,
+    "totalTriangles": 30836
+  },
+  "materialsList": [
+    "PlazaGranite",
+    "GlassCurtainWall",
+    "ConcreteLight",
+    "GlassInteriorGlow",
+    "ConcreteWhiteCCBA",
+    "ConcreteDark",
+    "DarkAnodizedMetal",
+    "BrushedSteel",
+    "ReflectingPoolWater",
+    "DryStoneDeccan",
+    "GlassSkylight",
+    "TerracottaFins",
+    "TimberDeck",
+    "CourtyardLawn",
+    "ConcreteCurb",
+    "ResearchBlockoutNeutral",
+    "WindowNeutralBlockout"
+  ],
+  "buildingAudit": [
+    {
+      "nodeName": "IITH_AC_001_AdminBlock",
+      "buildingId": "IITH-AC-001",
+      "osmWayId": 1249792332,
+      "status": "PARTIALLY_VERIFIED",
+      "translationLocalM": [
+        0,
+        0,
+        0
+      ],
+      "bboxDimensionsM": {
+        "widthM": 58.18,
+        "depthM": 58.69,
+        "heightM": 14.7
+      },
+      "meshCount": 108,
+      "vertexCount": 4620,
+      "triangleCount": 1972,
+      "namedSubGroupsSample": [
+        "IITH_AC_001_AdminBlock",
+        "Admin_GranitePlinth",
+        "Admin_GroundGlassCore",
+        "Admin_Slab_L2",
+        "Admin_Glazing_L2",
+        "Admin_Slab_L3",
+        "Admin_Glazing_L3",
+        "Admin_Slab_L4",
+        "Admin_Glazing_L4",
+        "Admin_RoofCap",
+        "Admin_RoofParapet",
+        "Admin_HallOfFameCanopy"
+      ],
+      "identifiedDeficiencies": [
+        "Refine entrance portal glazing & soffit",
+        "Add parapet coping & vertical reveal joints",
+        "Add handrails & approach planters"
+      ]
+    },
+    {
+      "nodeName": "IITH_AC_002_KnowledgeResourceCentre",
+      "buildingId": "IITH-AC-002",
+      "osmWayId": 1249792333,
+      "status": "VERIFIED",
+      "translationLocalM": [
+        0,
+        0,
+        0
+      ],
+      "bboxDimensionsM": {
+        "widthM": 61.55,
+        "depthM": 61.22,
+        "heightM": 19.1
+      },
+      "meshCount": 195,
+      "vertexCount": 13872,
+      "triangleCount": 9316,
+      "namedSubGroupsSample": [
+        "IITH_AC_002_KnowledgeResourceCentre",
+        "KRC_GranitePlinth",
+        "KRC_GroundLobbyGlass",
+        "KRC_ParabolicArch_S0_B0",
+        "KRC_ParabolicArch_S0_B1",
+        "KRC_ParabolicArch_S0_B2",
+        "KRC_ParabolicArch_S0_B3",
+        "KRC_ParabolicArch_S0_B4",
+        "KRC_ParabolicArch_S0_B5",
+        "KRC_ParabolicArch_S0_B6",
+        "KRC_ParabolicArch_S1_B0",
+        "KRC_ParabolicArch_S1_B1"
+      ],
+      "identifiedDeficiencies": [
+        "Add angled upper-facade vertical shading fins",
+        "Add rooftop PV solar panels per IITH Brochure 2026",
+        "Add finer glass mullion segmentation & Japanese garden courtyard",
+        "Refine arch voussoir trim & ramp handrails"
+      ]
+    },
+    {
+      "nodeName": "IITH_AC_003_LectureHallComplex",
+      "buildingId": "IITH-AC-003",
+      "osmWayId": 1249792334,
+      "status": "VERIFIED",
+      "translationLocalM": [
+        0,
+        0,
+        0
+      ],
+      "bboxDimensionsM": {
+        "widthM": 191.33,
+        "depthM": 76.32,
+        "heightM": 11.4
+      },
+      "meshCount": 237,
+      "vertexCount": 36916,
+      "triangleCount": 16884,
+      "namedSubGroupsSample": [
+        "IITH_AC_003_LectureHallComplex",
+        "LHC_CurvedPlinth",
+        "LHC_CentralSpineCanopy",
+        "LHC_Auditorium_01",
+        "LHC_Auditorium_02",
+        "LHC_Auditorium_03",
+        "LHC_Auditorium_04",
+        "LHC_Auditorium_05",
+        "LHC_Auditorium_06",
+        "LHC_Auditorium_07",
+        "LHC_Auditorium_08",
+        "LHC_Auditorium_09"
+      ],
+      "identifiedDeficiencies": [
+        "Add finer curved facade banding & entrance portals per pod",
+        "Add safety handrails on central spine bridges/ramps",
+        "Refine east gateway arrival steps & curved plaza paving"
+      ]
+    },
+    {
+      "nodeName": "IITH_AC_004_DepartmentOfDesign",
+      "buildingId": "IITH-AC-004",
+      "osmWayId": 1252801129,
+      "status": "PARTIALLY_VERIFIED",
+      "translationLocalM": [
+        0,
+        0,
+        0
+      ],
+      "bboxDimensionsM": {
+        "widthM": 95.35,
+        "depthM": 50.84,
+        "heightM": 14.7
+      },
+      "meshCount": 160,
+      "vertexCount": 4692,
+      "triangleCount": 2168,
+      "namedSubGroupsSample": [
+        "IITH_AC_004_DepartmentOfDesign",
+        "DoD_PlinthTerrace",
+        "DoD_FloorSlab_L1",
+        "DoD_StudioGlazing_L1",
+        "DoD_FloorSlab_L2",
+        "DoD_StudioGlazing_L2",
+        "DoD_FloorSlab_L3",
+        "DoD_StudioGlazing_L3",
+        "DoD_FloorSlab_L4",
+        "DoD_StudioGlazing_L4",
+        "DoD_CourtyardTerraceDeck",
+        "DoD_SculpturalExteriorStair"
+      ],
+      "identifiedDeficiencies": [
+        "Add horizontal slab drip trims & studio entry doors",
+        "Add terrace deck & sculptural stair safety railings",
+        "Add rooftop solar array & skylight mullions"
+      ]
+    },
+    {
+      "nodeName": "IITH_AC_005_ResearchCentre_PENDING",
+      "buildingId": "IITH-AC-005",
+      "osmWayId": 1110938613,
+      "status": "PENDING_VERIFICATION",
+      "translationLocalM": [
+        0,
+        0,
+        0
+      ],
+      "bboxDimensionsM": {
+        "widthM": 54.31,
+        "depthM": 72,
+        "heightM": 18
+      },
+      "meshCount": 14,
+      "vertexCount": 1464,
+      "triangleCount": 496,
+      "namedSubGroupsSample": [
+        "IITH_AC_005_ResearchCentre_PENDING",
+        "ResCtr_NeutralPlinth",
+        "ResCtr_Spandrel_L1",
+        "ResCtr_SchematicGlazing_L1",
+        "ResCtr_Spandrel_L2",
+        "ResCtr_SchematicGlazing_L2",
+        "ResCtr_Spandrel_L3",
+        "ResCtr_SchematicGlazing_L3",
+        "ResCtr_Spandrel_L4",
+        "ResCtr_SchematicGlazing_L4",
+        "ResCtr_Spandrel_L5",
+        "ResCtr_SchematicGlazing_L5"
+      ],
+      "identifiedDeficiencies": [
+        "Verify official RCC (Research Centers Complex) identity via Road to RCC (way/1215695221)",
+        "Add restrained modular lab structural framing while keeping facade PENDING_VERIFICATION"
+      ]
+    }
+  ],
+  "geometryHealthChecks": {
+    "floatingGeometryDetected": false,
+    "missingTexturesNote": "Previous headless GLB export ran without DOM Canvas, so procedural textures were omitted (solid PBR values only). Upgraded GLB pipeline preserves full PBR color/roughness/metalness and adds embedded procedural PNG textures where supported.",
+    "missingEnvironmentExports": [
+      "environment/roads.glb (not exported separately before)",
+      "environment/pathways.glb (not exported separately before)",
+      "environment/landscaping.glb (not exported separately before)",
+      "environment/infrastructure.glb (not exported separately before)"
+    ],
+    "clippedOsmRoadCount": 25,
+    "osmPoiCount": 9
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "sector": "Sector 02 — Residential & Hostel Zone",
+  "project": "IIT Hyderabad Campus360",
+  "generatedAt": "2027-01-01T12:18:56.354Z",
+  "note": "Metadata-only reference manifest. Copyrighted architectural photographs are NOT redistributed in this repository; follow source URLs for original viewing.",
+  "inventoryDiscrepancy": "HCU homepage states \"23 hostel blocks (16 boys and 6 girls)\" (arithmetic sum 16+6=22, not 23). Detailed list has 8 girls entries + 16 boys entries with KAPILA in both (23 unique names / 24 list entries).",
+  "references": [
+    {
+      "id": "REF-S02-01",
+      "folder": "new-hostels",
+      "subject": "GMP Student Housing (Leaf-and-Branch 10F Hostels)",
+      "url": "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1",
+      "credit": "The Plan / gmp Architekten",
+      "angle": "Exterior elevation, aerial cluster, facade louver detail",
+      "license": "Reference link only (external copyright)",
+      "verifiedFeatures": [
+        "White plastered curved leaf shells",
+        "Rust-red 45-degree precast concrete vertical louvers",
+        "Permeable ground-floor stilts/arcades",
+        "Shaded landscaped courtyards"
+      ]
+    },
+    {
+      "id": "REF-S02-02",
+      "folder": "new-hostels",
+      "subject": "IIT Hyderabad Hostel Buildings Architectural Case Study",
+      "url": "https://www.re-thinkingthefuture.com/designing-for-typologies/a9616-iit-hyderabad-hostel-buildings/",
+      "credit": "Re-Thinking The Future (RTF)",
+      "angle": "Facade rhythm, corridor plan, sun-shading louvers",
+      "license": "Reference link only (external copyright)",
+      "verifiedFeatures": [
+        "Hyderabad red-soil precast louver materiality",
+        "Variable louver spacing for bedrooms vs desks",
+        "Branch-connected courtyard planning"
+      ]
+    },
+    {
+      "id": "REF-S02-03",
+      "folder": "new-hostels",
+      "subject": "Shapoorji Pallonji IITH Hostel Construction Update (2024)",
+      "url": "https://www.shapoorjipallonji.com/",
+      "credit": "Shapoorji Pallonji Engineering & Construction",
+      "angle": "Aerial construction & exterior progress",
+      "date": "2024",
+      "license": "Reference link only (external copyright)",
+      "verifiedFeatures": [
+        "10-storey precast/plaster New Hostel blocks"
+      ]
+    },
+    {
+      "id": "REF-S02-04",
+      "folder": "old-hostels",
+      "subject": "Official HCU Hostel Directory & Facilities",
+      "url": "https://hostel.iith.ac.in/",
+      "credit": "Hostel Coordinating Unit, IIT Hyderabad",
+      "angle": "Official inventory, block allocations, dining & amenities",
+      "license": "Public institutional reference",
+      "verifiedFeatures": [
+        "Aryabhatta, Bhaskara, Kautilya, Varahamihira, Maitreyi, Gargi, Kapila roster",
+        "HCU 23/22/24 inventory discrepancy noted"
+      ]
+    },
+    {
+      "id": "REF-S02-05",
+      "folder": "old-hostels",
+      "subject": "Official HCU Hostel Gallery & Radiant Cooling Blocks",
+      "url": "https://hostel.iith.ac.in/gallery/",
+      "credit": "Hostel Coordinating Unit, IIT Hyderabad",
+      "angle": "Exterior courtyard & classic 6F block elevations",
+      "license": "Public institutional reference",
+      "verifiedFeatures": [
+        "6-storey classic orthogonal exposed-concrete massing",
+        "Continuous horizontal floor-slab sun-breakers"
+      ]
+    },
+    {
+      "id": "REF-S02-06",
+      "folder": "old-girls-hostels",
+      "subject": "Maitreyi (Block I) & Gargi (Block J) Curved 6F Hostels",
+      "url": "https://www.openstreetmap.org/way/742763426",
+      "credit": "OpenStreetMap contributors (ODbL)",
+      "angle": "Surveyed vector footprints (28 vertices)",
+      "license": "ODbL 1.0",
+      "verifiedFeatures": [
+        "Curved 6F footprints south of Hostel Circle",
+        "Block I Maitreyi & Block J Gargi positions"
+      ]
+    },
+    {
+      "id": "REF-S02-07",
+      "folder": "additional-hostels",
+      "subject": "Kapila Block & East Ramanuja OSM Footprints",
+      "url": "https://www.openstreetmap.org/way/1021365360",
+      "credit": "OpenStreetMap contributors (ODbL)",
+      "angle": "Surveyed compound polygon",
+      "license": "ODbL 1.0",
+      "verifiedFeatures": [
+        "Kapila compound polygon (PARTIALLY_VERIFIED)",
+        "Duplicate east Ramanuja box (PENDING_VERIFICATION)"
+      ]
+    },
+    {
+      "id": "REF-S02-08",
+      "folder": "mess-a",
+      "subject": "Old Hostel Mess (Mess A) — OSM way/742763407",
+      "url": "https://www.openstreetmap.org/way/742763407",
+      "credit": "OpenStreetMap contributors (ODbL)",
+      "angle": "Vector plan (74x43m)",
+      "license": "ODbL 1.0",
+      "verifiedFeatures": [
+        "2F dining hall north of Old Hostels"
+      ]
+    },
+    {
+      "id": "REF-S02-09",
+      "folder": "mess-b",
+      "subject": "New Hostel Mess (Mess B) — OSM way/1214028278",
+      "url": "https://www.openstreetmap.org/way/1214028278",
+      "credit": "OpenStreetMap contributors (ODbL)",
+      "angle": "Vector plan (68x35m)",
+      "license": "ODbL 1.0",
+      "verifiedFeatures": [
+        "2F dining hall south of New Hostels"
+      ]
+    },
+    {
+      "id": "REF-S02-10",
+      "folder": "hcu-pavilion",
+      "subject": "HCU Office Contact & Pavilion Block Location",
+      "url": "https://hostel.iith.ac.in/contact-us/",
+      "credit": "Hostel Coordinating Unit, IIT Hyderabad",
+      "angle": "Institutional directory reference",
+      "license": "Public institutional reference",
+      "verifiedFeatures": [
+        "HCU anchored near Kautilya Block (Block E) courtyard"
+      ]
+    },
+    {
+      "id": "REF-S02-11",
+      "folder": "hostel-circle",
+      "subject": "Hostel Circle Bus Stop — OSM node/11728400508",
+      "url": "https://www.openstreetmap.org/node/11728400508",
+      "credit": "OpenStreetMap contributors (ODbL)",
+      "angle": "Surveyed transit node",
+      "license": "ODbL 1.0",
+      "verifiedFeatures": [
+        "shelter=yes, lit=yes, bench=yes, bin=yes"
+      ]
+    },
+    {
+      "id": "REF-S02-12",
+      "folder": "wet-canteen",
+      "subject": "Wet Canteen Facility Reference",
+      "url": "https://hostel.iith.ac.in/facilities/",
+      "credit": "Hostel Coordinating Unit, IIT Hyderabad",
+      "angle": "Facility listing (schematic kiosk)",
+      "license": "Public institutional reference",
+      "verifiedFeatures": [
+        "Flagged PENDING_VERIFICATION for exact footprint"
+      ]
+    },
+    {
+      "id": "REF-S02-13",
+      "folder": "nescafe",
+      "subject": "NESCAFÉ Outlet Near Hostel Circle",
+      "url": "https://hostel.iith.ac.in/facilities/",
+      "credit": "Hostel Coordinating Unit, IIT Hyderabad",
+      "angle": "Facility listing (schematic kiosk)",
+      "license": "Public institutional reference",
+      "verifiedFeatures": [
+        "Flagged PENDING_VERIFICATION for exact footprint"
+      ]
+    }
+  ]
+}

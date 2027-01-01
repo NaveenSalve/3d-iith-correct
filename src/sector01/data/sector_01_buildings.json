@@ -1,0 +1,744 @@
+{
+  "metadata": {
+    "sector": "Sector 01 — Central Academic Core",
+    "institute": "Indian Institute of Technology Hyderabad (IITH), Kandi, Sangareddy, Telangana 502284",
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "coordinateSystem": "Local ENU tangent plane (+X East, +Y Up, +Z South / North = -Z)",
+    "gisSource": "OpenStreetMap live Overpass API extract (© OpenStreetMap contributors, ODbL 1.0)",
+    "bounds": {
+      "minX": -216.9,
+      "maxX": 151.5,
+      "minZ": -320.4,
+      "maxZ": 143.1,
+      "centerX": -32.7,
+      "centerZ": -88.65,
+      "widthM": 368.4,
+      "depthM": 463.5
+    },
+    "generatedAt": "2027-01-01T11:32:49.978Z",
+    "missingInputFiles": [
+      "IITH_Campus360_Buildings.glb (not present in workspace)",
+      "IITH_Campus360_First_Asset_Collection.zip (not present in workspace)"
+    ],
+    "verificationCounts": {
+      "VERIFIED": 2,
+      "PARTIALLY_VERIFIED": 2,
+      "PENDING_VERIFICATION": 1
+    }
+  },
+  "buildings": [
+    {
+      "id": "IITH-AC-001",
+      "osmBuildingId": "IITH-OSM-1249792332",
+      "osmWayId": 1249792332,
+      "slug": "admin-block",
+      "glbFile": "admin_block.glb",
+      "name": "Admin Block / Hall of Fame",
+      "osmName": "Administrative Block",
+      "shortName": "Admin Block",
+      "sector": "Sector 01 — Central Academic Core",
+      "status": "PARTIALLY_VERIFIED",
+      "footprintStatus": "VERIFIED",
+      "facadeStatus": "PARTIALLY_VERIFIED",
+      "architect": "Not independently confirmed in accessible public records",
+      "coordinates": {
+        "lat": 17.591579,
+        "lon": 78.124546,
+        "originRef": {
+          "lat": 17.5922973,
+          "lon": 78.1237173
+        }
+      },
+      "position": {
+        "x": 87.98,
+        "y": 0,
+        "z": 79.49
+      },
+      "bbox": {
+        "minX": 58.36,
+        "maxX": 116.54,
+        "minZ": 49.41,
+        "maxZ": 108.1,
+        "widthM": 58.18,
+        "depthM": 58.69
+      },
+      "footprintAreaSqM": 1724.2,
+      "publishedBuiltUpSqM": null,
+      "floors": 4,
+      "floorsPublished": "G+3 (estimated from OSM shadow/height; unconfirmed)",
+      "heightM": 14.7,
+      "heightSource": "Estimated 14.7 m (4 levels) in OSM processing",
+      "polygon": [
+        {
+          "x": 88.3,
+          "z": 50.25
+        },
+        {
+          "x": 78.6,
+          "z": 66.18
+        },
+        {
+          "x": 58.36,
+          "z": 65.33
+        },
+        {
+          "x": 60.04,
+          "z": 80.43
+        },
+        {
+          "x": 74.8,
+          "z": 86.3
+        },
+        {
+          "x": 76.49,
+          "z": 108.1
+        },
+        {
+          "x": 89.14,
+          "z": 107.68
+        },
+        {
+          "x": 95.05,
+          "z": 93
+        },
+        {
+          "x": 116.54,
+          "z": 91.33
+        },
+        {
+          "x": 116.13,
+          "z": 80.43
+        },
+        {
+          "x": 103.47,
+          "z": 75.4
+        },
+        {
+          "x": 98.83,
+          "z": 49.41
+        }
+      ],
+      "keyFeatures": [
+        "Cross-shaped / multi-wing 12-vertex OSM footprint (~58.2 m x 58.7 m, 1,724.2 sq.m ground area)",
+        "Fair-faced concrete & light masonry modern wings (stylistic consistency with central academic zone)",
+        "Cantilevered main entrance portal and shaded colonnade facing northern KRC plaza",
+        "Recessed horizontal ribbon glazing with vertical concrete fins/mullions",
+        "Terraced entrance forecourt connecting toward the informal bollard seating node (OSM 11795842629)",
+        "Flat roof parapet with solar/HVAC screen enclosures"
+      ],
+      "unresolvedNotes": [
+        "Some public photo galleries conflate Hall of Fame views with adjacent LHC/central tour viewpoints.",
+        "Exact rear elevation fenestration and interior floor count require on-site or official elevation drawings.",
+        "Relative position check: Located ~78 m S of KRC and ~110 m E of DoD (differs from briefing note stating SW of DoD)."
+      ],
+      "officialSources": [
+        "https://www.iith.ac.in/visit/",
+        "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3",
+        "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+        "https://www.openstreetmap.org/way/1249792332"
+      ],
+      "entranceNodeId": "ENT-IITH-OSM-1249792332"
+    },
+    {
+      "id": "IITH-AC-002",
+      "osmBuildingId": "IITH-OSM-1249792333",
+      "osmWayId": 1249792333,
+      "slug": "krc",
+      "glbFile": "krc.glb",
+      "name": "Knowledge Resource Centre (KRC)",
+      "osmName": "Knowledge Research Centre",
+      "shortName": "KRC",
+      "sector": "Sector 01 — Central Academic Core",
+      "status": "VERIFIED",
+      "footprintStatus": "VERIFIED",
+      "facadeStatus": "VERIFIED",
+      "architect": "Published in IITH Official Brochure 2026 / GRIHA-4 building records",
+      "coordinates": {
+        "lat": 17.592282,
+        "lon": 78.124483,
+        "originRef": {
+          "lat": 17.5922973,
+          "lon": 78.1237173
+        }
+      },
+      "position": {
+        "x": 81.23,
+        "y": 0,
+        "z": 1.71
+      },
+      "bbox": {
+        "minX": 49.93,
+        "maxX": 111.48,
+        "minZ": -28.58,
+        "maxZ": 32.64,
+        "widthM": 61.55,
+        "depthM": 61.22
+      },
+      "footprintAreaSqM": 3565.3,
+      "publishedBuiltUpSqM": 9325.61,
+      "floors": 4,
+      "floorsPublished": "G+3 (4 storeys; relocated March 27, 2024)",
+      "heightM": 19.1,
+      "heightSource": "19.1 m scaled to G+3 + hyperbolic paraboloid shell crown (~22 m peak)",
+      "polygon": [
+        {
+          "x": 49.93,
+          "z": -28.16
+        },
+        {
+          "x": 53.3,
+          "z": 32.64
+        },
+        {
+          "x": 110.22,
+          "z": 30.96
+        },
+        {
+          "x": 111.48,
+          "z": -28.58
+        }
+      ],
+      "keyFeatures": [
+        "Square ~61.55 m x 61.22 m OSM footprint (3,565.3 sq.m plinth; 9,325.61 sq.m published built-up)",
+        "Ground-floor fair-faced exposed concrete structural & parabolic arches of varied widths/heights",
+        "Dry-stone masonry cladding wrapping the lower podium up to ~11 m",
+        "Recessed double-glazed curtain-wall upper facade with dark anodized aluminum mullions",
+        "Central square atrium/skylight framed by 4 hyperbolic paraboloid (hypar) concrete shell roofs",
+        "External grand entrance stairways, accessible ramps, and central courtyard landscape",
+        "Adjacent KRC Food Court node mapped at OSM 11813562072"
+      ],
+      "unresolvedNotes": [
+        "Exact arch span ratios and stone bond coursing are modeled to match documented architectural photos and brochure descriptions rather than CAD drawings.",
+        "Relative position check: Located ~78 m N of Admin Block and ~162 m E of LHC (differs from briefing note stating SE of Admin)."
+      ],
+      "officialSources": [
+        "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+        "https://library.iith.ac.in/",
+        "https://www.iith.ac.in/visit/",
+        "https://www.openstreetmap.org/way/1249792333"
+      ],
+      "entranceNodeId": "ENT-IITH-OSM-1249792333"
+    },
+    {
+      "id": "IITH-AC-003",
+      "osmBuildingId": "IITH-OSM-1249792334",
+      "osmWayId": 1249792334,
+      "slug": "lecture-hall-complex",
+      "glbFile": "lecture_hall_complex.glb",
+      "name": "Lecture Hall Complex (LHC)",
+      "osmName": "Lecture Hall Complex",
+      "shortName": "LHC",
+      "sector": "Sector 01 — Central Academic Core",
+      "status": "VERIFIED",
+      "footprintStatus": "VERIFIED",
+      "facadeStatus": "VERIFIED",
+      "architect": "CCBA Designs (Prof. Christopher Charles Benninger)",
+      "coordinates": {
+        "lat": 17.592549,
+        "lon": 78.122985,
+        "originRef": {
+          "lat": 17.5922973,
+          "lon": 78.1237173
+        }
+      },
+      "position": {
+        "x": -77.71,
+        "y": 0,
+        "z": -27.81
+      },
+      "bbox": {
+        "minX": -181.89,
+        "maxX": 9.44,
+        "minZ": -65.94,
+        "maxZ": 10.38,
+        "widthM": 191.33,
+        "depthM": 76.32
+      },
+      "footprintAreaSqM": 8308.6,
+      "publishedBuiltUpSqM": 15763,
+      "floors": 3,
+      "floorsPublished": "Two-level central spine / 15 auditoria across 12,050 sq.m site",
+      "heightM": 11.4,
+      "heightSource": "11.4 m base auditorium datum with sweeping roof spines up to ~14.5 m",
+      "polygon": [
+        {
+          "x": -177.77,
+          "z": -54.99
+        },
+        {
+          "x": -181.89,
+          "z": -37.23
+        },
+        {
+          "x": -172.92,
+          "z": -26.28
+        },
+        {
+          "x": -160.09,
+          "z": -20.21
+        },
+        {
+          "x": -144.92,
+          "z": -17.11
+        },
+        {
+          "x": -134.87,
+          "z": -25.9
+        },
+        {
+          "x": -128.44,
+          "z": -36.11
+        },
+        {
+          "x": -120.43,
+          "z": -34.44
+        },
+        {
+          "x": -125.12,
+          "z": -17.7
+        },
+        {
+          "x": -122.63,
+          "z": -3.1
+        },
+        {
+          "x": -109.89,
+          "z": 2.45
+        },
+        {
+          "x": -91.11,
+          "z": 4.19
+        },
+        {
+          "x": -79.73,
+          "z": -11.05
+        },
+        {
+          "x": -74.05,
+          "z": -23.96
+        },
+        {
+          "x": -63.92,
+          "z": -20.19
+        },
+        {
+          "x": -71.12,
+          "z": -6.32
+        },
+        {
+          "x": -62.94,
+          "z": 8.68
+        },
+        {
+          "x": -44.88,
+          "z": 10.38
+        },
+        {
+          "x": -25.66,
+          "z": 7.32
+        },
+        {
+          "x": -18.39,
+          "z": -5.93
+        },
+        {
+          "x": 9.43,
+          "z": -5.91
+        },
+        {
+          "x": 9.44,
+          "z": -15.15
+        },
+        {
+          "x": 0.04,
+          "z": -18.38
+        },
+        {
+          "x": 6.58,
+          "z": -28.98
+        },
+        {
+          "x": 2.57,
+          "z": -41.11
+        },
+        {
+          "x": -7.71,
+          "z": -52.35
+        },
+        {
+          "x": -19.36,
+          "z": -56.21
+        },
+        {
+          "x": -29.86,
+          "z": -53.29
+        },
+        {
+          "x": -40.05,
+          "z": -42.9
+        },
+        {
+          "x": -46.19,
+          "z": -31.75
+        },
+        {
+          "x": -57.61,
+          "z": -37.76
+        },
+        {
+          "x": -61.62,
+          "z": -55.1
+        },
+        {
+          "x": -71.93,
+          "z": -59.18
+        },
+        {
+          "x": -84.68,
+          "z": -60.18
+        },
+        {
+          "x": -95.73,
+          "z": -52.69
+        },
+        {
+          "x": -103.57,
+          "z": -44.5
+        },
+        {
+          "x": -174.42,
+          "z": -65.94
+        }
+      ],
+      "keyFeatures": [
+        "Exact 37-vertex curved OSM footprint (~191.3 m x 76.3 m, 8,308.6 sq.m footprint)",
+        "15 auditorium drum/pod volumes arranged along flanking north & south arcs",
+        "Two-level ~29 ft (~8.84 m) open-air central pedestrian street/spine running E-W",
+        "Sweeping white fair-faced curved RC shear walls and undulating curved roof spines",
+        "Fluid pedestrian ramps and sculptural inter-level staircases crossing the spine",
+        "Clerestory skylights integrated along auditorium roof ridges for natural daylight",
+        "Shaded ground colonnade piers and open threshold plazas facing DoD and KRC"
+      ],
+      "unresolvedNotes": [
+        "OSM polygon envelopes both wings and central spine bridge zones; curved internal canyon carved programmatically to reflect published ArchDaily/CCBA plans.",
+        "Relative position check: Located ~112 m NNW of DoD and ~162 m W of KRC (differs from briefing note stating E of DoD)."
+      ],
+      "officialSources": [
+        "https://www.ccba.in/project/indian-institute-of-technology-%28iit%29",
+        "https://www.archdaily.com/1027596/lecture-hall-complex-iit-hyderabad-ccba-designs",
+        "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+        "https://www.openstreetmap.org/way/1249792334"
+      ],
+      "entranceNodeId": "ENT-IITH-OSM-1249792334"
+    },
+    {
+      "id": "IITH-AC-004",
+      "osmBuildingId": "IITH-OSM-1252801129",
+      "osmWayId": 1252801129,
+      "slug": "department-of-design",
+      "glbFile": "department_of_design.glb",
+      "name": "Department of Design (DoD)",
+      "osmName": "Department of Design",
+      "shortName": "Design Dept.",
+      "sector": "Sector 01 — Central Academic Core",
+      "status": "PARTIALLY_VERIFIED",
+      "footprintStatus": "VERIFIED",
+      "facadeStatus": "PARTIALLY_VERIFIED",
+      "architect": "Indo-Japanese master-plan architectural language",
+      "coordinates": {
+        "lat": 17.591676,
+        "lon": 78.123515,
+        "originRef": {
+          "lat": 17.5922973,
+          "lon": 78.1237173
+        }
+      },
+      "position": {
+        "x": -21.45,
+        "y": 0,
+        "z": 68.78
+      },
+      "bbox": {
+        "minX": -76.62,
+        "maxX": 18.73,
+        "minZ": 48.36,
+        "maxZ": 99.2,
+        "widthM": 95.35,
+        "depthM": 50.84
+      },
+      "footprintAreaSqM": 4104.5,
+      "publishedBuiltUpSqM": null,
+      "floors": 4,
+      "floorsPublished": "4 storeys (verified via OSM tag building:levels=4)",
+      "heightM": 14.7,
+      "heightSource": "14.7 m (4 levels, OSM building:levels=4)",
+      "polygon": [
+        {
+          "x": -76.62,
+          "z": 52.06
+        },
+        {
+          "x": -75.83,
+          "z": 99.2
+        },
+        {
+          "x": 18.46,
+          "z": 95.76
+        },
+        {
+          "x": 18.73,
+          "z": 69.81
+        },
+        {
+          "x": 7.54,
+          "z": 58.15
+        },
+        {
+          "x": -20.69,
+          "z": 58.15
+        },
+        {
+          "x": -21.75,
+          "z": 48.36
+        }
+      ],
+      "keyFeatures": [
+        "Exact 7-vertex stepped L-plan OSM footprint (~95.4 m x 50.8 m, 4,104.5 sq.m ground area)",
+        "Clean Indo-Japanese concrete-and-glass tectonic composition with deep horizontal overhangs",
+        "Double-height north-light studio glazing bands with rhythmic vertical sunshade fins",
+        "Recessed open-air courtyard terrace and stepped outdoor collaboration decks",
+        "External sculptural open walkway staircase connecting upper design studios",
+        "Roofline north-light sawtooth/clerestory studio monitors & shaded skylight frames"
+      ],
+      "unresolvedNotes": [
+        "Specific south and west rear elevations lack complete publicly indexed elevation photographs.",
+        "Exact interior studio partitions and roof skylight angles are inferred from exterior architectural cues."
+      ],
+      "officialSources": [
+        "https://design.iith.ac.in/about/facilities/",
+        "https://code.design.iith.ac.in/about",
+        "https://www.openstreetmap.org/way/1252801129"
+      ],
+      "entranceNodeId": "ENT-IITH-OSM-1252801129"
+    },
+    {
+      "id": "IITH-AC-005",
+      "osmBuildingId": "IITH-OSM-1110938613",
+      "osmWayId": 1110938613,
+      "slug": "research-centre",
+      "glbFile": "research_centre.glb",
+      "name": "Research Centre / Research Complex",
+      "osmName": "Research Complex",
+      "shortName": "Research Centre",
+      "sector": "Sector 01 — Central Academic Core",
+      "status": "PENDING_VERIFICATION",
+      "footprintStatus": "VERIFIED",
+      "facadeStatus": "PENDING_VERIFICATION",
+      "architect": "Not verified from accessible public elevation sources",
+      "coordinates": {
+        "lat": 17.594561,
+        "lon": 78.124263,
+        "originRef": {
+          "lat": 17.5922973,
+          "lon": 78.1237173
+        }
+      },
+      "position": {
+        "x": 57.94,
+        "y": 0,
+        "z": -250.51
+      },
+      "bbox": {
+        "minX": 29.12,
+        "maxX": 83.43,
+        "minZ": -285.4,
+        "maxZ": -213.4,
+        "widthM": 54.31,
+        "depthM": 72
+      },
+      "footprintAreaSqM": 3103.6,
+      "publishedBuiltUpSqM": null,
+      "floors": 5,
+      "floorsPublished": "Estimated 5 storeys (unconfirmed)",
+      "heightM": 18,
+      "heightSource": "18.0 m estimated blockout height (pending elevation survey)",
+      "polygon": [
+        {
+          "x": 54.53,
+          "z": -285.4
+        },
+        {
+          "x": 38.17,
+          "z": -281.24
+        },
+        {
+          "x": 29.12,
+          "z": -257.01
+        },
+        {
+          "x": 32.25,
+          "z": -234.17
+        },
+        {
+          "x": 43.39,
+          "z": -215.13
+        },
+        {
+          "x": 66.36,
+          "z": -213.4
+        },
+        {
+          "x": 77.16,
+          "z": -225.86
+        },
+        {
+          "x": 81.34,
+          "z": -245.24
+        },
+        {
+          "x": 83.43,
+          "z": -264.28
+        },
+        {
+          "x": 73.67,
+          "z": -283.32
+        }
+      ],
+      "keyFeatures": [
+        "Exact 10-vertex faceted/elongated OSM footprint (~54.3 m x 72.0 m, 3,103.6 sq.m ground area)",
+        "Restrained neutral institutional architectural blockout preserving exact GIS massing",
+        "Schematic curtain-wall/ribbon window bands marked explicitly as PENDING_VERIFICATION",
+        "Shaded ground entry apron and schematic rooftop mechanical screen"
+      ],
+      "unresolvedNotes": [
+        "Insufficient verified multi-angle exterior photographs indexed for exact Research Complex facade geometry.",
+        "No architectural fabrication invented beyond clean neutral massing over the real OSM polygon.",
+        "Relative position check: Located ~253 m N of KRC (separated by Dept. of Math/Physics/LA OSM way/1270800308), not immediately east of KRC."
+      ],
+      "officialSources": [
+        "https://www.openstreetmap.org/way/1110938613",
+        "https://www.iith.ac.in/visit/"
+      ],
+      "entranceNodeId": "ENT-IITH-OSM-1110938613"
+    }
+  ],
+  "pairwiseDistances": [
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-002",
+      "toName": "KRC",
+      "distanceM": 78.1,
+      "bearingDeg": 355,
+      "compassFromTo": "N"
+    },
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-003",
+      "toName": "LHC",
+      "distanceM": 197.4,
+      "bearingDeg": 302.9,
+      "compassFromTo": "WNW"
+    },
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-004",
+      "toName": "Design Dept.",
+      "distanceM": 110,
+      "bearingDeg": 275.6,
+      "compassFromTo": "W"
+    },
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 331.4,
+      "bearingDeg": 354.8,
+      "compassFromTo": "N"
+    },
+    {
+      "fromId": "IITH-AC-002",
+      "fromName": "KRC",
+      "toId": "IITH-AC-003",
+      "toName": "LHC",
+      "distanceM": 161.7,
+      "bearingDeg": 280.5,
+      "compassFromTo": "W"
+    },
+    {
+      "fromId": "IITH-AC-002",
+      "fromName": "KRC",
+      "toId": "IITH-AC-004",
+      "toName": "Design Dept.",
+      "distanceM": 122.6,
+      "bearingDeg": 236.8,
+      "compassFromTo": "WSW"
+    },
+    {
+      "fromId": "IITH-AC-002",
+      "fromName": "KRC",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 253.3,
+      "bearingDeg": 354.7,
+      "compassFromTo": "N"
+    },
+    {
+      "fromId": "IITH-AC-003",
+      "fromName": "LHC",
+      "toId": "IITH-AC-004",
+      "toName": "Design Dept.",
+      "distanceM": 111.8,
+      "bearingDeg": 149.8,
+      "compassFromTo": "SSE"
+    },
+    {
+      "fromId": "IITH-AC-003",
+      "fromName": "LHC",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 260.8,
+      "bearingDeg": 31.3,
+      "compassFromTo": "NNE"
+    },
+    {
+      "fromId": "IITH-AC-004",
+      "fromName": "Design Dept.",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 329,
+      "bearingDeg": 14,
+      "compassFromTo": "NNE"
+    }
+  ],
+  "spatialMismatchReport": [
+    {
+      "pair": "Admin Block vs Department of Design",
+      "briefingStatement": "Southwest of Department of Design",
+      "actualOsmRelation": "110.0 m East (bearing 95.6° from DoD to Admin)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    },
+    {
+      "pair": "KRC vs Admin Block",
+      "briefingStatement": "Southeast of Admin Block",
+      "actualOsmRelation": "78.1 m North (bearing 355.0° from Admin to KRC)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    },
+    {
+      "pair": "Lecture Hall Complex vs Department of Design",
+      "briefingStatement": "East of Department of Design",
+      "actualOsmRelation": "111.8 m North-Northwest (bearing 329.8° from DoD to LHC)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    },
+    {
+      "pair": "Research Centre vs KRC",
+      "briefingStatement": "East of KRC",
+      "actualOsmRelation": "253.3 m North (bearing 354.7° from KRC to Research Centre; Dept. of Math/Physics/LA sits between them)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    }
+  ]
+}

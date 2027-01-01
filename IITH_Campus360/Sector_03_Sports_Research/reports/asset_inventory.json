@@ -1,0 +1,83 @@
+{
+  "sector": "Sector 03 — Sports, Recreation & Research Infrastructure",
+  "masterGlb": {
+    "path": "IITH_Sector_03_Final.glb",
+    "kb": 2880,
+    "materials": {
+      "total": 64,
+      "named": 64
+    }
+  },
+  "exportedGlbs": [
+    {
+      "path": "models/sports_complex/sncc_complex.glb",
+      "kb": 142.6
+    },
+    {
+      "path": "models/swimming_pool/sncc_swimming_pool.glb",
+      "kb": 67.6
+    },
+    {
+      "path": "models/amphitheatre/sncc_oat.glb",
+      "kb": 320.2
+    },
+    {
+      "path": "models/athletics/athletics_track_400m.glb",
+      "kb": 184.7
+    },
+    {
+      "path": "models/cricket/cricket_pitch_overlay.glb",
+      "kb": 2.5
+    },
+    {
+      "path": "models/football/football_ground.glb",
+      "kb": 17
+    },
+    {
+      "path": "models/courts/outdoor_courts.glb",
+      "kb": 39.6
+    },
+    {
+      "path": "models/tihan/tihan_main.glb",
+      "kb": 30
+    },
+    {
+      "path": "models/tihan/tihan_hangar.glb",
+      "kb": 56.3
+    },
+    {
+      "path": "models/tihan/tihan_test_track.glb",
+      "kb": 564.5
+    },
+    {
+      "path": "models/tihan/tihan_drone_facilities.glb",
+      "kb": 52.8
+    },
+    {
+      "path": "models/trp/technology_research_park.glb",
+      "kb": 147.3
+    },
+    {
+      "path": "environment/roads.glb",
+      "kb": 643.5
+    },
+    {
+      "path": "environment/pathways.glb",
+      "kb": 482.5
+    },
+    {
+      "path": "environment/landscaping.glb",
+      "kb": 25
+    },
+    {
+      "path": "environment/infrastructure.glb",
+      "kb": 64.8
+    }
+  ],
+  "counts": {
+    "buildingsAndWings": 11,
+    "sportsFacilities": 7,
+    "researchFacilitiesAndPois": 16,
+    "tihanOsmWays": 30
+  }
+}

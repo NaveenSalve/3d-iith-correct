@@ -1,0 +1,33 @@
+{
+  "issueId": "FIX-01",
+  "severity": "CRITICAL",
+  "status": "FIXED",
+  "oldSchematicKiosk": {
+    "id": "IITH-POI-NESCAFE",
+    "posXZ": [
+      162,
+      -474
+    ],
+    "sizeM": [
+      6.8,
+      5.4
+    ],
+    "removed": true
+  },
+  "newSurveyedBuilding": {
+    "id": "IITH-AMN-NESCAFE",
+    "osmWayId": 743234721,
+    "name": "NESCAFÉ Coffee Shop",
+    "posXZ": [
+      342.25,
+      -458.88
+    ],
+    "sizeM": [
+      16.45,
+      19.57
+    ],
+    "openingHours": "24 hours",
+    "entranceNodeId": "S02-ENT-IITH-AMN-NESCAFE"
+  },
+  "errorCorrectedM": 179.1
+}

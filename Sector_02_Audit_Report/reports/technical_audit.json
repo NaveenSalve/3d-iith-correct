@@ -1,0 +1,54 @@
+{
+  "auditDate": "2027-01-01T12:32:51.549Z",
+  "liveBrowserTestExecuted": false,
+  "reason": "Headless Chromium / Playwright not installed in runtime environment. Tested via static source review, TypeScript compiler, Vite build, and Node GLB/data scripts.",
+  "appFeaturesAuditedInSource": {
+    "sectorSwitching": "VERIFIED_IN_CODE — Sector 01 | Sector 02 | Full Campus tabs wired cleanly in src/App.tsx; Sector 01 files untouched.",
+    "searchSystem": "PARTIAL — Searches names/categories cleanly, but mobile overlap possible with wrapped top header.",
+    "labelProjection": "ISSUE — HostelLabels.tsx has zero screen-space overlap culling; clusters stack densely at aerial zoom.",
+    "selectionAndInspector": "ISSUE — Selection highlights label ring only; NO 3D mesh outline/highlight tint on selected building.",
+    "layerToggles": "VERIFIED_IN_CODE — 12 toggles map directly to independent THREE.Group layers.",
+    "lightingModes": "VERIFIED_IN_CODE — Day / Golden / Night mutate lights, fog, emissive windows, and lamp bulbs.",
+    "pngDownload": "VERIFIED_IN_CODE — preserveDrawingBuffer=true enabled; downloads current canvas PNG.",
+    "glbDownload": "VERIFIED_IN_CODE — Uses GLTFExporter binary mode on exportRoot; note LineSegments warning on pendingWire.",
+    "auditModal": "VERIFIED_IN_CODE — North-Up SVG map + HCU discrepancy + OSM quirks + verification ledger."
+  },
+  "codeDefects": [
+    {
+      "id": "TECH-01",
+      "severity": "MEDIUM",
+      "file": "src/sector02/sector02Materials.ts",
+      "issue": "Zero `.name` assigned on 45 materials; Node export sets `map: undefined` emitting 13 warnings and producing `tex: 0` in all 34 GLBs."
+    },
+    {
+      "id": "TECH-02",
+      "severity": "MEDIUM",
+      "file": "src/sector02/Sector02Scene.tsx",
+      "issue": "Cleanup calls `mats.dispose()` but does NOT dispose allocated `BufferGeometry` objects created inside cluster/environment builders (minor GPU leak across repeated Sector switches)."
+    },
+    {
+      "id": "TECH-03",
+      "severity": "LOW",
+      "file": "src/sector02/WetCanteen.tsx & Nescafe.tsx",
+      "issue": "Inline `new THREE.BoxGeometry` passed to `EdgesGeometry` is never disposed; `LineSegments` triggers GLTFExporter warning."
+    },
+    {
+      "id": "TECH-04",
+      "severity": "LOW",
+      "file": "src/sector02/HostelLabels.tsx",
+      "issue": "No label collision/decluttering; labels overlap tightly at overview distance and on mobile viewports."
+    },
+    {
+      "id": "TECH-05",
+      "severity": "LOW",
+      "file": "src/sector02/Sector02Scene.tsx",
+      "issue": "No 3D hover/selection highlight material or outline ring in the WebGL viewport."
+    },
+    {
+      "id": "TECH-06",
+      "severity": "MEDIUM",
+      "file": "src/sector02/Sector02Scene.tsx",
+      "issue": "Top-left header wraps vertically on narrow mobile viewports (360–420px), covering ~30% of the upper canvas; `Sector 01` button wrapper in App.tsx floats top-right cleanly."
+    }
+  ]
+}

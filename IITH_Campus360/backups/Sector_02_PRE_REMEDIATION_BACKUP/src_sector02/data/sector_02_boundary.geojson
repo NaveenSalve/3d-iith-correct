@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "IITH_Sector_02_Boundary",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sector": "Sector 02 — Residential & Hostel Zone",
+        "license": "ODbL 1.0 (OSM derived)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.121651,
+              17.601017
+            ],
+            [
+              78.127672,
+              17.601017
+            ],
+            [
+              78.127672,
+              17.595315
+            ],
+            [
+              78.121651,
+              17.595315
+            ],
+            [
+              78.121651,
+              17.601017
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

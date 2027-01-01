@@ -1,0 +1,829 @@
+{
+  "auditDate": "2027-01-01T12:32:51.549Z",
+  "graphStats": {
+    "nodes": 46,
+    "edges": 46,
+    "bfsReachableFromHostelCircle": "46 / 46 (connectivity ONLY — NOT geometric accuracy!)"
+  },
+  "criticalFailures": {
+    "nodesInsideBuildingPolygonsCount": 30,
+    "hubNodesInsideBuildings": [],
+    "edgePolygonCollisionsCount": 52,
+    "silentFallbackBug": "resolveWalkNodeId() silently returns HUB-CIRCLE for unknown or POI IDs (e.g. \"Vyasa\", \"IITH-POI-WET-CANTEEN\", \"IITH-POI-NESCAFE\"), misleading users into routing to Hostel Circle with no error!",
+    "noTurnByTurnDirections": "UI lists raw node labels joined by arrows (\"A -> B -> C\"), without cardinal bearings, left/right turns, or landmark cues."
+  },
+  "edgeCollisions": [
+    {
+      "edge": "HUB-NEW-SPINE-S <-> HUB-BRIDGE-E",
+      "fromLabel": "New Hostels South Spine",
+      "toLabel": "New Mess - Acads Bridge",
+      "collidesWith": "IITH-DIN-MESS-B (Mess B)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 76
+    },
+    {
+      "edge": "HUB-NEW-SPINE-S <-> HUB-NEW-SPINE-C",
+      "fromLabel": "New Hostels South Spine",
+      "toLabel": "New Hostels Courtyard",
+      "collidesWith": "IITH-RES-NEW-05 (Sarabhai)",
+      "boundaryCrossings": 4,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 98
+    },
+    {
+      "edge": "HUB-NEW-SPINE-S <-> HUB-NEW-SPINE-C",
+      "fromLabel": "New Hostels South Spine",
+      "toLabel": "New Hostels Courtyard",
+      "collidesWith": "IITH-RES-NEW-07 (Visweswaraya)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 98
+    },
+    {
+      "edge": "HUB-CIRCLE <-> HUB-OLD-WEST",
+      "fromLabel": "Hostel Circle",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-RES-OLD-08 (Varahamihira)",
+      "boundaryCrossings": 4,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 85
+    },
+    {
+      "edge": "HUB-CIRCLE <-> HUB-OLD-WEST",
+      "fromLabel": "Hostel Circle",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 85
+    },
+    {
+      "edge": "HUB-OLD-WEST <-> HUB-OLD-MESS-JCT",
+      "fromLabel": "Old Hostels West Spine",
+      "toLabel": "Mess A Plaza",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 77
+    },
+    {
+      "edge": "HUB-OLD-WEST <-> HUB-OLD-MESS-JCT",
+      "fromLabel": "Old Hostels West Spine",
+      "toLabel": "Mess A Plaza",
+      "collidesWith": "IITH-AMN-REC (Rec Room)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 77
+    },
+    {
+      "edge": "HUB-OLD-WEST <-> HUB-OLD-MID",
+      "fromLabel": "Old Hostels West Spine",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-03 (Block C)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 56
+    },
+    {
+      "edge": "HUB-OLD-WEST <-> HUB-OLD-MID",
+      "fromLabel": "Old Hostels West Spine",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-07 (Block G)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 56
+    },
+    {
+      "edge": "HUB-OLD-WEST <-> HUB-OLD-MID",
+      "fromLabel": "Old Hostels West Spine",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 56
+    },
+    {
+      "edge": "HUB-OLD-MID <-> HUB-OLD-EAST",
+      "fromLabel": "Old Hostels Central Quad",
+      "toLabel": "Old Hostels East Spine",
+      "collidesWith": "IITH-RES-OLD-03 (Block C)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 48
+    },
+    {
+      "edge": "HUB-OLD-MESS-JCT <-> HUB-ADD-N",
+      "fromLabel": "Mess A Plaza",
+      "toLabel": "Additional Hostels Path",
+      "collidesWith": "IITH-DIN-MESS-A (Mess A)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 140
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-01 <-> HUB-NEW-SPINE-N",
+      "fromLabel": "Raman",
+      "toLabel": "New Hostels North Spine",
+      "collidesWith": "IITH-RES-NEW-01 (Raman)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 33
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-02 <-> HUB-NEW-SPINE-N",
+      "fromLabel": "Ramanuja",
+      "toLabel": "New Hostels North Spine",
+      "collidesWith": "IITH-RES-NEW-02 (Ramanuja)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 16
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-03 <-> HUB-NEW-SPINE-C",
+      "fromLabel": "Kalam",
+      "toLabel": "New Hostels Courtyard",
+      "collidesWith": "IITH-RES-NEW-03 (Kalam)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 53
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-04 <-> HUB-NEW-SPINE-C",
+      "fromLabel": "New Hostel 1",
+      "toLabel": "New Hostels Courtyard",
+      "collidesWith": "IITH-RES-NEW-04 (New Hostel 1)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 45
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-05 <-> HUB-NEW-SPINE-C",
+      "fromLabel": "Sarabhai",
+      "toLabel": "New Hostels Courtyard",
+      "collidesWith": "IITH-RES-NEW-05 (Sarabhai)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 19
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-06 <-> HUB-NEW-SPINE-S",
+      "fromLabel": "New Hostel 2",
+      "toLabel": "New Hostels South Spine",
+      "collidesWith": "IITH-RES-NEW-06 (New Hostel 2)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 84
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-07 <-> HUB-NEW-SPINE-S",
+      "fromLabel": "Visweswaraya",
+      "toLabel": "New Hostels South Spine",
+      "collidesWith": "IITH-RES-NEW-07 (Visweswaraya)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 44
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-NEW-08 <-> HUB-NEW-SPINE-S",
+      "fromLabel": "Bhabha",
+      "toLabel": "New Hostels South Spine",
+      "collidesWith": "IITH-RES-NEW-08 (Bhabha)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 64
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-01 <-> HUB-OLD-WEST",
+      "fromLabel": "Aryabhatta",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-RES-OLD-01 (Aryabhatta)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 46
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-01 <-> HUB-OLD-WEST",
+      "fromLabel": "Aryabhatta",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 46
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-02 <-> HUB-OLD-WEST",
+      "fromLabel": "Bhaskara",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-RES-OLD-02 (Bhaskara)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 39
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-02 <-> HUB-OLD-WEST",
+      "fromLabel": "Bhaskara",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 39
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-03 <-> HUB-OLD-MID",
+      "fromLabel": "Block C",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-03 (Block C)",
+      "boundaryCrossings": 2,
+      "startInside": true,
+      "endInside": true,
+      "midpointInside": true,
+      "edgeDistanceM": 28
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-04 <-> HUB-OLD-EAST",
+      "fromLabel": "Block D",
+      "toLabel": "Old Hostels East Spine",
+      "collidesWith": "IITH-RES-OLD-04 (Block D)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 40
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-05 <-> HUB-OLD-EAST",
+      "fromLabel": "Kautilya",
+      "toLabel": "Old Hostels East Spine",
+      "collidesWith": "IITH-RES-OLD-05 (Kautilya)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 33
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-06 <-> HUB-OLD-MID",
+      "fromLabel": "Block F",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-03 (Block C)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 26
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-06 <-> HUB-OLD-MID",
+      "fromLabel": "Block F",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-06 (Block F)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 26
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-07 <-> HUB-OLD-WEST",
+      "fromLabel": "Block G",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-RES-OLD-07 (Block G)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 27
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-07 <-> HUB-OLD-WEST",
+      "fromLabel": "Block G",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 27
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-08 <-> HUB-OLD-WEST",
+      "fromLabel": "Varahamihira",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-RES-OLD-08 (Varahamihira)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 35
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-OLD-08 <-> HUB-OLD-WEST",
+      "fromLabel": "Varahamihira",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 35
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-GIRLS-01 <-> HUB-GIRLS-JCT",
+      "fromLabel": "Maitreyi",
+      "toLabel": "Old Girls Hostels Walk",
+      "collidesWith": "IITH-RES-GIRLS-01 (Maitreyi)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 21
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-GIRLS-02 <-> HUB-GIRLS-JCT",
+      "fromLabel": "Gargi",
+      "toLabel": "Old Girls Hostels Walk",
+      "collidesWith": "IITH-RES-GIRLS-01 (Maitreyi)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 62
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-GIRLS-02 <-> HUB-GIRLS-JCT",
+      "fromLabel": "Gargi",
+      "toLabel": "Old Girls Hostels Walk",
+      "collidesWith": "IITH-RES-GIRLS-02 (Gargi)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 62
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-ADD-01 <-> HUB-ADD-N",
+      "fromLabel": "Kapila",
+      "toLabel": "Additional Hostels Path",
+      "collidesWith": "IITH-RES-ADD-01 (Kapila)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 88
+    },
+    {
+      "edge": "S02-NODE-IITH-RES-ADD-02 <-> HUB-ADD-N",
+      "fromLabel": "Ramanuja (E)",
+      "toLabel": "Additional Hostels Path",
+      "collidesWith": "IITH-RES-ADD-02 (Ramanuja (E))",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 79
+    },
+    {
+      "edge": "S02-NODE-IITH-DIN-MESS-A <-> HUB-OLD-MESS-JCT",
+      "fromLabel": "Mess A",
+      "toLabel": "Mess A Plaza",
+      "collidesWith": "IITH-DIN-MESS-A (Mess A)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 32
+    },
+    {
+      "edge": "S02-NODE-IITH-DIN-MESS-B <-> HUB-NEW-SPINE-S",
+      "fromLabel": "Mess B",
+      "toLabel": "New Hostels South Spine",
+      "collidesWith": "IITH-DIN-MESS-B (Mess B)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 32
+    },
+    {
+      "edge": "S02-NODE-IITH-AMN-TINKERS <-> HUB-OLD-WEST",
+      "fromLabel": "Tinker's Lab",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 0,
+      "startInside": true,
+      "endInside": true,
+      "midpointInside": true,
+      "edgeDistanceM": 7
+    },
+    {
+      "edge": "S02-NODE-IITH-AMN-REC <-> HUB-OLD-WEST",
+      "fromLabel": "Rec Room",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-TINKERS (Tinker's Lab)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 28
+    },
+    {
+      "edge": "S02-NODE-IITH-AMN-REC <-> HUB-OLD-WEST",
+      "fromLabel": "Rec Room",
+      "toLabel": "Old Hostels West Spine",
+      "collidesWith": "IITH-AMN-REC (Rec Room)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 28
+    },
+    {
+      "edge": "S02-NODE-IITH-AMN-GYM <-> HUB-ADD-N",
+      "fromLabel": "Hostel Gym",
+      "toLabel": "Additional Hostels Path",
+      "collidesWith": "IITH-RES-ADD-01 (Kapila)",
+      "boundaryCrossings": 2,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 77
+    },
+    {
+      "edge": "S02-NODE-IITH-AMN-GYM <-> HUB-ADD-N",
+      "fromLabel": "Hostel Gym",
+      "toLabel": "Additional Hostels Path",
+      "collidesWith": "IITH-AMN-GYM (Hostel Gym)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 77
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-CHAI-AMRUTH <-> HUB-NEW-SPINE-C",
+      "fromLabel": "Chai Amruth",
+      "toLabel": "New Hostels Courtyard",
+      "collidesWith": "IITH-RES-NEW-05 (Sarabhai)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 18
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-DOMINOS <-> HUB-OLD-EAST",
+      "fromLabel": "Domino's Pizza",
+      "toLabel": "Old Hostels East Spine",
+      "collidesWith": "IITH-RES-OLD-05 (Kautilya)",
+      "boundaryCrossings": 4,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": true,
+      "edgeDistanceM": 74
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-ROLLZONE <-> HUB-OLD-EAST",
+      "fromLabel": "Roll Zone",
+      "toLabel": "Old Hostels East Spine",
+      "collidesWith": "IITH-RES-OLD-05 (Kautilya)",
+      "boundaryCrossings": 4,
+      "startInside": false,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 64
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-APOLLO <-> HUB-OLD-MID",
+      "fromLabel": "Apollo Pharmacy",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-03 (Block C)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 23
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-APOLLO <-> HUB-OLD-MID",
+      "fromLabel": "Apollo Pharmacy",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-06 (Block F)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 23
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-HEALTH <-> HUB-OLD-MID",
+      "fromLabel": "IIT Hyderabad Healthcenter",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-03 (Block C)",
+      "boundaryCrossings": 1,
+      "startInside": false,
+      "endInside": true,
+      "midpointInside": false,
+      "edgeDistanceM": 18
+    },
+    {
+      "edge": "S02-NODE-IITH-POI-HEALTH <-> HUB-OLD-MID",
+      "fromLabel": "IIT Hyderabad Healthcenter",
+      "toLabel": "Old Hostels Central Quad",
+      "collidesWith": "IITH-RES-OLD-06 (Block F)",
+      "boundaryCrossings": 1,
+      "startInside": true,
+      "endInside": false,
+      "midpointInside": false,
+      "edgeDistanceM": 18
+    }
+  ],
+  "nodesInsideBuildings": [
+    {
+      "nodeId": "HUB-OLD-WEST",
+      "label": "Old Hostels West Spine",
+      "type": "spine",
+      "insideBuilding": "IITH-AMN-TINKERS (Tinker's Lab)"
+    },
+    {
+      "nodeId": "HUB-OLD-MID",
+      "label": "Old Hostels Central Quad",
+      "type": "spine",
+      "insideBuilding": "IITH-RES-OLD-03 (Block C)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-01",
+      "label": "Raman",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-01 (Raman)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-02",
+      "label": "Ramanuja",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-02 (Ramanuja)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-03",
+      "label": "Kalam",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-03 (Kalam)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-04",
+      "label": "New Hostel 1",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-04 (New Hostel 1)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-05",
+      "label": "Sarabhai",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-05 (Sarabhai)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-06",
+      "label": "New Hostel 2",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-06 (New Hostel 2)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-07",
+      "label": "Visweswaraya",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-07 (Visweswaraya)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-NEW-08",
+      "label": "Bhabha",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-NEW-08 (Bhabha)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-01",
+      "label": "Aryabhatta",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-01 (Aryabhatta)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-02",
+      "label": "Bhaskara",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-02 (Bhaskara)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-03",
+      "label": "Block C",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-03 (Block C)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-04",
+      "label": "Block D",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-04 (Block D)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-05",
+      "label": "Kautilya",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-05 (Kautilya)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-06",
+      "label": "Block F",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-06 (Block F)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-07",
+      "label": "Block G",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-07 (Block G)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-OLD-08",
+      "label": "Varahamihira",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-OLD-08 (Varahamihira)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-GIRLS-01",
+      "label": "Maitreyi",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-GIRLS-01 (Maitreyi)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-GIRLS-02",
+      "label": "Gargi",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-GIRLS-02 (Gargi)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-ADD-01",
+      "label": "Kapila",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-ADD-01 (Kapila)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-RES-ADD-02",
+      "label": "Ramanuja (E)",
+      "type": "entrance",
+      "insideBuilding": "IITH-RES-ADD-02 (Ramanuja (E))"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-DIN-MESS-A",
+      "label": "Mess A",
+      "type": "entrance",
+      "insideBuilding": "IITH-DIN-MESS-A (Mess A)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-DIN-MESS-B",
+      "label": "Mess B",
+      "type": "entrance",
+      "insideBuilding": "IITH-DIN-MESS-B (Mess B)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-AMN-TINKERS",
+      "label": "Tinker's Lab",
+      "type": "entrance",
+      "insideBuilding": "IITH-AMN-TINKERS (Tinker's Lab)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-AMN-REC",
+      "label": "Rec Room",
+      "type": "entrance",
+      "insideBuilding": "IITH-AMN-REC (Rec Room)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-AMN-GYM",
+      "label": "Hostel Gym",
+      "type": "entrance",
+      "insideBuilding": "IITH-AMN-GYM (Hostel Gym)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-POI-CHAI-AMRUTH",
+      "label": "Chai Amruth",
+      "type": "poi",
+      "insideBuilding": "IITH-RES-NEW-05 (Sarabhai)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-POI-APOLLO",
+      "label": "Apollo Pharmacy",
+      "type": "poi",
+      "insideBuilding": "IITH-RES-OLD-06 (Block F)"
+    },
+    {
+      "nodeId": "S02-NODE-IITH-POI-HEALTH",
+      "label": "IIT Hyderabad Healthcenter",
+      "type": "poi",
+      "insideBuilding": "IITH-RES-OLD-06 (Block F)"
+    }
+  ],
+  "routeTestResults": [
+    {
+      "route": "New Hostel (Raman) -> Mess B",
+      "distanceM": 211,
+      "durationMin": 3,
+      "status": "PASS_WITH_WALL_CLIP",
+      "note": "Start & end nodes sit at building centroids (inside polygons), not doors."
+    },
+    {
+      "route": "Old Hostel (Bhaskara) -> Mess A",
+      "distanceM": 148,
+      "durationMin": 2,
+      "status": "PASS_WITH_HUB_INSIDE_TINKERS",
+      "note": "Passes through HUB-OLD-WEST which is strictly inside Tinker’s Lab!"
+    },
+    {
+      "route": "Girls Hostel (Gargi) -> Hostel Circle",
+      "distanceM": 116,
+      "durationMin": 1,
+      "status": "FAIL_CUTS_THROUGH_BUILDING",
+      "note": "Edge Gargi <-> HUB-GIRLS-JCT slices straight through Maitreyi (2 boundary crossings)!"
+    },
+    {
+      "route": "Aryabhatta -> HCU Office",
+      "distanceM": 150,
+      "durationMin": 2,
+      "status": "FAIL_HUB_INSIDE_BUILDINGS",
+      "note": "Passes through HUB-OLD-WEST (inside Tinker’s Lab) and HUB-OLD-MID (inside Block C), and ends at HCU overlapping OLD GYM."
+    },
+    {
+      "route": "Kalam -> Wet Canteen",
+      "distanceM": 463,
+      "durationMin": 6,
+      "status": "FAIL_SILENT_FALLBACK_TO_HOSTEL_CIRCLE",
+      "note": "IITH-POI-WET-CANTEEN has no graph node; silently routes to Hostel Circle."
+    },
+    {
+      "route": "Kalam -> NESCAFÉ",
+      "distanceM": 463,
+      "durationMin": 6,
+      "status": "FAIL_MISPLACED_AND_SILENT_FALLBACK",
+      "note": "Both misplaced 179.1m AND silently falls back to Hostel Circle!"
+    },
+    {
+      "route": "Kautilya -> Vyasa",
+      "distanceM": 222,
+      "durationMin": 3,
+      "status": "FAIL_UNMAPPED_SILENT_FALLBACK",
+      "note": "Vyasa is unmapped; silently returns a 222m route to Hostel Circle instead of reporting not found."
+    },
+    {
+      "route": "New Hostel 2 -> New Mess - Acads Bridge",
+      "distanceM": 160,
+      "durationMin": 2,
+      "status": "PASS_WITH_CENTROID_START",
+      "note": "Start node inside New Hostel 2 footprint."
+    }
+  ]
+}

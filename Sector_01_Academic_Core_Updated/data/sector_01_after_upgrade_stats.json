@@ -1,0 +1,66 @@
+{
+  "models": {
+    "IITH-AC-001": {
+      "file": "admin_block.glb",
+      "kb": 154.9,
+      "meshes": 123,
+      "tris": 2324,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    "IITH-AC-002": {
+      "file": "krc.glb",
+      "kb": 649.5,
+      "meshes": 333,
+      "tris": 11368,
+      "status": "VERIFIED"
+    },
+    "IITH-AC-003": {
+      "file": "lecture_hall_complex.glb",
+      "kb": 1569.4,
+      "meshes": 303,
+      "tris": 18096,
+      "status": "VERIFIED"
+    },
+    "IITH-AC-004": {
+      "file": "department_of_design.glb",
+      "kb": 136.9,
+      "meshes": 182,
+      "tris": 2432,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    "IITH-AC-005": {
+      "file": "research_centre.glb",
+      "kb": 73.2,
+      "meshes": 19,
+      "tris": 620,
+      "status": "PENDING_VERIFICATION"
+    }
+  },
+  "environment": {
+    "roads.glb": {
+      "kb": 100.4,
+      "meshes": 405,
+      "tris": 4852
+    },
+    "pathways.glb": {
+      "kb": 37.2,
+      "meshes": 30,
+      "tris": 186
+    },
+    "landscaping.glb": {
+      "kb": 56.9,
+      "meshes": 20,
+      "tris": 382
+    },
+    "infrastructure.glb": {
+      "kb": 65,
+      "meshes": 28,
+      "tris": 492
+    }
+  },
+  "combinedKB": 2842.2,
+  "combinedStats": {
+    "meshes": 1443,
+    "tris": 40752
+  }
+}

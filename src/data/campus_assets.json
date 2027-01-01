@@ -1,0 +1,64 @@
+{
+  "project": "IIT Hyderabad Campus360",
+  "location": "Indian Institute of Technology Hyderabad, Kandi, Sangareddy, Telangana 502284, India",
+  "origin": {
+    "latitude": 17.5922973,
+    "longitude": 78.1237173,
+    "elevationDatumM": 536,
+    "areaAcres": 565.7
+  },
+  "osmExtraction": {
+    "source": "OpenStreetMap Overpass API (way/305851274)",
+    "boundaryVertices": 71,
+    "buildingFootprints": 64,
+    "roadSegments": 195,
+    "sportsPolygons": 9,
+    "walkGraphNodes": 845,
+    "walkGraphEdges": 984
+  },
+  "unresolvedItems": [
+    "IITH_Campus360_First_Asset_Collection.zip was not present in the workspace.",
+    "SNCC indoor building polygon is tagged as leisure=sports_centre (way/1242150847); Athletic Track is way/1242150845.",
+    "TiHAN testbed main hangar building footprint is not yet traced as a building polygon in OSM (anchored to OSM node/10653818286 + real mapped TiHAN road loop).",
+    "Isthara Circle and Hostel Circle are anchored to OSM nodes 11801430399 (Ishthara Food Court) and 11728400508 (Hostel Circle Bus Stop).",
+    "Exact CAD footprints for ongoing construction (e.g. IITH Tower / bvr scient) remain marked PENDING_VERIFICATION."
+  ],
+  "sources": [
+    {
+      "id": "SRC-OSM",
+      "title": "OpenStreetMap Live Extraction — way/305851274 (72-pt boundary, 53+ footprints, 384 roads)",
+      "license": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/way/305851274"
+    },
+    {
+      "id": "SRC-IITH",
+      "title": "IIT Hyderabad Official Campus & Hostel Directory (HCU)",
+      "license": "Public Reference",
+      "url": "https://www.iith.ac.in"
+    },
+    {
+      "id": "SRC-CCBA",
+      "title": "CCBA Designs — Lecture Hall Complex, IITH",
+      "license": "Architectural Reference",
+      "url": "https://www.ccba.in"
+    },
+    {
+      "id": "SRC-TCE",
+      "title": "Sports & Cultural Complex 49m Folded-Plate Roof",
+      "license": "Public Engineering Reference",
+      "url": "https://www.tataconsultingengineers.com"
+    },
+    {
+      "id": "SRC-TIHAN",
+      "title": "TiHAN Autonomous Navigation Testbed",
+      "license": "Public Reference",
+      "url": "https://tihan.iith.ac.in"
+    }
+  ],
+  "licensing": {
+    "geometry": "Real OSM footprint polygons extruded procedurally in Three.js",
+    "textures": "100% procedural HTML5 Canvas PBR textures",
+    "osmAttribution": "© OpenStreetMap contributors (ODbL)",
+    "google3DTiles": "Not used or redistributed"
+  }
+}

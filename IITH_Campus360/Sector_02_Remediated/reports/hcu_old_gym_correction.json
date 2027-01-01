@@ -1,0 +1,39 @@
+{
+  "issueId": "FIX-02",
+  "severity": "CRITICAL",
+  "status": "FIXED",
+  "oldGymAdded": {
+    "id": "IITH-AMN-OLD-GYM",
+    "osmWayId": 742764810,
+    "sizeM": [
+      15.37,
+      15.08
+    ],
+    "posXZ": [
+      333.32,
+      -555.09
+    ],
+    "verification": "PARTIALLY_VERIFIED (real OSM footprint; interior signage pending)"
+  },
+  "hcuRepositioned": {
+    "id": "IITH-RES-HCU-001",
+    "oldXZ": [
+      332,
+      -568
+    ],
+    "oldSizeM": [
+      15,
+      11
+    ],
+    "newXZ": [
+      332,
+      -579.5
+    ],
+    "newSizeM": [
+      12,
+      8
+    ],
+    "overlapWithOldGym": false,
+    "note": "Clear courtyard slot north of OLD GYM, south of Block D, west of Kautilya."
+  }
+}

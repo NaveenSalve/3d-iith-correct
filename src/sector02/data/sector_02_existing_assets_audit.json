@@ -1,0 +1,6 @@
+{
+  "note": "IITH_Campus360_Buildings.glb and IITH_Campus360_First_Asset_Collection.zip were not present in workspace; extracted live from Overpass API /tmp/iith_osm_raw.json.",
+  "matchedOsmBuildings": 25,
+  "osmRoadsAndPathsClipped": 78,
+  "osmBenches": 14
+}

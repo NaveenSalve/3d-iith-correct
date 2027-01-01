@@ -1,0 +1,17 @@
+{
+  "masterGlbKb": 2880,
+  "totalMaterials": 64,
+  "namedMaterials": 64,
+  "unnamedMaterials": 0,
+  "instancedMeshesUsed": [
+    "SNCC piers",
+    "SNCC timber louvers",
+    "SNCC cultural colonnade",
+    "TiHAN smart poles",
+    "TiHAN barriers",
+    "Campus trees",
+    "Streetlights"
+  ],
+  "nodeCanvasNote": "Node GLTFExporter lacks HTMLCanvasElement; procedural Canvas textures render live in the browser while GLBs carry named PBR base colors/roughness/metalness.",
+  "browserScreenshotNote": "No Chromium/Playwright binary exists in this container; screenshots/ contains programmatic CAD/GIS renders rather than live WebGL captures."
+}

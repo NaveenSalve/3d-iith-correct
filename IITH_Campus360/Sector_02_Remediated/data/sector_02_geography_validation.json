@@ -1,0 +1,56 @@
+{
+  "coordinateDatum": {
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "campusWayId": 305851274
+  },
+  "remediationVersion": "v2-remediated",
+  "fixesApplied": [
+    "FIX-01: Replaced misplaced schematic NESCAFÉ kiosk (179.1 m error) with real OSM building way/743234721 at (342.24, -458.88).",
+    "FIX-02: Added unmapped OSM building way/742764810 (OLD GYM) independently; relocated HCU Pavilion cleanly to (332.0, -579.5) with zero overlap.",
+    "FIX-03: Rebuilt complete exterior walk graph with 0 node-inside-building and 0 edge-crossing-building collisions.",
+    "FIX-04: Relocated OSM bench 11795855827 outside Mess A south plaza apron."
+  ],
+  "benchFixes": [
+    {
+      "benchOsmId": 11795842631,
+      "name": "Formal Seating - Bench",
+      "wasInside": "IITH-AMN-NESCAFE (NESCAFÉ)",
+      "oldXZ": [
+        341.58,
+        -459.4
+      ],
+      "newXZ": [
+        341.58,
+        -445.89
+      ],
+      "reason": "OSM node sat slightly inside Mess A roof/plinth footprint; relocated to exterior south plaza apron."
+    },
+    {
+      "benchOsmId": 11795855827,
+      "name": "Informal Seating",
+      "wasInside": "IITH-DIN-MESS-A (Mess A)",
+      "oldXZ": [
+        213.08,
+        -651.14
+      ],
+      "newXZ": [
+        213.08,
+        -642.73
+      ],
+      "reason": "OSM node sat slightly inside Mess A roof/plinth footprint; relocated to exterior south plaza apron."
+    }
+  ],
+  "walkGraphValidation": {
+    "nodes": 182,
+    "edges": 573,
+    "components": 1,
+    "nodeViolations": 0,
+    "edgeViolations": 0
+  },
+  "osmDataQuirks": [
+    "All 8 New Hostel OSM ways (1270804253–1270804260) share copy-pasted tag addr:housename=\"Gargi\".",
+    "Ramanuja Hostel appears twice in OSM: way/1270804258 (New Hostels 10F leaf) and way/1021365358 (East box, PENDING_VERIFICATION).",
+    "Blocks C, D, F, G and New Hostel 1/2 lack official scholar names in OSM."
+  ]
+}

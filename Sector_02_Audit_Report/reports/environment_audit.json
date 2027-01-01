@@ -1,0 +1,71 @@
+{
+  "auditDate": "2027-01-01T12:32:51.539Z",
+  "roads": {
+    "totalSegments": 78,
+    "highwayBreakdown": {
+      "service": 16,
+      "cycleway": 8,
+      "unclassified": 11,
+      "path": 14,
+      "footway": 22,
+      "pedestrian": 7
+    },
+    "uniqueNamedWays": [
+      "Hostel Access",
+      "Old Hostel outer path",
+      "Main road IITH",
+      "TiHAN",
+      "IIT H Hospital Road",
+      "New Mess - Old Hostel",
+      "Hostel Circle - Old Hostel",
+      "Old Hostel - Dry Cafteria",
+      "Main Road - Old Hostel",
+      "Old Hostel Footpath",
+      "Main Road IIT H Foothpath",
+      "Foothpath",
+      "Outer Ring - Old Hostel",
+      "Main Road Foot Path",
+      "Acad - Hostel Circle Foot Path",
+      "Acad Block Footpath",
+      "New Block Pedestrian Lane",
+      "New Mess - Acads Pedestrian Bridge"
+    ],
+    "issues": [
+      "MEDIUM: No formal parking bays, EV shuttle drop-off pockets, or speed humps modeled.",
+      "MEDIUM: Ribbon junctions do not use smooth fillet/miter caps — minor angular gaps at acute intersections.",
+      "LOW: Road widths are highway-class heuristics (5.0–9.5m) rather than measured curb-to-curb widths."
+    ]
+  },
+  "pathways": {
+    "bridgeDetected": "New Mess - Acads Pedestrian Bridge (way/1270804262)",
+    "issues": [
+      "HIGH: New Mess - Acads Pedestrian Bridge is raised to fixed y=0.55m with simple railing posts — missing sloped approach ramps, structural piers, and underside deck.",
+      "MEDIUM: No tactile paving, staircases, or formal building-door apron paths connecting OSM footways to actual hostel doors."
+    ]
+  },
+  "landscaping": {
+    "treeScatter": "185 deterministic canopy trees (icosahedron crowns + cylinder trunks) cleared from buildings/roads/circle.",
+    "issues": [
+      "MEDIUM: Tree placements are procedural scatter, NOT surveyed aerial-imagery canopies or species (neem/rain tree/palms).",
+      "MEDIUM: Courtyard lawns are 5 simple rotated boxes instead of real curved polygon beds with curbs and shrubs.",
+      "LOW: Zero hedges, shade pergolas, or groundcover plants."
+    ]
+  },
+  "infrastructure": {
+    "benchesCount": 14,
+    "benchesInsideBuildings": [
+      {
+        "benchOsmId": 11795855827,
+        "benchName": "Informal Seating",
+        "insideBuilding": "IITH-DIN-MESS-A (Mess A)"
+      }
+    ],
+    "issues": [
+      "MEDIUM: OSM bench 11795855827 (Informal Seating) falls INSIDE Mess A polygon — should be offset to exterior plaza.",
+      "MEDIUM: Streetlights are sampled up to a hard cap of 96 along road segments rather than exact OSM lit coordinates.",
+      "MEDIUM: Cycle racks are placed at 4 heuristic spots without covered sheds or bikes.",
+      "MEDIUM: Missing waste bins (outside bus shelter), drainage channels, speed/direction signboards, bollards, and security cabins.",
+      "HIGH: Missing real OSM building OLD GYM (way/742764810) and Nescafe Coffee shop (way/743234721)."
+    ]
+  }
+}

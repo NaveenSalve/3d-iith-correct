@@ -1,0 +1,162 @@
+{
+  "allPassed": true,
+  "cases": [
+    {
+      "label": "Gargi → Hostel Circle",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 175,
+      "estimatedMinutes": 2,
+      "waypoints": 6,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north 88 m",
+        "Continue west 32 m",
+        "Continue north-west 55 m to Hostel Circle"
+      ],
+      "message": "Verified exterior route (175 m, zero building crossings)."
+    },
+    {
+      "label": "Maitreyi → Hostel Circle",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 55,
+      "estimatedMinutes": 1,
+      "waypoints": 3,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north-west 55 m to Hostel Circle"
+      ],
+      "message": "Verified exterior route (55 m, zero building crossings)."
+    },
+    {
+      "label": "Vyasa → Hostel Circle (must NOT fallback!)",
+      "expectedStatus": "INVALID_LOCATION",
+      "actualStatus": "INVALID_LOCATION",
+      "passed": true,
+      "distanceM": null,
+      "estimatedMinutes": null,
+      "waypoints": 0,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [],
+      "message": "Start unavailable (INVALID_LOCATION): Location \"Vyasa\" is not mapped in Sector 02 (no fallback substituted)."
+    },
+    {
+      "label": "Kautilya → HCU Pavilion",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 92,
+      "estimatedMinutes": 1,
+      "waypoints": 3,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north 43 m",
+        "Continue west 48 m to HCU Pavilion Entrance"
+      ],
+      "message": "Verified exterior route (92 m, zero building crossings)."
+    },
+    {
+      "label": "Kautilya → Old Gym",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 110,
+      "estimatedMinutes": 1,
+      "waypoints": 4,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north 43 m",
+        "Continue west 67 m to Old Gym Entrance"
+      ],
+      "message": "Verified exterior route (110 m, zero building crossings)."
+    },
+    {
+      "label": "Raman → Mess B",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 440,
+      "estimatedMinutes": 6,
+      "waypoints": 7,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north 23 m",
+        "Continue south 232 m",
+        "Continue north-west 50 m",
+        "Continue north 41 m",
+        "Continue west 95 m to Mess B Entrance"
+      ],
+      "message": "Verified exterior route (440 m, zero building crossings)."
+    },
+    {
+      "label": "Aryabhatta → Mess A",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 431,
+      "estimatedMinutes": 5,
+      "waypoints": 11,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north 14 m",
+        "Continue east 136 m",
+        "Continue north 56 m",
+        "Continue north-west 30 m",
+        "Continue north 80 m",
+        "Continue west 18 m",
+        "Continue south-west 43 m",
+        "Continue south 54 m to Mess A Entrance"
+      ],
+      "message": "Verified exterior route (431 m, zero building crossings)."
+    },
+    {
+      "label": "Aryabhatta → NESCAFÉ (real OSM way/743234721)",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 251,
+      "estimatedMinutes": 3,
+      "waypoints": 8,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head south 64 m",
+        "Continue south-east 96 m",
+        "Continue east 90 m to NESCAFÉ Entrance"
+      ],
+      "message": "Verified exterior route (251 m, zero building crossings)."
+    },
+    {
+      "label": "Raman → Wet Canteen (must return UNVERIFIED_DESTINATION!)",
+      "expectedStatus": "UNVERIFIED_DESTINATION",
+      "actualStatus": "UNVERIFIED_DESTINATION",
+      "passed": true,
+      "distanceM": null,
+      "estimatedMinutes": null,
+      "waypoints": 0,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [],
+      "message": "Destination unavailable (UNVERIFIED_DESTINATION): Wet Canteen has no verified OSM footprint or exterior entrance node."
+    },
+    {
+      "label": "Gargi → New Mess–Acads Bridge",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 453,
+      "estimatedMinutes": 6,
+      "waypoints": 9,
+      "routeWallCrossings": 0,
+      "turnByTurnPreview": [
+        "Head north 88 m",
+        "Continue north-west 98 m",
+        "Continue north 53 m",
+        "Continue west 164 m",
+        "Continue north-west 50 m to New Mess – Acads Bridge"
+      ],
+      "message": "Verified exterior route (453 m, zero building crossings)."
+    }
+  ]
+}

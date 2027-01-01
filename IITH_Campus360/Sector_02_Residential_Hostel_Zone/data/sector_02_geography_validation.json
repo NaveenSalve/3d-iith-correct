@@ -1,0 +1,57 @@
+{
+  "coordinateDatum": {
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "campusWayId": 305851274
+  },
+  "mapOrientationNote": "Official schematic PDF campus map has North pointing RIGHT; all vectors here are registered to true North (-Z) from surveyed OSM coordinates.",
+  "clusterCentroids": {
+    "new_hostels": {
+      "count": 8,
+      "approxCenterXZ": [
+        -84,
+        -733
+      ]
+    },
+    "old_hostels": {
+      "count": 8,
+      "approxCenterXZ": [
+        274,
+        -574
+      ]
+    },
+    "old_girls_hostels": {
+      "count": 2,
+      "approxCenterXZ": [
+        217,
+        -413
+      ]
+    },
+    "additional_hostels": {
+      "count": 2,
+      "approxCenterXZ": [
+        262,
+        -800
+      ]
+    },
+    "hostel_circle": {
+      "x": 182.14,
+      "y": 0,
+      "z": -496.73
+    },
+    "mess_a": {
+      "x": 206.01,
+      "z": -668.02
+    },
+    "mess_b": {
+      "x": -104.25,
+      "z": -619.27
+    }
+  },
+  "inventoryDiscrepancies": "HCU homepage states \"23 hostel blocks (16 boys and 6 girls)\" — arithmetic sum 16+6=22, NOT 23. Detailed published list contains 8 girls entries and 16 boys entries, with KAPILA listed in both (23 unique names / 24 list entries).",
+  "osmDataQuirks": [
+    "All 8 New Hostel OSM ways (1270804253–1270804260) contain copy-pasted tag addr:housename=\"Gargi\" despite distinct hostel names.",
+    "Ramanuja Hostel appears twice in OSM: way/1270804258 (New Hostels, 10F leaf) and way/1021365358 (Additional Hostels east, 4-vert box).",
+    "Blocks C, D, F, G in Old Hostels lack scholar names in OSM and remain mapped as Hostel Block C/D/F/G pending ground signage."
+  ]
+}

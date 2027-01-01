@@ -1,0 +1,2969 @@
+{
+  "metadata": {
+    "sector": "Sector 02 — Residential & Hostel Zone",
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "bounds": {
+      "minX": -219.3,
+      "maxX": 419.7,
+      "minZ": -965.1,
+      "maxZ": -334,
+      "centerX": 100.2,
+      "centerZ": -649.5,
+      "widthM": 639,
+      "depthM": 631.1
+    },
+    "generatedAt": "2027-01-01T12:17:20.309Z",
+    "verificationCounts": {
+      "VERIFIED": 17,
+      "PARTIALLY_VERIFIED": 7,
+      "PENDING_VERIFICATION": 1
+    }
+  },
+  "buildings": [
+    {
+      "id": "IITH-RES-NEW-01",
+      "osmWayId": 1270804257,
+      "osmName": "Raman Hostel",
+      "name": "Raman Hostel",
+      "shortName": "Raman",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.59947,
+        "lon": 78.123385
+      },
+      "position": {
+        "x": -35.23,
+        "y": 0,
+        "z": -793.83
+      },
+      "bbox": {
+        "minX": -61.55,
+        "maxX": -8.81,
+        "minZ": -806.95,
+        "maxZ": -779.82,
+        "widthM": 52.74,
+        "depthM": 27.13
+      },
+      "footprintAreaSqM": 840.6,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -8.88,
+          "z": -780
+        },
+        {
+          "x": -21.25,
+          "z": -779.87
+        },
+        {
+          "x": -24.18,
+          "z": -782.34
+        },
+        {
+          "x": -24.07,
+          "z": -789.83
+        },
+        {
+          "x": -25.83,
+          "z": -791.94
+        },
+        {
+          "x": -34.34,
+          "z": -792.24
+        },
+        {
+          "x": -34.21,
+          "z": -779.94
+        },
+        {
+          "x": -46.58,
+          "z": -779.82
+        },
+        {
+          "x": -48.74,
+          "z": -782.86
+        },
+        {
+          "x": -48.99,
+          "z": -789.02
+        },
+        {
+          "x": -50.57,
+          "z": -791.88
+        },
+        {
+          "x": -58.31,
+          "z": -792.18
+        },
+        {
+          "x": -61.43,
+          "z": -795.04
+        },
+        {
+          "x": -61.55,
+          "z": -806.76
+        },
+        {
+          "x": -49.17,
+          "z": -806.69
+        },
+        {
+          "x": -46.45,
+          "z": -803.84
+        },
+        {
+          "x": -46.55,
+          "z": -796.34
+        },
+        {
+          "x": -44.6,
+          "z": -793.86
+        },
+        {
+          "x": -39.57,
+          "z": -794.11
+        },
+        {
+          "x": -36.51,
+          "z": -796.83
+        },
+        {
+          "x": -36.61,
+          "z": -806.82
+        },
+        {
+          "x": -28.58,
+          "z": -806.9
+        },
+        {
+          "x": -24.62,
+          "z": -806.95
+        },
+        {
+          "x": -21.89,
+          "z": -804.09
+        },
+        {
+          "x": -21.82,
+          "z": -796.79
+        },
+        {
+          "x": -20.44,
+          "z": -794.68
+        },
+        {
+          "x": -11.93,
+          "z": -794.39
+        },
+        {
+          "x": -8.81,
+          "z": -791.35
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired curved facade, white plaster & rust-red 45° vertical precast louvers. OSM addr:housename=\"Gargi\" flagged as copy-paste tag artifact.",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-01",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804257",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-02",
+      "osmWayId": 1270804258,
+      "osmName": "Ramanuja Hostel",
+      "name": "Ramanuja Hostel",
+      "shortName": "Ramanuja",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.599431,
+        "lon": 78.122928
+      },
+      "position": {
+        "x": -83.77,
+        "y": 0,
+        "z": -789.51
+      },
+      "bbox": {
+        "minX": -97.85,
+        "maxX": -70.61,
+        "minZ": -815.65,
+        "maxZ": -763.25,
+        "widthM": 27.24,
+        "depthM": 52.4
+      },
+      "footprintAreaSqM": 840.9,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -97.76,
+          "z": -763.36
+        },
+        {
+          "x": -97.85,
+          "z": -775.66
+        },
+        {
+          "x": -95.35,
+          "z": -778.56
+        },
+        {
+          "x": -87.82,
+          "z": -778.42
+        },
+        {
+          "x": -85.71,
+          "z": -780.17
+        },
+        {
+          "x": -85.38,
+          "z": -788.63
+        },
+        {
+          "x": -97.74,
+          "z": -788.54
+        },
+        {
+          "x": -97.84,
+          "z": -800.85
+        },
+        {
+          "x": -94.77,
+          "z": -802.97
+        },
+        {
+          "x": -88.58,
+          "z": -803.2
+        },
+        {
+          "x": -85.69,
+          "z": -804.77
+        },
+        {
+          "x": -85.37,
+          "z": -812.47
+        },
+        {
+          "x": -82.48,
+          "z": -815.56
+        },
+        {
+          "x": -70.69,
+          "z": -815.65
+        },
+        {
+          "x": -70.79,
+          "z": -803.34
+        },
+        {
+          "x": -73.67,
+          "z": -800.63
+        },
+        {
+          "x": -81.22,
+          "z": -800.76
+        },
+        {
+          "x": -83.71,
+          "z": -798.82
+        },
+        {
+          "x": -83.48,
+          "z": -793.83
+        },
+        {
+          "x": -80.75,
+          "z": -790.78
+        },
+        {
+          "x": -70.7,
+          "z": -790.85
+        },
+        {
+          "x": -70.64,
+          "z": -782.86
+        },
+        {
+          "x": -70.61,
+          "z": -778.92
+        },
+        {
+          "x": -73.49,
+          "z": -776.21
+        },
+        {
+          "x": -80.85,
+          "z": -776.17
+        },
+        {
+          "x": -82.96,
+          "z": -774.8
+        },
+        {
+          "x": -83.28,
+          "z": -766.35
+        },
+        {
+          "x": -86.34,
+          "z": -763.25
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired block. Note: duplicate legacy OSM way/1021365358 also bears name Ramanuja Hostel in Additional Hostels zone.",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-02",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804258",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-03",
+      "osmWayId": 1270804256,
+      "osmName": "Kalam Hostel",
+      "name": "Kalam Hostel",
+      "shortName": "Kalam",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.599011,
+        "lon": 78.123522
+      },
+      "position": {
+        "x": -20.71,
+        "y": 0,
+        "z": -743.08
+      },
+      "bbox": {
+        "minX": -35.16,
+        "maxX": -7.19,
+        "minZ": -769.64,
+        "maxZ": -716.46,
+        "widthM": 27.97,
+        "depthM": 53.18
+      },
+      "footprintAreaSqM": 841,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -33.8,
+          "z": -716.46
+        },
+        {
+          "x": -34.31,
+          "z": -728.75
+        },
+        {
+          "x": -31.91,
+          "z": -731.74
+        },
+        {
+          "x": -24.37,
+          "z": -731.86
+        },
+        {
+          "x": -22.33,
+          "z": -733.68
+        },
+        {
+          "x": -22.28,
+          "z": -742.14
+        },
+        {
+          "x": -34.65,
+          "z": -741.63
+        },
+        {
+          "x": -35.16,
+          "z": -753.92
+        },
+        {
+          "x": -32.16,
+          "z": -756.15
+        },
+        {
+          "x": -25.99,
+          "z": -756.61
+        },
+        {
+          "x": -23.15,
+          "z": -758.26
+        },
+        {
+          "x": -23.09,
+          "z": -765.96
+        },
+        {
+          "x": -20.32,
+          "z": -769.15
+        },
+        {
+          "x": -8.54,
+          "z": -769.64
+        },
+        {
+          "x": -8.21,
+          "z": -757.34
+        },
+        {
+          "x": -11,
+          "z": -754.53
+        },
+        {
+          "x": -18.55,
+          "z": -754.41
+        },
+        {
+          "x": -20.98,
+          "z": -752.38
+        },
+        {
+          "x": -20.56,
+          "z": -747.4
+        },
+        {
+          "x": -17.74,
+          "z": -744.44
+        },
+        {
+          "x": -7.69,
+          "z": -744.85
+        },
+        {
+          "x": -7.36,
+          "z": -736.87
+        },
+        {
+          "x": -7.19,
+          "z": -732.95
+        },
+        {
+          "x": -9.99,
+          "z": -730.13
+        },
+        {
+          "x": -17.33,
+          "z": -729.83
+        },
+        {
+          "x": -19.4,
+          "z": -728.41
+        },
+        {
+          "x": -19.42,
+          "z": -719.94
+        },
+        {
+          "x": -22.38,
+          "z": -716.74
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired block with curved balconies & shaded courtyard permeability.",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-03",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804256",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-04",
+      "osmWayId": 1270804259,
+      "osmName": "New Hostel 1",
+      "name": "New Hostel 1",
+      "shortName": "New Hostel 1",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.598996,
+        "lon": 78.122596
+      },
+      "position": {
+        "x": -118.94,
+        "y": 0,
+        "z": -741.37
+      },
+      "bbox": {
+        "minX": -134.71,
+        "maxX": -104.08,
+        "minZ": -767.26,
+        "maxZ": -715.35,
+        "widthM": 30.63,
+        "depthM": 51.91
+      },
+      "footprintAreaSqM": 840.8,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -134.71,
+          "z": -716.23
+        },
+        {
+          "x": -133.95,
+          "z": -728.51
+        },
+        {
+          "x": -131.25,
+          "z": -731.23
+        },
+        {
+          "x": -123.75,
+          "z": -730.58
+        },
+        {
+          "x": -121.51,
+          "z": -732.17
+        },
+        {
+          "x": -120.6,
+          "z": -740.59
+        },
+        {
+          "x": -132.95,
+          "z": -741.36
+        },
+        {
+          "x": -132.19,
+          "z": -753.63
+        },
+        {
+          "x": -128.97,
+          "z": -755.55
+        },
+        {
+          "x": -122.78,
+          "z": -755.36
+        },
+        {
+          "x": -119.79,
+          "z": -756.72
+        },
+        {
+          "x": -118.93,
+          "z": -764.37
+        },
+        {
+          "x": -115.84,
+          "z": -767.26
+        },
+        {
+          "x": -104.08,
+          "z": -766.54
+        },
+        {
+          "x": -105.03,
+          "z": -754.27
+        },
+        {
+          "x": -108.1,
+          "z": -751.76
+        },
+        {
+          "x": -115.6,
+          "z": -752.41
+        },
+        {
+          "x": -118.23,
+          "z": -750.65
+        },
+        {
+          "x": -118.35,
+          "z": -745.65
+        },
+        {
+          "x": -115.83,
+          "z": -742.42
+        },
+        {
+          "x": -105.81,
+          "z": -741.8
+        },
+        {
+          "x": -106.29,
+          "z": -733.83
+        },
+        {
+          "x": -106.55,
+          "z": -729.9
+        },
+        {
+          "x": -109.62,
+          "z": -727.4
+        },
+        {
+          "x": -116.95,
+          "z": -727.84
+        },
+        {
+          "x": -119.14,
+          "z": -726.64
+        },
+        {
+          "x": -120.06,
+          "z": -718.21
+        },
+        {
+          "x": -123.34,
+          "z": -715.35
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired footprint; official HCU name assignment pending confirmation (candidate: SN Bose / Ramanujan / Vivekananda).",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-04",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804259",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-05",
+      "osmWayId": 1270804255,
+      "osmName": "Sarabhai Hostel",
+      "name": "Sarabhai Hostel",
+      "shortName": "Sarabhai",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.598854,
+        "lon": 78.123013
+      },
+      "position": {
+        "x": -74.75,
+        "y": 0,
+        "z": -725.66
+      },
+      "bbox": {
+        "minX": -101.07,
+        "maxX": -48.33,
+        "minZ": -738.78,
+        "maxZ": -711.65,
+        "widthM": 52.74,
+        "depthM": 27.13
+      },
+      "footprintAreaSqM": 840.4,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -48.41,
+          "z": -711.83
+        },
+        {
+          "x": -60.78,
+          "z": -711.71
+        },
+        {
+          "x": -63.7,
+          "z": -714.17
+        },
+        {
+          "x": -63.58,
+          "z": -721.67
+        },
+        {
+          "x": -65.34,
+          "z": -723.77
+        },
+        {
+          "x": -73.87,
+          "z": -724.07
+        },
+        {
+          "x": -73.74,
+          "z": -711.77
+        },
+        {
+          "x": -86.11,
+          "z": -711.65
+        },
+        {
+          "x": -88.27,
+          "z": -714.69
+        },
+        {
+          "x": -88.52,
+          "z": -720.84
+        },
+        {
+          "x": -90.09,
+          "z": -723.71
+        },
+        {
+          "x": -97.84,
+          "z": -724.01
+        },
+        {
+          "x": -100.95,
+          "z": -726.87
+        },
+        {
+          "x": -101.07,
+          "z": -738.59
+        },
+        {
+          "x": -88.7,
+          "z": -738.52
+        },
+        {
+          "x": -85.96,
+          "z": -735.67
+        },
+        {
+          "x": -86.08,
+          "z": -728.17
+        },
+        {
+          "x": -84.12,
+          "z": -725.68
+        },
+        {
+          "x": -79.09,
+          "z": -725.94
+        },
+        {
+          "x": -76.03,
+          "z": -728.66
+        },
+        {
+          "x": -76.14,
+          "z": -738.66
+        },
+        {
+          "x": -68.1,
+          "z": -738.73
+        },
+        {
+          "x": -64.15,
+          "z": -738.78
+        },
+        {
+          "x": -61.41,
+          "z": -735.91
+        },
+        {
+          "x": -61.33,
+          "z": -728.61
+        },
+        {
+          "x": -59.96,
+          "z": -726.51
+        },
+        {
+          "x": -51.45,
+          "z": -726.22
+        },
+        {
+          "x": -48.33,
+          "z": -723.17
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired block flanking New Hostel courtyard.",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-05",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804255",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-06",
+      "osmWayId": 1270804260,
+      "osmName": "New Hostel 2",
+      "name": "New Hostel 2",
+      "shortName": "New Hostel 2",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.59859,
+        "lon": 78.122225
+      },
+      "position": {
+        "x": -158.33,
+        "y": 0,
+        "z": -696.51
+      },
+      "bbox": {
+        "minX": -174.26,
+        "maxX": -143.32,
+        "minZ": -722.38,
+        "maxZ": -670.51,
+        "widthM": 30.94,
+        "depthM": 51.87
+      },
+      "footprintAreaSqM": 840.4,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -174.26,
+          "z": -671.47
+        },
+        {
+          "x": -173.42,
+          "z": -683.74
+        },
+        {
+          "x": -170.72,
+          "z": -686.45
+        },
+        {
+          "x": -163.2,
+          "z": -685.75
+        },
+        {
+          "x": -160.96,
+          "z": -687.33
+        },
+        {
+          "x": -160,
+          "z": -695.75
+        },
+        {
+          "x": -172.34,
+          "z": -696.58
+        },
+        {
+          "x": -171.5,
+          "z": -708.85
+        },
+        {
+          "x": -168.29,
+          "z": -710.75
+        },
+        {
+          "x": -162.1,
+          "z": -710.52
+        },
+        {
+          "x": -159.09,
+          "z": -711.86
+        },
+        {
+          "x": -158.18,
+          "z": -719.51
+        },
+        {
+          "x": -155.09,
+          "z": -722.38
+        },
+        {
+          "x": -143.32,
+          "z": -721.59
+        },
+        {
+          "x": -144.35,
+          "z": -709.33
+        },
+        {
+          "x": -147.42,
+          "z": -706.84
+        },
+        {
+          "x": -154.94,
+          "z": -707.53
+        },
+        {
+          "x": -157.58,
+          "z": -705.78
+        },
+        {
+          "x": -157.72,
+          "z": -700.78
+        },
+        {
+          "x": -155.22,
+          "z": -697.54
+        },
+        {
+          "x": -145.2,
+          "z": -696.86
+        },
+        {
+          "x": -145.75,
+          "z": -688.89
+        },
+        {
+          "x": -146.01,
+          "z": -684.97
+        },
+        {
+          "x": -149.09,
+          "z": -682.48
+        },
+        {
+          "x": -156.42,
+          "z": -682.97
+        },
+        {
+          "x": -158.64,
+          "z": -681.78
+        },
+        {
+          "x": -159.6,
+          "z": -673.37
+        },
+        {
+          "x": -162.88,
+          "z": -670.51
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired footprint; official HCU name assignment pending confirmation.",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-06",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804260",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-07",
+      "osmWayId": 1270804253,
+      "osmName": "Vishveshwaraiah Hostel",
+      "name": "Visweswaraya Hostel",
+      "shortName": "Visweswaraya",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.59851,
+        "lon": 78.12268
+      },
+      "position": {
+        "x": -110.05,
+        "y": 0,
+        "z": -687.58
+      },
+      "bbox": {
+        "minX": -136.38,
+        "maxX": -83.63,
+        "minZ": -700.69,
+        "maxZ": -673.55,
+        "widthM": 52.75,
+        "depthM": 27.14
+      },
+      "footprintAreaSqM": 840.7,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -83.7,
+          "z": -673.74
+        },
+        {
+          "x": -96.08,
+          "z": -673.62
+        },
+        {
+          "x": -99,
+          "z": -676.09
+        },
+        {
+          "x": -98.89,
+          "z": -683.58
+        },
+        {
+          "x": -100.65,
+          "z": -685.68
+        },
+        {
+          "x": -109.16,
+          "z": -685.98
+        },
+        {
+          "x": -109.03,
+          "z": -673.69
+        },
+        {
+          "x": -121.4,
+          "z": -673.55
+        },
+        {
+          "x": -123.56,
+          "z": -676.61
+        },
+        {
+          "x": -123.81,
+          "z": -682.75
+        },
+        {
+          "x": -125.39,
+          "z": -685.63
+        },
+        {
+          "x": -133.13,
+          "z": -685.93
+        },
+        {
+          "x": -136.25,
+          "z": -688.78
+        },
+        {
+          "x": -136.38,
+          "z": -700.5
+        },
+        {
+          "x": -124,
+          "z": -700.44
+        },
+        {
+          "x": -121.27,
+          "z": -697.58
+        },
+        {
+          "x": -121.37,
+          "z": -690.09
+        },
+        {
+          "x": -119.42,
+          "z": -687.6
+        },
+        {
+          "x": -114.39,
+          "z": -687.85
+        },
+        {
+          "x": -111.33,
+          "z": -690.58
+        },
+        {
+          "x": -111.44,
+          "z": -700.57
+        },
+        {
+          "x": -103.4,
+          "z": -700.65
+        },
+        {
+          "x": -99.45,
+          "z": -700.69
+        },
+        {
+          "x": -96.71,
+          "z": -697.83
+        },
+        {
+          "x": -96.64,
+          "z": -690.52
+        },
+        {
+          "x": -95.27,
+          "z": -688.43
+        },
+        {
+          "x": -86.75,
+          "z": -688.13
+        },
+        {
+          "x": -83.63,
+          "z": -685.09
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired block (OSM spelling: Vishveshwaraiah Hostel).",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-07",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804253",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-NEW-08",
+      "osmWayId": 1270804254,
+      "osmName": "Bhabha Hostel",
+      "name": "Bhabha Hostel",
+      "shortName": "Bhabha",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.598508,
+        "lon": 78.12334
+      },
+      "position": {
+        "x": -40.01,
+        "y": 0,
+        "z": -687.39
+      },
+      "bbox": {
+        "minX": -66.33,
+        "maxX": -13.59,
+        "minZ": -700.5,
+        "maxZ": -673.38,
+        "widthM": 52.74,
+        "depthM": 27.12
+      },
+      "footprintAreaSqM": 840.6,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": -13.67,
+          "z": -673.55
+        },
+        {
+          "x": -26.04,
+          "z": -673.43
+        },
+        {
+          "x": -28.96,
+          "z": -675.9
+        },
+        {
+          "x": -28.84,
+          "z": -683.39
+        },
+        {
+          "x": -30.6,
+          "z": -685.5
+        },
+        {
+          "x": -39.12,
+          "z": -685.8
+        },
+        {
+          "x": -39,
+          "z": -673.5
+        },
+        {
+          "x": -51.37,
+          "z": -673.38
+        },
+        {
+          "x": -53.52,
+          "z": -676.42
+        },
+        {
+          "x": -53.78,
+          "z": -682.56
+        },
+        {
+          "x": -55.36,
+          "z": -685.44
+        },
+        {
+          "x": -63.1,
+          "z": -685.74
+        },
+        {
+          "x": -66.21,
+          "z": -688.6
+        },
+        {
+          "x": -66.33,
+          "z": -700.32
+        },
+        {
+          "x": -53.96,
+          "z": -700.25
+        },
+        {
+          "x": -51.22,
+          "z": -697.39
+        },
+        {
+          "x": -51.34,
+          "z": -689.9
+        },
+        {
+          "x": -49.37,
+          "z": -687.42
+        },
+        {
+          "x": -44.36,
+          "z": -687.67
+        },
+        {
+          "x": -41.29,
+          "z": -690.39
+        },
+        {
+          "x": -41.39,
+          "z": -700.38
+        },
+        {
+          "x": -33.36,
+          "z": -700.46
+        },
+        {
+          "x": -29.4,
+          "z": -700.5
+        },
+        {
+          "x": -26.67,
+          "z": -697.64
+        },
+        {
+          "x": -26.59,
+          "z": -690.33
+        },
+        {
+          "x": -25.22,
+          "z": -688.24
+        },
+        {
+          "x": -16.71,
+          "z": -687.95
+        },
+        {
+          "x": -13.59,
+          "z": -684.9
+        }
+      ],
+      "archNote": "10F GMP leaf-inspired block along south spine facing New Hostel Mess.",
+      "entranceNodeId": "S02-NODE-IITH-RES-NEW-08",
+      "sources": [
+        "https://www.openstreetmap.org/way/1270804254",
+        "https://hostel.iith.ac.in/",
+        "https://www.theplan.it/eng/award-2018-housing/student-housing-iit-campus-hyderabad-india-1"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-01",
+      "osmWayId": 742764799,
+      "osmName": "Aryabhatta Hostel",
+      "name": "Aryabhatta Hostel",
+      "shortName": "Aryabhatta",
+      "category": "Girls/Old Hostel",
+      "cluster": "old_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597639,
+        "lon": 78.125492
+      },
+      "position": {
+        "x": 188.32,
+        "y": 0,
+        "z": -591.27
+      },
+      "bbox": {
+        "minX": 175.97,
+        "maxX": 200.02,
+        "minZ": -614.9,
+        "maxZ": -565.74,
+        "widthM": 24.05,
+        "depthM": 49.16
+      },
+      "footprintAreaSqM": 715.7,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 198.6,
+          "z": -614.77
+        },
+        {
+          "x": 185.76,
+          "z": -614.9
+        },
+        {
+          "x": 185.54,
+          "z": -605.4
+        },
+        {
+          "x": 176.15,
+          "z": -605.26
+        },
+        {
+          "x": 175.97,
+          "z": -589.5
+        },
+        {
+          "x": 185.37,
+          "z": -588.13
+        },
+        {
+          "x": 185.66,
+          "z": -580.15
+        },
+        {
+          "x": 178.94,
+          "z": -579.76
+        },
+        {
+          "x": 179.7,
+          "z": -565.74
+        },
+        {
+          "x": 192.2,
+          "z": -566.21
+        },
+        {
+          "x": 192.28,
+          "z": -579.6
+        },
+        {
+          "x": 200.02,
+          "z": -580.51
+        },
+        {
+          "x": 198.69,
+          "z": -592.44
+        },
+        {
+          "x": 189.35,
+          "z": -592.98
+        },
+        {
+          "x": 189.92,
+          "z": -601.89
+        },
+        {
+          "x": 198.93,
+          "z": -603.12
+        }
+      ],
+      "archNote": "6F modular Old Hostel block (16-vertex OSM plan, radiant cooling / concrete shading slabs).",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-01",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764799",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-02",
+      "osmWayId": 742764800,
+      "osmName": "Bhaskara Hostel",
+      "name": "Bhaskara Hostel",
+      "shortName": "Bhaskara",
+      "category": "Girls/Old Hostel",
+      "cluster": "old_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597736,
+        "lon": 78.126046
+      },
+      "position": {
+        "x": 247.15,
+        "y": 0,
+        "z": -601.96
+      },
+      "bbox": {
+        "minX": 220.38,
+        "maxX": 274.43,
+        "minZ": -615.73,
+        "maxZ": -587.43,
+        "widthM": 54.05,
+        "depthM": 28.3
+      },
+      "footprintAreaSqM": 895.4,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 220.38,
+          "z": -614.94
+        },
+        {
+          "x": 235.15,
+          "z": -615.18
+        },
+        {
+          "x": 236.01,
+          "z": -605.26
+        },
+        {
+          "x": 244.84,
+          "z": -603.56
+        },
+        {
+          "x": 245.4,
+          "z": -614.03
+        },
+        {
+          "x": 259.63,
+          "z": -615.73
+        },
+        {
+          "x": 261.49,
+          "z": -605.36
+        },
+        {
+          "x": 273.58,
+          "z": -603.56
+        },
+        {
+          "x": 274.43,
+          "z": -587.43
+        },
+        {
+          "x": 260.12,
+          "z": -588.93
+        },
+        {
+          "x": 258.15,
+          "z": -598.36
+        },
+        {
+          "x": 248.53,
+          "z": -598.76
+        },
+        {
+          "x": 248.53,
+          "z": -588.56
+        },
+        {
+          "x": 233.52,
+          "z": -589.78
+        },
+        {
+          "x": 232.96,
+          "z": -600.68
+        },
+        {
+          "x": 221.75,
+          "z": -601.25
+        }
+      ],
+      "archNote": "6F modular Old Hostel block overlooking central lawn & Recreation Room.",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-02",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764800",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-03",
+      "osmWayId": 742764801,
+      "osmName": "HOSTEL BLOCK C",
+      "name": "Hostel Block C",
+      "shortName": "Block C",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.597653,
+        "lon": 78.12651
+      },
+      "position": {
+        "x": 296.34,
+        "y": 0,
+        "z": -592.82
+      },
+      "bbox": {
+        "minX": 282.52,
+        "maxX": 309.84,
+        "minZ": -617.45,
+        "maxZ": -567.15,
+        "widthM": 27.32,
+        "depthM": 50.3
+      },
+      "footprintAreaSqM": 851.9,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 309.75,
+          "z": -617.45
+        },
+        {
+          "x": 294.48,
+          "z": -617.35
+        },
+        {
+          "x": 294.48,
+          "z": -609.03
+        },
+        {
+          "x": 283.66,
+          "z": -606.21
+        },
+        {
+          "x": 283.09,
+          "z": -591.48
+        },
+        {
+          "x": 294.19,
+          "z": -590.63
+        },
+        {
+          "x": 294.48,
+          "z": -583.85
+        },
+        {
+          "x": 284.23,
+          "z": -581.58
+        },
+        {
+          "x": 282.52,
+          "z": -567.15
+        },
+        {
+          "x": 296.75,
+          "z": -567.72
+        },
+        {
+          "x": 298.46,
+          "z": -578.18
+        },
+        {
+          "x": 309.84,
+          "z": -581.3
+        },
+        {
+          "x": 309.55,
+          "z": -593.19
+        },
+        {
+          "x": 298.46,
+          "z": -593.75
+        },
+        {
+          "x": 298.74,
+          "z": -601.39
+        },
+        {
+          "x": 308.71,
+          "z": -604.79
+        }
+      ],
+      "archNote": "6F Old Hostel block. Official scholar name (Charaka / Susruta / Vyasa / Brahmagupta) pending ground signage verification.",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-03",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764801",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-04",
+      "osmWayId": 742764802,
+      "osmName": "HOSTEL BLOCK D",
+      "name": "Hostel Block D",
+      "shortName": "Block D",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.597754,
+        "lon": 78.127016
+      },
+      "position": {
+        "x": 350.07,
+        "y": 0,
+        "z": -603.96
+      },
+      "bbox": {
+        "minX": 323.66,
+        "maxX": 374.74,
+        "minZ": -617.24,
+        "maxZ": -590.59,
+        "widthM": 51.08,
+        "depthM": 26.65
+      },
+      "footprintAreaSqM": 868.8,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 323.66,
+          "z": -616.95
+        },
+        {
+          "x": 323.66,
+          "z": -602.52
+        },
+        {
+          "x": 335.62,
+          "z": -602.51
+        },
+        {
+          "x": 336,
+          "z": -590.59
+        },
+        {
+          "x": 352.4,
+          "z": -590.92
+        },
+        {
+          "x": 352.13,
+          "z": -601.1
+        },
+        {
+          "x": 361.21,
+          "z": -601.39
+        },
+        {
+          "x": 362.08,
+          "z": -592.05
+        },
+        {
+          "x": 374.51,
+          "z": -592.03
+        },
+        {
+          "x": 374.74,
+          "z": -604.9
+        },
+        {
+          "x": 365.78,
+          "z": -605.63
+        },
+        {
+          "x": 364.65,
+          "z": -616.95
+        },
+        {
+          "x": 348.42,
+          "z": -617.24
+        },
+        {
+          "x": 347.85,
+          "z": -605.63
+        },
+        {
+          "x": 339.32,
+          "z": -606.21
+        },
+        {
+          "x": 339.03,
+          "z": -616.68
+        }
+      ],
+      "archNote": "6F Old Hostel block. Official scholar name pending ground signage verification.",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-04",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764802",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-05",
+      "osmWayId": 742764806,
+      "osmName": "Kautilya Block",
+      "name": "Kautilya Block (Block E)",
+      "shortName": "Kautilya",
+      "category": "Boys Hostel",
+      "cluster": "old_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597261,
+        "lon": 78.1271
+      },
+      "position": {
+        "x": 358.91,
+        "y": 0,
+        "z": -549.33
+      },
+      "bbox": {
+        "minX": 344.7,
+        "maxX": 373.3,
+        "minZ": -575.5,
+        "maxZ": -525.23,
+        "widthM": 28.6,
+        "depthM": 50.27
+      },
+      "footprintAreaSqM": 907.1,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 372.43,
+          "z": -575.5
+        },
+        {
+          "x": 356.24,
+          "z": -575.04
+        },
+        {
+          "x": 355.71,
+          "z": -563.06
+        },
+        {
+          "x": 344.7,
+          "z": -562
+        },
+        {
+          "x": 344.8,
+          "z": -547.59
+        },
+        {
+          "x": 356.29,
+          "z": -547.91
+        },
+        {
+          "x": 356.44,
+          "z": -538.79
+        },
+        {
+          "x": 345.81,
+          "z": -537.42
+        },
+        {
+          "x": 345.72,
+          "z": -525.23
+        },
+        {
+          "x": 360.11,
+          "z": -525.43
+        },
+        {
+          "x": 361.44,
+          "z": -534.63
+        },
+        {
+          "x": 373.3,
+          "z": -535.71
+        },
+        {
+          "x": 373.07,
+          "z": -549.65
+        },
+        {
+          "x": 361.94,
+          "z": -550.77
+        },
+        {
+          "x": 361.7,
+          "z": -560
+        },
+        {
+          "x": 372.81,
+          "z": -560.63
+        }
+      ],
+      "archNote": "6F Block E per OSM addr:housenumber; official HCU address locates Pavilion Block (HCU Office) between Kautilya and Vyasa.",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-05",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764806",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-06",
+      "osmWayId": 742764805,
+      "osmName": "HOSTEL BLOCK F",
+      "name": "Hostel Block F",
+      "shortName": "Block F",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.597228,
+        "lon": 78.126528
+      },
+      "position": {
+        "x": 298.23,
+        "y": 0,
+        "z": -545.74
+      },
+      "bbox": {
+        "minX": 271.7,
+        "maxX": 325.78,
+        "minZ": -559.4,
+        "maxZ": -531.66,
+        "widthM": 54.08,
+        "depthM": 27.74
+      },
+      "footprintAreaSqM": 806,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 271.7,
+          "z": -559.4
+        },
+        {
+          "x": 286.22,
+          "z": -558.27
+        },
+        {
+          "x": 288.5,
+          "z": -547.51
+        },
+        {
+          "x": 296.75,
+          "z": -546.66
+        },
+        {
+          "x": 296.75,
+          "z": -558.83
+        },
+        {
+          "x": 309.28,
+          "z": -558.55
+        },
+        {
+          "x": 312.97,
+          "z": -548.36
+        },
+        {
+          "x": 321.8,
+          "z": -546.38
+        },
+        {
+          "x": 325.78,
+          "z": -531.66
+        },
+        {
+          "x": 313.26,
+          "z": -533.64
+        },
+        {
+          "x": 308.13,
+          "z": -541.86
+        },
+        {
+          "x": 300.45,
+          "z": -543.55
+        },
+        {
+          "x": 297.89,
+          "z": -531.95
+        },
+        {
+          "x": 285.65,
+          "z": -534.21
+        },
+        {
+          "x": 283.38,
+          "z": -544.11
+        },
+        {
+          "x": 273.13,
+          "z": -546.95
+        }
+      ],
+      "archNote": "6F Old Hostel block (Apollo Pharmacy & Healthcenter adjacent at west end).",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-06",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764805",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-07",
+      "osmWayId": 742764804,
+      "osmName": "HOSTEL BLOCK G",
+      "name": "Hostel Block G",
+      "shortName": "Block G",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.597318,
+        "lon": 78.126096
+      },
+      "position": {
+        "x": 252.41,
+        "y": 0,
+        "z": -555.71
+      },
+      "bbox": {
+        "minX": 238.6,
+        "maxX": 267.06,
+        "minZ": -581.45,
+        "maxZ": -528.81,
+        "widthM": 28.46,
+        "depthM": 52.64
+      },
+      "footprintAreaSqM": 899.2,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 265.57,
+          "z": -581.45
+        },
+        {
+          "x": 251.97,
+          "z": -581.44
+        },
+        {
+          "x": 249.97,
+          "z": -571.25
+        },
+        {
+          "x": 239.16,
+          "z": -568.98
+        },
+        {
+          "x": 239.45,
+          "z": -553.99
+        },
+        {
+          "x": 250.83,
+          "z": -552.86
+        },
+        {
+          "x": 250.55,
+          "z": -545.22
+        },
+        {
+          "x": 238.87,
+          "z": -544.37
+        },
+        {
+          "x": 238.6,
+          "z": -528.81
+        },
+        {
+          "x": 251.68,
+          "z": -530.22
+        },
+        {
+          "x": 254.81,
+          "z": -541.26
+        },
+        {
+          "x": 264.77,
+          "z": -543.52
+        },
+        {
+          "x": 267.06,
+          "z": -557.38
+        },
+        {
+          "x": 255.1,
+          "z": -558.24
+        },
+        {
+          "x": 254.81,
+          "z": -565.03
+        },
+        {
+          "x": 265.35,
+          "z": -567.29
+        }
+      ],
+      "archNote": "6F Old Hostel block framing inner courtyard next to Tinker's Lab.",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-07",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764804",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-OLD-08",
+      "osmWayId": 742764803,
+      "osmName": "Varahamihra Hostel",
+      "name": "Varahamihira Hostel (Block H)",
+      "shortName": "Varahamihira",
+      "category": "Boys Hostel",
+      "cluster": "old_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597199,
+        "lon": 78.125636
+      },
+      "position": {
+        "x": 203.6,
+        "y": 0,
+        "z": -542.5
+      },
+      "bbox": {
+        "minX": 176.35,
+        "maxX": 229.57,
+        "minZ": -556.64,
+        "maxZ": -528.63,
+        "widthM": 53.22,
+        "depthM": 28.01
+      },
+      "footprintAreaSqM": 782.2,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 176.35,
+          "z": -556.64
+        },
+        {
+          "x": 190.87,
+          "z": -555.8
+        },
+        {
+          "x": 192.85,
+          "z": -545.33
+        },
+        {
+          "x": 202.53,
+          "z": -544.48
+        },
+        {
+          "x": 202.36,
+          "z": -555.23
+        },
+        {
+          "x": 214.86,
+          "z": -555.23
+        },
+        {
+          "x": 215.99,
+          "z": -543.9
+        },
+        {
+          "x": 229.57,
+          "z": -541.37
+        },
+        {
+          "x": 229,
+          "z": -530.05
+        },
+        {
+          "x": 219.04,
+          "z": -529.48
+        },
+        {
+          "x": 215.05,
+          "z": -540.52
+        },
+        {
+          "x": 205.66,
+          "z": -539.95
+        },
+        {
+          "x": 204.52,
+          "z": -528.63
+        },
+        {
+          "x": 192.29,
+          "z": -530.33
+        },
+        {
+          "x": 188.87,
+          "z": -540.23
+        },
+        {
+          "x": 177.77,
+          "z": -542.77
+        }
+      ],
+      "archNote": "6F Block H per OSM addr:housename=\"H Block Varahamihira\".",
+      "entranceNodeId": "S02-NODE-IITH-RES-OLD-08",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764803",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-GIRLS-01",
+      "osmWayId": 742763426,
+      "osmName": "Girls Hostel Block I - maitreyi",
+      "name": "Maitreyi Hostel (Block I)",
+      "shortName": "Maitreyi",
+      "category": "Girls Hostel",
+      "cluster": "old_girls_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.596219,
+        "lon": 78.125712
+      },
+      "position": {
+        "x": 211.67,
+        "y": 0,
+        "z": -434.02
+      },
+      "bbox": {
+        "minX": 185.53,
+        "maxX": 237.73,
+        "minZ": -447.89,
+        "maxZ": -420.22,
+        "widthM": 52.2,
+        "depthM": 27.67
+      },
+      "footprintAreaSqM": 878.1,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 185.53,
+          "z": -420.22
+        },
+        {
+          "x": 185.53,
+          "z": -432.52
+        },
+        {
+          "x": 188.24,
+          "z": -434.82
+        },
+        {
+          "x": 195.78,
+          "z": -434.82
+        },
+        {
+          "x": 197.52,
+          "z": -437.32
+        },
+        {
+          "x": 197.52,
+          "z": -444.44
+        },
+        {
+          "x": 200.42,
+          "z": -447.89
+        },
+        {
+          "x": 212.79,
+          "z": -447.89
+        },
+        {
+          "x": 213.17,
+          "z": -437.13
+        },
+        {
+          "x": 215.69,
+          "z": -435.59
+        },
+        {
+          "x": 220.72,
+          "z": -435.39
+        },
+        {
+          "x": 222.46,
+          "z": -437.71
+        },
+        {
+          "x": 222.65,
+          "z": -444.81
+        },
+        {
+          "x": 225.54,
+          "z": -447.7
+        },
+        {
+          "x": 237.73,
+          "z": -447.89
+        },
+        {
+          "x": 237.54,
+          "z": -435.78
+        },
+        {
+          "x": 235.21,
+          "z": -432.7
+        },
+        {
+          "x": 227.28,
+          "z": -432.33
+        },
+        {
+          "x": 225.54,
+          "z": -430.4
+        },
+        {
+          "x": 225.54,
+          "z": -423.28
+        },
+        {
+          "x": 223.61,
+          "z": -420.98
+        },
+        {
+          "x": 210.08,
+          "z": -420.22
+        },
+        {
+          "x": 210.27,
+          "z": -431.17
+        },
+        {
+          "x": 208.53,
+          "z": -432.9
+        },
+        {
+          "x": 202.73,
+          "z": -432.52
+        },
+        {
+          "x": 200.42,
+          "z": -430.21
+        },
+        {
+          "x": 200.61,
+          "z": -423.67
+        },
+        {
+          "x": 198.09,
+          "z": -420.22
+        }
+      ],
+      "archNote": "6F curved leaf-profile Girls Hostel Block I south-east of Hostel Circle.",
+      "entranceNodeId": "S02-NODE-IITH-RES-GIRLS-01",
+      "sources": [
+        "https://www.openstreetmap.org/way/742763426",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-GIRLS-02",
+      "osmWayId": 742763425,
+      "osmName": "Girls Hostel Block J ( gargi )",
+      "name": "Gargi Hostel (Block J)",
+      "shortName": "Gargi",
+      "category": "Girls Hostel",
+      "cluster": "old_girls_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.595849,
+        "lon": 78.12581
+      },
+      "position": {
+        "x": 222.11,
+        "y": 0,
+        "z": -393.08
+      },
+      "bbox": {
+        "minX": 195.72,
+        "maxX": 248.3,
+        "minZ": -406.27,
+        "maxZ": -378.98,
+        "widthM": 52.58,
+        "depthM": 27.29
+      },
+      "footprintAreaSqM": 840.5,
+      "floors": 6,
+      "heightM": 21.3,
+      "polygon": [
+        {
+          "x": 195.91,
+          "z": -378.98
+        },
+        {
+          "x": 208.28,
+          "z": -378.98
+        },
+        {
+          "x": 211.18,
+          "z": -381.48
+        },
+        {
+          "x": 210.99,
+          "z": -388.97
+        },
+        {
+          "x": 212.73,
+          "z": -391.09
+        },
+        {
+          "x": 221.24,
+          "z": -391.48
+        },
+        {
+          "x": 221.24,
+          "z": -379.18
+        },
+        {
+          "x": 233.61,
+          "z": -379.18
+        },
+        {
+          "x": 235.73,
+          "z": -382.24
+        },
+        {
+          "x": 235.92,
+          "z": -388.4
+        },
+        {
+          "x": 237.47,
+          "z": -391.29
+        },
+        {
+          "x": 245.21,
+          "z": -391.66
+        },
+        {
+          "x": 248.3,
+          "z": -394.55
+        },
+        {
+          "x": 248.3,
+          "z": -406.27
+        },
+        {
+          "x": 235.92,
+          "z": -406.08
+        },
+        {
+          "x": 233.22,
+          "z": -403.2
+        },
+        {
+          "x": 233.41,
+          "z": -395.7
+        },
+        {
+          "x": 231.48,
+          "z": -393.2
+        },
+        {
+          "x": 226.45,
+          "z": -393.4
+        },
+        {
+          "x": 223.36,
+          "z": -396.09
+        },
+        {
+          "x": 223.36,
+          "z": -406.08
+        },
+        {
+          "x": 215.33,
+          "z": -406.08
+        },
+        {
+          "x": 211.37,
+          "z": -406.08
+        },
+        {
+          "x": 208.66,
+          "z": -403.2
+        },
+        {
+          "x": 208.66,
+          "z": -395.89
+        },
+        {
+          "x": 207.31,
+          "z": -393.78
+        },
+        {
+          "x": 198.8,
+          "z": -393.4
+        },
+        {
+          "x": 195.72,
+          "z": -390.32
+        }
+      ],
+      "archNote": "6F curved leaf-profile Girls Hostel Block J adjacent to Maitreyi.",
+      "entranceNodeId": "S02-NODE-IITH-RES-GIRLS-02",
+      "sources": [
+        "https://www.openstreetmap.org/way/742763425",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-ADD-01",
+      "osmWayId": 1021365360,
+      "osmName": "Kapila Block",
+      "name": "Kapila Block (Project Staff & Interns)",
+      "shortName": "Kapila",
+      "category": "Shared / Staff Hostel",
+      "cluster": "additional_hostels",
+      "status": "PARTIALLY_VERIFIED",
+      "coordinates": {
+        "lat": 17.600092,
+        "lon": 78.125889
+      },
+      "position": {
+        "x": 230.41,
+        "y": 0,
+        "z": -862.73
+      },
+      "bbox": {
+        "minX": 179.41,
+        "maxX": 305.65,
+        "minZ": -920.06,
+        "maxZ": -793.02,
+        "widthM": 126.24,
+        "depthM": 127.04
+      },
+      "footprintAreaSqM": 13711.6,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": 179.8,
+          "z": -919.3
+        },
+        {
+          "x": 179.41,
+          "z": -876.44
+        },
+        {
+          "x": 205.58,
+          "z": -874.53
+        },
+        {
+          "x": 207.12,
+          "z": -793.02
+        },
+        {
+          "x": 305.65,
+          "z": -793.02
+        },
+        {
+          "x": 304.88,
+          "z": -920.06
+        }
+      ],
+      "archNote": "OSM 126×127 m compound; listed in BOTH Girls and Boys HCU rosters (dual-sharing block for interns/staff).",
+      "entranceNodeId": "S02-NODE-IITH-RES-ADD-01",
+      "sources": [
+        "https://www.openstreetmap.org/way/1021365360",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-RES-ADD-02",
+      "osmWayId": 1021365358,
+      "osmName": "Ramanuja Hostel",
+      "name": "Ramanuja Hostel (East Compound Footprint)",
+      "shortName": "Ramanuja (E)",
+      "category": "Additional Hostel",
+      "cluster": "additional_hostels",
+      "status": "PENDING_VERIFICATION",
+      "coordinates": {
+        "lat": 17.59896,
+        "lon": 78.126478
+      },
+      "position": {
+        "x": 292.91,
+        "y": 0,
+        "z": -737.4
+      },
+      "bbox": {
+        "minX": 277.8,
+        "maxX": 308.66,
+        "minZ": -766.84,
+        "maxZ": -707.75,
+        "widthM": 30.86,
+        "depthM": 59.09
+      },
+      "footprintAreaSqM": 1710.3,
+      "floors": 10,
+      "heightM": 34.5,
+      "polygon": [
+        {
+          "x": 278.87,
+          "z": -766.68
+        },
+        {
+          "x": 277.8,
+          "z": -707.75
+        },
+        {
+          "x": 306.29,
+          "z": -708.34
+        },
+        {
+          "x": 308.66,
+          "z": -766.84
+        }
+      ],
+      "archNote": "Legacy 4-vertex OSM polygon east of Old Hostel Mess; overlaps/conflicts in name with New Hostels way/1270804258. Retained pending field verification.",
+      "entranceNodeId": "S02-NODE-IITH-RES-ADD-02",
+      "sources": [
+        "https://www.openstreetmap.org/way/1021365358",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-DIN-MESS-A",
+      "osmWayId": 742763407,
+      "osmName": "Old Hostel Mess",
+      "name": "Mess A — Old Hostel Mess",
+      "shortName": "Mess A",
+      "category": "Dining Hall",
+      "cluster": "mess_a",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.598333,
+        "lon": 78.125659
+      },
+      "position": {
+        "x": 206.01,
+        "y": 0,
+        "z": -668.02
+      },
+      "bbox": {
+        "minX": 168.67,
+        "maxX": 243.05,
+        "minZ": -689.22,
+        "maxZ": -645.93,
+        "widthM": 74.38,
+        "depthM": 43.29
+      },
+      "footprintAreaSqM": 3095.5,
+      "floors": 2,
+      "heightM": 8.1,
+      "polygon": [
+        {
+          "x": 169.27,
+          "z": -689.22
+        },
+        {
+          "x": 243.05,
+          "z": -688.62
+        },
+        {
+          "x": 243.05,
+          "z": -648.33
+        },
+        {
+          "x": 168.67,
+          "z": -645.93
+        }
+      ],
+      "archNote": "2F 74×43 m dining hall serving Old Hostels & eastern zone (OSM opening_hours 07:30-22:00).",
+      "entranceNodeId": "S02-NODE-IITH-DIN-MESS-A",
+      "sources": [
+        "https://www.openstreetmap.org/way/742763407",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-DIN-MESS-B",
+      "osmWayId": 1214028278,
+      "osmName": "New Hostel Mess",
+      "name": "Mess B — New Hostel Mess",
+      "shortName": "Mess B",
+      "category": "Dining Hall",
+      "cluster": "mess_b",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597892,
+        "lon": 78.122735
+      },
+      "position": {
+        "x": -104.25,
+        "y": 0,
+        "z": -619.27
+      },
+      "bbox": {
+        "minX": -138.36,
+        "maxX": -70.15,
+        "minZ": -637.15,
+        "maxZ": -601.86,
+        "widthM": 68.21,
+        "depthM": 35.29
+      },
+      "footprintAreaSqM": 2217.7,
+      "floors": 2,
+      "heightM": 8.1,
+      "polygon": [
+        {
+          "x": -138.36,
+          "z": -637.15
+        },
+        {
+          "x": -135.56,
+          "z": -602.77
+        },
+        {
+          "x": -72.95,
+          "z": -601.86
+        },
+        {
+          "x": -70.15,
+          "z": -635.29
+        }
+      ],
+      "archNote": "2F 68×35 m dining hall serving New Hostels & western zone.",
+      "entranceNodeId": "S02-NODE-IITH-DIN-MESS-B",
+      "sources": [
+        "https://www.openstreetmap.org/way/1214028278",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-AMN-TINKERS",
+      "osmWayId": 742764807,
+      "osmName": "TINKER'S LAB",
+      "name": "Tinker's Lab",
+      "shortName": "Tinker's Lab",
+      "category": "Amenity",
+      "cluster": "old_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597467,
+        "lon": 78.125809
+      },
+      "position": {
+        "x": 221.97,
+        "y": 0,
+        "z": -572.2
+      },
+      "bbox": {
+        "minX": 214.21,
+        "maxX": 229.86,
+        "minZ": -579.49,
+        "maxZ": -564.49,
+        "widthM": 15.65,
+        "depthM": 15
+      },
+      "footprintAreaSqM": 202.5,
+      "floors": 1,
+      "heightM": 4.8,
+      "polygon": [
+        {
+          "x": 214.21,
+          "z": -579.2
+        },
+        {
+          "x": 228.16,
+          "z": -579.49
+        },
+        {
+          "x": 229.86,
+          "z": -565.62
+        },
+        {
+          "x": 215.63,
+          "z": -564.49
+        }
+      ],
+      "archNote": "1F innovation maker lab embedded in Old Hostel courtyard.",
+      "entranceNodeId": "S02-NODE-IITH-AMN-TINKERS",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764807",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-AMN-REC",
+      "osmWayId": 742764808,
+      "osmName": "RECREATION ROOM",
+      "name": "Hostel Recreation Room",
+      "shortName": "Rec Room",
+      "category": "Amenity",
+      "cluster": "old_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597658,
+        "lon": 78.125763
+      },
+      "position": {
+        "x": 217.06,
+        "y": 0,
+        "z": -593.28
+      },
+      "bbox": {
+        "minX": 209.95,
+        "maxX": 224.18,
+        "minZ": -600.14,
+        "maxZ": -586,
+        "widthM": 14.23,
+        "depthM": 14.14
+      },
+      "footprintAreaSqM": 187.6,
+      "floors": 2,
+      "heightM": 8.1,
+      "polygon": [
+        {
+          "x": 209.95,
+          "z": -600.14
+        },
+        {
+          "x": 223.6,
+          "z": -600.14
+        },
+        {
+          "x": 224.18,
+          "z": -586.85
+        },
+        {
+          "x": 210.51,
+          "z": -586
+        }
+      ],
+      "archNote": "2F indoor games/recreation pavilion inside Old Hostel quad.",
+      "entranceNodeId": "S02-NODE-IITH-AMN-REC",
+      "sources": [
+        "https://www.openstreetmap.org/way/742764808",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    },
+    {
+      "id": "IITH-AMN-GYM",
+      "osmWayId": 1021365359,
+      "osmName": "Gym and Fitness",
+      "name": "Gym and Fitness Centre",
+      "shortName": "Hostel Gym",
+      "category": "Amenity",
+      "cluster": "additional_hostels",
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.599921,
+        "lon": 78.1255
+      },
+      "position": {
+        "x": 189.13,
+        "y": 0,
+        "z": -843.82
+      },
+      "bbox": {
+        "minX": 180.95,
+        "maxX": 197.12,
+        "minZ": -854.24,
+        "maxZ": -833.2,
+        "widthM": 16.17,
+        "depthM": 21.04
+      },
+      "footprintAreaSqM": 325,
+      "floors": 2,
+      "heightM": 8.1,
+      "polygon": [
+        {
+          "x": 180.95,
+          "z": -854.24
+        },
+        {
+          "x": 181.72,
+          "z": -833.2
+        },
+        {
+          "x": 197.12,
+          "z": -833.59
+        },
+        {
+          "x": 196.72,
+          "z": -854.24
+        }
+      ],
+      "archNote": "2F fitness pavilion north of Old Hostel Mess near Kapila.",
+      "entranceNodeId": "S02-NODE-IITH-AMN-GYM",
+      "sources": [
+        "https://www.openstreetmap.org/way/1021365359",
+        "https://hostel.iith.ac.in/",
+        "https://hostel.iith.ac.in/gallery/index.html"
+      ]
+    }
+  ],
+  "hcu": {
+    "id": "IITH-RES-HCU-001",
+    "name": "Hostel Coordinating Unit (HCU) / Pavilion Block",
+    "shortName": "HCU Pavilion",
+    "category": "Office",
+    "cluster": "hcu",
+    "position": {
+      "x": 332,
+      "y": 0,
+      "z": -568
+    },
+    "coordinates": {
+      "lat": 17.597429,
+      "lon": 78.126846
+    },
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Anchored in courtyard between Kautilya Block (Block E, way/742764806) and central Old Hostel row per official HCU address (hostel.iith.ac.in/contact-us/). No standalone OSM polygon mapped."
+  },
+  "hostelCircle": {
+    "id": "IITH-RES-CIRCLE-001",
+    "name": "Hostel Circle & Bus Stop",
+    "osmNodeId": 11728400508,
+    "position": {
+      "x": 182.14,
+      "y": 0,
+      "z": -496.73
+    },
+    "coordinates": {
+      "lat": 17.596785,
+      "lon": 78.125434
+    },
+    "radiusM": 18,
+    "status": "VERIFIED",
+    "note": "Exact Hostel Circle Bus Stop node (shelter=yes, lit=yes, bench=yes, bin=yes)."
+  },
+  "foodAndServicePois": [
+    {
+      "id": "IITH-POI-CHAI-AMRUTH",
+      "name": "Chai Amruth",
+      "kind": "cafe",
+      "osmNodeId": 11801404855,
+      "pos": {
+        "x": -62.73,
+        "z": -731.13
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.598903,
+        "lon": 78.123126
+      },
+      "position": {
+        "x": -62.73,
+        "y": 0,
+        "z": -731.13
+      }
+    },
+    {
+      "id": "IITH-POI-AMUL",
+      "name": "Amul Ice Cream Parlour",
+      "kind": "food",
+      "osmNodeId": 11813537800,
+      "pos": {
+        "x": 334.79,
+        "z": -469.63
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.59654,
+        "lon": 78.126872
+      },
+      "position": {
+        "x": 334.79,
+        "y": 0,
+        "z": -469.63
+      }
+    },
+    {
+      "id": "IITH-POI-DOMINOS",
+      "name": "Domino's Pizza",
+      "kind": "food",
+      "osmNodeId": 11801416080,
+      "pos": {
+        "x": 374.67,
+        "z": -508
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.596887,
+        "lon": 78.127248
+      },
+      "position": {
+        "x": 374.67,
+        "y": 0,
+        "z": -508
+      }
+    },
+    {
+      "id": "IITH-POI-ROLLZONE",
+      "name": "Roll Zone",
+      "kind": "food",
+      "osmNodeId": 11801416081,
+      "pos": {
+        "x": 375.06,
+        "z": -520.44
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597,
+        "lon": 78.127252
+      },
+      "position": {
+        "x": 375.06,
+        "y": 0,
+        "z": -520.44
+      }
+    },
+    {
+      "id": "IITH-POI-APOLLO",
+      "name": "Apollo Pharmacy",
+      "kind": "pharmacy",
+      "osmNodeId": 6956976770,
+      "pos": {
+        "x": 299.52,
+        "z": -550.84
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597274,
+        "lon": 78.12654
+      },
+      "position": {
+        "x": 299.52,
+        "y": 0,
+        "z": -550.84
+      }
+    },
+    {
+      "id": "IITH-POI-HEALTH",
+      "name": "IIT Hyderabad Healthcenter",
+      "kind": "clinic",
+      "osmNodeId": 6957016211,
+      "pos": {
+        "x": 285.85,
+        "z": -550.56
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597272,
+        "lon": 78.126411
+      },
+      "position": {
+        "x": 285.85,
+        "y": 0,
+        "z": -550.56
+      }
+    },
+    {
+      "id": "IITH-POI-SALON",
+      "name": "Glo Unisex Salon Spa",
+      "kind": "shop",
+      "osmNodeId": 6953222190,
+      "pos": {
+        "x": 352.75,
+        "z": -450.07
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.596364,
+        "lon": 78.127042
+      },
+      "position": {
+        "x": 352.75,
+        "y": 0,
+        "z": -450.07
+      }
+    },
+    {
+      "id": "IITH-POI-WET-CANTEEN",
+      "name": "Wet Canteen",
+      "kind": "canteen",
+      "osmNodeId": null,
+      "pos": {
+        "x": 205,
+        "z": -462
+      },
+      "status": "PENDING_VERIFICATION",
+      "coordinates": {
+        "lat": 17.596471,
+        "lon": 78.125649
+      },
+      "position": {
+        "x": 205,
+        "y": 0,
+        "z": -462
+      }
+    },
+    {
+      "id": "IITH-POI-NESCAFE",
+      "name": "NESCAFÉ Outlet",
+      "kind": "cafe",
+      "osmNodeId": null,
+      "pos": {
+        "x": 162,
+        "z": -474
+      },
+      "status": "PENDING_VERIFICATION",
+      "coordinates": {
+        "lat": 17.59658,
+        "lon": 78.125244
+      },
+      "position": {
+        "x": 162,
+        "y": 0,
+        "z": -474
+      }
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "manifestVersion": "2.0.0",
+  "sector": "Sector 01 — Central Academic Core (Upgraded)",
+  "institute": "Indian Institute of Technology Hyderabad (IITH), Kandi, Sangareddy, Telangana 502284",
+  "licensingPolicy": "Source catalog metadata only. No AI-generated reference images and no copyrighted photographs are downloaded, bundled, or applied as 3D textures. All 3D PBR textures are procedurally synthesized on HTML5 Canvas.",
+  "buildings": [
+    {
+      "id": "IITH-AC-001",
+      "name": "Admin Block / Hall of Fame",
+      "osmWayId": 1249792332,
+      "status": "PARTIALLY_VERIFIED",
+      "references": [
+        {
+          "refId": "ADM-01",
+          "buildingId": "IITH-AC-001",
+          "url": "https://www.iith.ac.in/visit/",
+          "source": "IIT Hyderabad Official Campus Visit Portal",
+          "angle": "Overview / Entrance context",
+          "imageDate": "2024–2026",
+          "licenseStatus": "Official reference link only (do not redistribute)",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "ADM-02",
+          "buildingId": "IITH-AC-001",
+          "url": "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+          "source": "IITH Public Relations Official Brochure 2026",
+          "angle": "Campus overview / facade typology",
+          "imageDate": "2026",
+          "licenseStatus": "Reference link only",
+          "confidence": "MEDIUM"
+        },
+        {
+          "refId": "ADM-03",
+          "buildingId": "IITH-AC-001",
+          "url": "https://archello.com/",
+          "source": "Archello / Indo-Japanese Campus Architecture Archive",
+          "angle": "Concrete overhangs & canopy typology",
+          "imageDate": "Unknown",
+          "licenseStatus": "Reference link only",
+          "confidence": "MEDIUM"
+        },
+        {
+          "refId": "ADM-04",
+          "buildingId": "IITH-AC-001",
+          "url": "https://www.openstreetmap.org/way/1249792332",
+          "source": "OpenStreetMap Surveyed Building Footprint",
+          "angle": "Top-down nadir footprint (12 vertices)",
+          "imageDate": "Live Overpass API",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-002",
+      "name": "Knowledge Resource Centre (KRC)",
+      "osmWayId": 1249792333,
+      "status": "VERIFIED",
+      "references": [
+        {
+          "refId": "KRC-01",
+          "buildingId": "IITH-AC-002",
+          "url": "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+          "source": "IITH Official Brochure 2026 — KRC GRIHA-4 & Architecture",
+          "angle": "Exterior arches, dry-stone cladding (11 m), angled fins, 4 hypar shells + rooftop solar PV, Japanese garden courtyard",
+          "imageDate": "2026",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "KRC-02",
+          "buildingId": "IITH-AC-002",
+          "url": "https://library.iith.ac.in/",
+          "source": "IIT Hyderabad Knowledge Resource Centre Official Website",
+          "angle": "Main entrance, atrium, tiered reading hall (relocated March 27, 2024; 9,325.61 sq.m)",
+          "imageDate": "2024–2026",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "KRC-03",
+          "buildingId": "IITH-AC-002",
+          "url": "https://www.u-tokyo.ac.jp/",
+          "source": "UTokyo-IIS / JICA Collaboration Record (Yoshiyuki Kawazoe)",
+          "angle": "Architectural concept ('repository of knowledge resembling a valley')",
+          "imageDate": "Unknown",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "KRC-04",
+          "buildingId": "IITH-AC-002",
+          "url": "https://commons.wikimedia.org/wiki/Category:IIT_Hyderabad",
+          "source": "Wikimedia Commons — IIT Hyderabad",
+          "angle": "Exterior & campus facade views",
+          "imageDate": "Various",
+          "licenseStatus": "CC-BY-SA (referenced as URL only, not bundled)",
+          "confidence": "MEDIUM"
+        },
+        {
+          "refId": "KRC-05",
+          "buildingId": "IITH-AC-002",
+          "url": "https://www.openstreetmap.org/way/1249792333",
+          "source": "OpenStreetMap Surveyed Building Footprint",
+          "angle": "Top-down nadir square footprint (61.55×61.22 m)",
+          "imageDate": "Live Overpass API",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-003",
+      "name": "Lecture Hall Complex (LHC)",
+      "osmWayId": 1249792334,
+      "status": "VERIFIED",
+      "references": [
+        {
+          "refId": "LHC-01",
+          "buildingId": "IITH-AC-003",
+          "url": "https://www.ccba.in/project/indian-institute-of-technology-%28iit%29",
+          "source": "CCBA Designs Official Monograph (Prof. Christopher Charles Benninger)",
+          "angle": "Aerial, central spine street, curved white RC shear walls, 15 auditoria",
+          "imageDate": "2024–2025",
+          "licenseStatus": "Copyrighted firm portfolio — URL reference only",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "LHC-02",
+          "buildingId": "IITH-AC-003",
+          "url": "https://www.archdaily.com/1027596/lecture-hall-complex-iit-hyderabad-ccba-designs",
+          "source": "ArchDaily Project Feature #1027596 (Credits: Ramprasad Akkisetti, Ashish Bhonde, Achyuth Rb, Venessa Thomas Image)",
+          "angle": "Front, rear, side, aerial, central street, stairs, ramps, clerestory skylights, night views",
+          "imageDate": "2025",
+          "licenseStatus": "Copyrighted editorial photography — URL & credit only",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "LHC-03",
+          "buildingId": "IITH-AC-003",
+          "url": "https://www.openstreetmap.org/way/1249792334",
+          "source": "OpenStreetMap Surveyed Building Footprint",
+          "angle": "Top-down nadir curved footprint (37 vertices, 191.3×76.3 m)",
+          "imageDate": "Live Overpass API",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-004",
+      "name": "Department of Design (DoD)",
+      "osmWayId": 1252801129,
+      "status": "PARTIALLY_VERIFIED",
+      "references": [
+        {
+          "refId": "DOD-01",
+          "buildingId": "IITH-AC-004",
+          "url": "https://design.iith.ac.in/about/facilities/",
+          "source": "Department of Design Official Facilities Page",
+          "angle": "Studio interiors, workshops & campus context",
+          "imageDate": "2024–2026",
+          "licenseStatus": "Official reference link only",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "DOD-02",
+          "buildingId": "IITH-AC-004",
+          "url": "https://code.design.iith.ac.in/about",
+          "source": "Department of Design — About",
+          "angle": "Climate-responsive Indo-Japanese architectural philosophy",
+          "imageDate": "Unknown",
+          "licenseStatus": "Reference link only",
+          "confidence": "MEDIUM"
+        },
+        {
+          "refId": "DOD-03",
+          "buildingId": "IITH-AC-004",
+          "url": "https://www.arcop.co.in/",
+          "source": "ARCOP Academic Quad Masterplan Context",
+          "angle": "Academic block facade & louver shading language",
+          "imageDate": "Unknown",
+          "licenseStatus": "Reference link only",
+          "confidence": "MEDIUM"
+        },
+        {
+          "refId": "DOD-04",
+          "buildingId": "IITH-AC-004",
+          "url": "https://www.openstreetmap.org/way/1252801129",
+          "source": "OpenStreetMap Surveyed Building Footprint",
+          "angle": "Top-down nadir L-plan (7 vertices, building:levels=4)",
+          "imageDate": "Live Overpass API",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-005",
+      "name": "Research Centre / Research Centers Complex (RCC)",
+      "osmWayId": 1110938613,
+      "status": "PENDING_VERIFICATION",
+      "references": [
+        {
+          "refId": "RES-01",
+          "buildingId": "IITH-AC-005",
+          "url": "https://www.openstreetmap.org/way/1110938613",
+          "source": "OpenStreetMap Surveyed Building Footprint",
+          "angle": "Top-down nadir faceted footprint (10 vertices, 54.3×72.0 m)",
+          "imageDate": "Live Overpass API",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "RES-02",
+          "buildingId": "IITH-AC-005",
+          "url": "https://www.openstreetmap.org/way/1215695221",
+          "source": "OpenStreetMap Way 1215695221 — 'Road to RCC'",
+          "angle": "Access road vector directly meeting east flank (x=100.08, z=-235.87), verifying RCC identity",
+          "imageDate": "Live Overpass API",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH"
+        },
+        {
+          "refId": "RES-03",
+          "buildingId": "IITH-AC-005",
+          "url": "https://www.jica.go.jp/",
+          "source": "JICA / IITH Masterplan Research Complex Context",
+          "angle": "Typology note only (G+3/G+4 exposed concrete & steel bracing; specific multi-angle photos still pending)",
+          "imageDate": "Unknown",
+          "licenseStatus": "Reference link only",
+          "confidence": "LOW"
+        }
+      ]
+    }
+  ]
+}

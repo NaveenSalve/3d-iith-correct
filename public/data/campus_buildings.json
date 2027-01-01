@@ -1,0 +1,5266 @@
+[
+  {
+    "id": "IITH-OSM-742438559",
+    "osmId": 742438559,
+    "name": "Academic Block A",
+    "shortName": "Academic Block A",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -43.33,
+      "y": 0,
+      "z": -261.39
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 87.81,
+      "depth": 44.38
+    },
+    "polygon": [
+      {
+        "x": -89.28,
+        "z": -279.39
+      },
+      {
+        "x": -32.92,
+        "z": -278.91
+      },
+      {
+        "x": -2.22,
+        "z": -278.65
+      },
+      {
+        "x": -2.22,
+        "z": -235.01
+      },
+      {
+        "x": -90.03,
+        "z": -235.01
+      }
+    ],
+    "floors": 7,
+    "height": 28.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "7-story Indo-Japanese exposed RC courtyard block with deep brise-soleil",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742438559 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742438559"
+  },
+  {
+    "id": "IITH-OSM-742763190",
+    "osmId": 742763190,
+    "name": "Academic Block B",
+    "shortName": "Academic Block B",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -144.77,
+      "y": 0,
+      "z": -319.63
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 55.72,
+      "depth": 83.87
+    },
+    "polygon": [
+      {
+        "x": -109.85,
+        "z": -355.97
+      },
+      {
+        "x": -141.4,
+        "z": -357.02
+      },
+      {
+        "x": -145.33,
+        "z": -361.46
+      },
+      {
+        "x": -159.27,
+        "z": -360.67
+      },
+      {
+        "x": -158.74,
+        "z": -343.43
+      },
+      {
+        "x": -164.78,
+        "z": -342.64
+      },
+      {
+        "x": -164.52,
+        "z": -298.48
+      },
+      {
+        "x": -157.17,
+        "z": -298.23
+      },
+      {
+        "x": -157.17,
+        "z": -277.59
+      },
+      {
+        "x": -134.82,
+        "z": -277.59
+      },
+      {
+        "x": -135.08,
+        "z": -280.98
+      },
+      {
+        "x": -109.06,
+        "z": -281.5
+      }
+    ],
+    "floors": 6,
+    "height": 24.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Multi-story concrete academic block with recessed window ribbons",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742763190 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742763190"
+  },
+  {
+    "id": "IITH-OSM-742763191",
+    "osmId": 742763191,
+    "name": "Academic Block C",
+    "shortName": "Academic Block C",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -37.86,
+      "y": 0,
+      "z": -383.44
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 69.27,
+      "depth": 36.79
+    },
+    "polygon": [
+      {
+        "x": -4.15,
+        "z": -401.75
+      },
+      {
+        "x": -2.97,
+        "z": -365.8
+      },
+      {
+        "x": -72.07,
+        "z": -364.96
+      },
+      {
+        "x": -72.24,
+        "z": -401.24
+      }
+    ],
+    "floors": 7,
+    "height": 28.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "7-story concrete academic wing housing departments, Shiru Cafe & iTIC offices",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742763191 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742763191"
+  },
+  {
+    "id": "IITH-OSM-742763192",
+    "osmId": 742763192,
+    "name": "C Block Annex",
+    "shortName": "C Block Annex",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -92.04,
+      "y": 0,
+      "z": -379.51
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 31.8,
+      "depth": 37.02
+    },
+    "polygon": [
+      {
+        "x": -108.04,
+        "z": -397.74
+      },
+      {
+        "x": -107.49,
+        "z": -361.28
+      },
+      {
+        "x": -76.38,
+        "z": -361
+      },
+      {
+        "x": -76.24,
+        "z": -398.02
+      }
+    ],
+    "floors": 7,
+    "height": 28.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "7-story concrete academic wing housing departments, Shiru Cafe & iTIC offices",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742763192 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742763192"
+  },
+  {
+    "id": "IITH-OSM-742763407",
+    "osmId": 742763407,
+    "name": "Old Hostel Mess",
+    "shortName": "Old Hostel Mess",
+    "category": "Dining",
+    "zone": "Old Hostel Cluster",
+    "typology": "dining",
+    "position": {
+      "x": 206.01,
+      "y": 0,
+      "z": -668.02
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 74.38,
+      "depth": 43.29
+    },
+    "polygon": [
+      {
+        "x": 169.27,
+        "z": -689.22
+      },
+      {
+        "x": 243.05,
+        "z": -688.62
+      },
+      {
+        "x": 243.05,
+        "z": -648.33
+      },
+      {
+        "x": 168.67,
+        "z": -645.93
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "2-story dining hall serving the Old Hostel cluster",
+    "description": "Primary dining hall serving the Old Hostel residential cluster.",
+    "sourceRef": "OpenStreetMap way/742763407 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742763407"
+  },
+  {
+    "id": "IITH-OSM-742763425",
+    "osmId": 742763425,
+    "name": "Girls Hostel Block J ( gargi )",
+    "shortName": "Girls Hostel Block J ( gargi )",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 222.11,
+      "y": 0,
+      "z": -393.08
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.58,
+      "depth": 27.29
+    },
+    "polygon": [
+      {
+        "x": 195.91,
+        "z": -378.98
+      },
+      {
+        "x": 208.28,
+        "z": -378.98
+      },
+      {
+        "x": 211.18,
+        "z": -381.48
+      },
+      {
+        "x": 210.99,
+        "z": -388.97
+      },
+      {
+        "x": 212.73,
+        "z": -391.09
+      },
+      {
+        "x": 221.24,
+        "z": -391.48
+      },
+      {
+        "x": 221.24,
+        "z": -379.18
+      },
+      {
+        "x": 233.61,
+        "z": -379.18
+      },
+      {
+        "x": 235.73,
+        "z": -382.24
+      },
+      {
+        "x": 235.92,
+        "z": -388.4
+      },
+      {
+        "x": 237.47,
+        "z": -391.29
+      },
+      {
+        "x": 245.21,
+        "z": -391.66
+      },
+      {
+        "x": 248.3,
+        "z": -394.55
+      },
+      {
+        "x": 248.3,
+        "z": -406.27
+      },
+      {
+        "x": 235.92,
+        "z": -406.08
+      },
+      {
+        "x": 233.22,
+        "z": -403.2
+      },
+      {
+        "x": 233.41,
+        "z": -395.7
+      },
+      {
+        "x": 231.48,
+        "z": -393.2
+      },
+      {
+        "x": 226.45,
+        "z": -393.4
+      },
+      {
+        "x": 223.36,
+        "z": -396.09
+      },
+      {
+        "x": 223.36,
+        "z": -406.08
+      },
+      {
+        "x": 215.33,
+        "z": -406.08
+      },
+      {
+        "x": 211.37,
+        "z": -406.08
+      },
+      {
+        "x": 208.66,
+        "z": -403.2
+      },
+      {
+        "x": 208.66,
+        "z": -395.89
+      },
+      {
+        "x": 207.31,
+        "z": -393.78
+      },
+      {
+        "x": 198.8,
+        "z": -393.4
+      },
+      {
+        "x": 195.72,
+        "z": -390.32
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "Girls Hostel Block J ( gargi ) positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742763425 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742763425"
+  },
+  {
+    "id": "IITH-OSM-742763426",
+    "osmId": 742763426,
+    "name": "Girls Hostel Block I - maitreyi",
+    "shortName": "Girls Hostel Block I - maitreyi",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 211.67,
+      "y": 0,
+      "z": -434.02
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.2,
+      "depth": 27.67
+    },
+    "polygon": [
+      {
+        "x": 185.53,
+        "z": -420.22
+      },
+      {
+        "x": 185.53,
+        "z": -432.52
+      },
+      {
+        "x": 188.24,
+        "z": -434.82
+      },
+      {
+        "x": 195.78,
+        "z": -434.82
+      },
+      {
+        "x": 197.52,
+        "z": -437.32
+      },
+      {
+        "x": 197.52,
+        "z": -444.44
+      },
+      {
+        "x": 200.42,
+        "z": -447.89
+      },
+      {
+        "x": 212.79,
+        "z": -447.89
+      },
+      {
+        "x": 213.17,
+        "z": -437.13
+      },
+      {
+        "x": 215.69,
+        "z": -435.59
+      },
+      {
+        "x": 220.72,
+        "z": -435.39
+      },
+      {
+        "x": 222.46,
+        "z": -437.71
+      },
+      {
+        "x": 222.65,
+        "z": -444.81
+      },
+      {
+        "x": 225.54,
+        "z": -447.7
+      },
+      {
+        "x": 237.73,
+        "z": -447.89
+      },
+      {
+        "x": 237.54,
+        "z": -435.78
+      },
+      {
+        "x": 235.21,
+        "z": -432.7
+      },
+      {
+        "x": 227.28,
+        "z": -432.33
+      },
+      {
+        "x": 225.54,
+        "z": -430.4
+      },
+      {
+        "x": 225.54,
+        "z": -423.28
+      },
+      {
+        "x": 223.61,
+        "z": -420.98
+      },
+      {
+        "x": 210.08,
+        "z": -420.22
+      },
+      {
+        "x": 210.27,
+        "z": -431.17
+      },
+      {
+        "x": 208.53,
+        "z": -432.9
+      },
+      {
+        "x": 202.73,
+        "z": -432.52
+      },
+      {
+        "x": 200.42,
+        "z": -430.21
+      },
+      {
+        "x": 200.61,
+        "z": -423.67
+      },
+      {
+        "x": 198.09,
+        "z": -420.22
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "Girls Hostel Block I - maitreyi positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742763426 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742763426"
+  },
+  {
+    "id": "IITH-OSM-742764799",
+    "osmId": 742764799,
+    "name": "Aryabhatta Hostel",
+    "shortName": "Aryabhatta Hostel",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 188.32,
+      "y": 0,
+      "z": -591.27
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 24.05,
+      "depth": 49.16
+    },
+    "polygon": [
+      {
+        "x": 198.6,
+        "z": -614.77
+      },
+      {
+        "x": 185.76,
+        "z": -614.9
+      },
+      {
+        "x": 185.54,
+        "z": -605.4
+      },
+      {
+        "x": 176.15,
+        "z": -605.26
+      },
+      {
+        "x": 175.97,
+        "z": -589.5
+      },
+      {
+        "x": 185.37,
+        "z": -588.13
+      },
+      {
+        "x": 185.66,
+        "z": -580.15
+      },
+      {
+        "x": 178.94,
+        "z": -579.76
+      },
+      {
+        "x": 179.7,
+        "z": -565.74
+      },
+      {
+        "x": 192.2,
+        "z": -566.21
+      },
+      {
+        "x": 192.28,
+        "z": -579.6
+      },
+      {
+        "x": 200.02,
+        "z": -580.51
+      },
+      {
+        "x": 198.69,
+        "z": -592.44
+      },
+      {
+        "x": 189.35,
+        "z": -592.98
+      },
+      {
+        "x": 189.92,
+        "z": -601.89
+      },
+      {
+        "x": 198.93,
+        "z": -603.12
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "Aryabhatta Hostel positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764799 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764799"
+  },
+  {
+    "id": "IITH-OSM-742764800",
+    "osmId": 742764800,
+    "name": "Bhaskara Hostel",
+    "shortName": "Bhaskara Hostel",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 247.15,
+      "y": 0,
+      "z": -601.96
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 54.05,
+      "depth": 28.3
+    },
+    "polygon": [
+      {
+        "x": 220.38,
+        "z": -614.94
+      },
+      {
+        "x": 235.15,
+        "z": -615.18
+      },
+      {
+        "x": 236.01,
+        "z": -605.26
+      },
+      {
+        "x": 244.84,
+        "z": -603.56
+      },
+      {
+        "x": 245.4,
+        "z": -614.03
+      },
+      {
+        "x": 259.63,
+        "z": -615.73
+      },
+      {
+        "x": 261.49,
+        "z": -605.36
+      },
+      {
+        "x": 273.58,
+        "z": -603.56
+      },
+      {
+        "x": 274.43,
+        "z": -587.43
+      },
+      {
+        "x": 260.12,
+        "z": -588.93
+      },
+      {
+        "x": 258.15,
+        "z": -598.36
+      },
+      {
+        "x": 248.53,
+        "z": -598.76
+      },
+      {
+        "x": 248.53,
+        "z": -588.56
+      },
+      {
+        "x": 233.52,
+        "z": -589.78
+      },
+      {
+        "x": 232.96,
+        "z": -600.68
+      },
+      {
+        "x": 221.75,
+        "z": -601.25
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "Bhaskara Hostel positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764800 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764800"
+  },
+  {
+    "id": "IITH-OSM-742764801",
+    "osmId": 742764801,
+    "name": "HOSTEL BLOCK C",
+    "shortName": "HOSTEL BLOCK C",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 296.34,
+      "y": 0,
+      "z": -592.82
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 27.32,
+      "depth": 50.3
+    },
+    "polygon": [
+      {
+        "x": 309.75,
+        "z": -617.45
+      },
+      {
+        "x": 294.48,
+        "z": -617.35
+      },
+      {
+        "x": 294.48,
+        "z": -609.03
+      },
+      {
+        "x": 283.66,
+        "z": -606.21
+      },
+      {
+        "x": 283.09,
+        "z": -591.48
+      },
+      {
+        "x": 294.19,
+        "z": -590.63
+      },
+      {
+        "x": 294.48,
+        "z": -583.85
+      },
+      {
+        "x": 284.23,
+        "z": -581.58
+      },
+      {
+        "x": 282.52,
+        "z": -567.15
+      },
+      {
+        "x": 296.75,
+        "z": -567.72
+      },
+      {
+        "x": 298.46,
+        "z": -578.18
+      },
+      {
+        "x": 309.84,
+        "z": -581.3
+      },
+      {
+        "x": 309.55,
+        "z": -593.19
+      },
+      {
+        "x": 298.46,
+        "z": -593.75
+      },
+      {
+        "x": 298.74,
+        "z": -601.39
+      },
+      {
+        "x": 308.71,
+        "z": -604.79
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "HOSTEL BLOCK C positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764801 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764801"
+  },
+  {
+    "id": "IITH-OSM-742764802",
+    "osmId": 742764802,
+    "name": "HOSTEL BLOCK D",
+    "shortName": "HOSTEL BLOCK D",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 350.07,
+      "y": 0,
+      "z": -603.96
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 51.08,
+      "depth": 26.65
+    },
+    "polygon": [
+      {
+        "x": 323.66,
+        "z": -616.95
+      },
+      {
+        "x": 323.66,
+        "z": -602.52
+      },
+      {
+        "x": 335.62,
+        "z": -602.51
+      },
+      {
+        "x": 336,
+        "z": -590.59
+      },
+      {
+        "x": 352.4,
+        "z": -590.92
+      },
+      {
+        "x": 352.13,
+        "z": -601.1
+      },
+      {
+        "x": 361.21,
+        "z": -601.39
+      },
+      {
+        "x": 362.08,
+        "z": -592.05
+      },
+      {
+        "x": 374.51,
+        "z": -592.03
+      },
+      {
+        "x": 374.74,
+        "z": -604.9
+      },
+      {
+        "x": 365.78,
+        "z": -605.63
+      },
+      {
+        "x": 364.65,
+        "z": -616.95
+      },
+      {
+        "x": 348.42,
+        "z": -617.24
+      },
+      {
+        "x": 347.85,
+        "z": -605.63
+      },
+      {
+        "x": 339.32,
+        "z": -606.21
+      },
+      {
+        "x": 339.03,
+        "z": -616.68
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "HOSTEL BLOCK D positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764802 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764802"
+  },
+  {
+    "id": "IITH-OSM-742764803",
+    "osmId": 742764803,
+    "name": "Varahamihra Hostel",
+    "shortName": "Varahamihra Hostel",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 203.6,
+      "y": 0,
+      "z": -542.5
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 53.22,
+      "depth": 28.01
+    },
+    "polygon": [
+      {
+        "x": 176.35,
+        "z": -556.64
+      },
+      {
+        "x": 190.87,
+        "z": -555.8
+      },
+      {
+        "x": 192.85,
+        "z": -545.33
+      },
+      {
+        "x": 202.53,
+        "z": -544.48
+      },
+      {
+        "x": 202.36,
+        "z": -555.23
+      },
+      {
+        "x": 214.86,
+        "z": -555.23
+      },
+      {
+        "x": 215.99,
+        "z": -543.9
+      },
+      {
+        "x": 229.57,
+        "z": -541.37
+      },
+      {
+        "x": 229,
+        "z": -530.05
+      },
+      {
+        "x": 219.04,
+        "z": -529.48
+      },
+      {
+        "x": 215.05,
+        "z": -540.52
+      },
+      {
+        "x": 205.66,
+        "z": -539.95
+      },
+      {
+        "x": 204.52,
+        "z": -528.63
+      },
+      {
+        "x": 192.29,
+        "z": -530.33
+      },
+      {
+        "x": 188.87,
+        "z": -540.23
+      },
+      {
+        "x": 177.77,
+        "z": -542.77
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "Varahamihra Hostel positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764803 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764803"
+  },
+  {
+    "id": "IITH-OSM-742764804",
+    "osmId": 742764804,
+    "name": "HOSTEL BLOCK G",
+    "shortName": "HOSTEL BLOCK G",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 252.41,
+      "y": 0,
+      "z": -555.71
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 28.46,
+      "depth": 52.64
+    },
+    "polygon": [
+      {
+        "x": 265.57,
+        "z": -581.45
+      },
+      {
+        "x": 251.97,
+        "z": -581.44
+      },
+      {
+        "x": 249.97,
+        "z": -571.25
+      },
+      {
+        "x": 239.16,
+        "z": -568.98
+      },
+      {
+        "x": 239.45,
+        "z": -553.99
+      },
+      {
+        "x": 250.83,
+        "z": -552.86
+      },
+      {
+        "x": 250.55,
+        "z": -545.22
+      },
+      {
+        "x": 238.87,
+        "z": -544.37
+      },
+      {
+        "x": 238.6,
+        "z": -528.81
+      },
+      {
+        "x": 251.68,
+        "z": -530.22
+      },
+      {
+        "x": 254.81,
+        "z": -541.26
+      },
+      {
+        "x": 264.77,
+        "z": -543.52
+      },
+      {
+        "x": 267.06,
+        "z": -557.38
+      },
+      {
+        "x": 255.1,
+        "z": -558.24
+      },
+      {
+        "x": 254.81,
+        "z": -565.03
+      },
+      {
+        "x": 265.35,
+        "z": -567.29
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "HOSTEL BLOCK G positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764804 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764804"
+  },
+  {
+    "id": "IITH-OSM-742764805",
+    "osmId": 742764805,
+    "name": "HOSTEL BLOCK F",
+    "shortName": "HOSTEL BLOCK F",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 298.23,
+      "y": 0,
+      "z": -545.74
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 54.08,
+      "depth": 27.74
+    },
+    "polygon": [
+      {
+        "x": 271.7,
+        "z": -559.4
+      },
+      {
+        "x": 286.22,
+        "z": -558.27
+      },
+      {
+        "x": 288.5,
+        "z": -547.51
+      },
+      {
+        "x": 296.75,
+        "z": -546.66
+      },
+      {
+        "x": 296.75,
+        "z": -558.83
+      },
+      {
+        "x": 309.28,
+        "z": -558.55
+      },
+      {
+        "x": 312.97,
+        "z": -548.36
+      },
+      {
+        "x": 321.8,
+        "z": -546.38
+      },
+      {
+        "x": 325.78,
+        "z": -531.66
+      },
+      {
+        "x": 313.26,
+        "z": -533.64
+      },
+      {
+        "x": 308.13,
+        "z": -541.86
+      },
+      {
+        "x": 300.45,
+        "z": -543.55
+      },
+      {
+        "x": 297.89,
+        "z": -531.95
+      },
+      {
+        "x": 285.65,
+        "z": -534.21
+      },
+      {
+        "x": 283.38,
+        "z": -544.11
+      },
+      {
+        "x": 273.13,
+        "z": -546.95
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "HOSTEL BLOCK F positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764805 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764805"
+  },
+  {
+    "id": "IITH-OSM-742764806",
+    "osmId": 742764806,
+    "name": "Kautilya Block",
+    "shortName": "Kautilya Block",
+    "category": "Hostel",
+    "zone": "Old Hostel Cluster",
+    "typology": "hostel_pod",
+    "position": {
+      "x": 358.91,
+      "y": 0,
+      "z": -549.33
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 28.6,
+      "depth": 50.27
+    },
+    "polygon": [
+      {
+        "x": 372.43,
+        "z": -575.5
+      },
+      {
+        "x": 356.24,
+        "z": -575.04
+      },
+      {
+        "x": 355.71,
+        "z": -563.06
+      },
+      {
+        "x": 344.7,
+        "z": -562
+      },
+      {
+        "x": 344.8,
+        "z": -547.59
+      },
+      {
+        "x": 356.29,
+        "z": -547.91
+      },
+      {
+        "x": 356.44,
+        "z": -538.79
+      },
+      {
+        "x": 345.81,
+        "z": -537.42
+      },
+      {
+        "x": 345.72,
+        "z": -525.23
+      },
+      {
+        "x": 360.11,
+        "z": -525.43
+      },
+      {
+        "x": 361.44,
+        "z": -534.63
+      },
+      {
+        "x": 373.3,
+        "z": -535.71
+      },
+      {
+        "x": 373.07,
+        "z": -549.65
+      },
+      {
+        "x": 361.94,
+        "z": -550.77
+      },
+      {
+        "x": 361.7,
+        "z": -560
+      },
+      {
+        "x": 372.81,
+        "z": -560.63
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "6-story radiant-cooled Old Hostel cluster block",
+    "description": "Kautilya Block positioned at its real OpenStreetMap footprint in the Old Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/742764806 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764806"
+  },
+  {
+    "id": "IITH-OSM-742764807",
+    "osmId": 742764807,
+    "name": "TINKER'S LAB",
+    "shortName": "Tinkerers' Lab",
+    "category": "Academic",
+    "zone": "Old Hostel Cluster",
+    "typology": "academic_lab",
+    "position": {
+      "x": 221.97,
+      "y": 0,
+      "z": -572.2
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 15.65,
+      "depth": 15
+    },
+    "polygon": [
+      {
+        "x": 214.21,
+        "z": -579.2
+      },
+      {
+        "x": 228.16,
+        "z": -579.49
+      },
+      {
+        "x": 229.86,
+        "z": -565.62
+      },
+      {
+        "x": 215.63,
+        "z": -564.49
+      }
+    ],
+    "floors": 1,
+    "height": 4.8,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742764807 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764807"
+  },
+  {
+    "id": "IITH-OSM-742764808",
+    "osmId": 742764808,
+    "name": "RECREATION ROOM",
+    "shortName": "RECREATION ROOM",
+    "category": "Sports",
+    "zone": "Old Hostel Cluster",
+    "typology": "pavilion",
+    "position": {
+      "x": 217.06,
+      "y": 0,
+      "z": -593.28
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 14.23,
+      "depth": 14.14
+    },
+    "polygon": [
+      {
+        "x": 209.95,
+        "z": -600.14
+      },
+      {
+        "x": 223.6,
+        "z": -600.14
+      },
+      {
+        "x": 224.18,
+        "z": -586.85
+      },
+      {
+        "x": 210.51,
+        "z": -586
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742764808 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764808"
+  },
+  {
+    "id": "IITH-OSM-742764810",
+    "osmId": 742764810,
+    "name": "OLD GYM",
+    "shortName": "OLD GYM",
+    "category": "Sports",
+    "zone": "Old Hostel Cluster",
+    "typology": "pavilion",
+    "position": {
+      "x": 333.32,
+      "y": 0,
+      "z": -551.9
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 15.37,
+      "depth": 15
+    },
+    "polygon": [
+      {
+        "x": 325.78,
+        "z": -559.4
+      },
+      {
+        "x": 341.01,
+        "z": -559.25
+      },
+      {
+        "x": 340.87,
+        "z": -544.4
+      },
+      {
+        "x": 325.64,
+        "z": -544.55
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742764810 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764810"
+  },
+  {
+    "id": "IITH-OSM-742764913",
+    "osmId": 742764913,
+    "name": "Campus Structure 19",
+    "shortName": "Campus Structure 19",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": 357.51,
+      "y": 0,
+      "z": -455.4
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 5.52,
+      "depth": 18.28
+    },
+    "polygon": [
+      {
+        "x": 354.39,
+        "z": -464.4
+      },
+      {
+        "x": 359.45,
+        "z": -464.28
+      },
+      {
+        "x": 359.61,
+        "z": -456.09
+      },
+      {
+        "x": 359.8,
+        "z": -446.12
+      },
+      {
+        "x": 354.28,
+        "z": -446.12
+      }
+    ],
+    "floors": 4,
+    "height": 16.7,
+    "status": "EXISTING",
+    "verificationStatus": "PENDING_VERIFICATION",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742764913 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764913"
+  },
+  {
+    "id": "IITH-OSM-742764914",
+    "osmId": 742764914,
+    "name": "Campus Structure 20",
+    "shortName": "Campus Structure 20",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": 364.1,
+      "y": 0,
+      "z": -455.25
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 5.63,
+      "depth": 18.73
+    },
+    "polygon": [
+      {
+        "x": 361.29,
+        "z": -464.62
+      },
+      {
+        "x": 366.92,
+        "z": -464.62
+      },
+      {
+        "x": 366.8,
+        "z": -445.89
+      },
+      {
+        "x": 361.4,
+        "z": -445.89
+      }
+    ],
+    "floors": 4,
+    "height": 16.7,
+    "status": "EXISTING",
+    "verificationStatus": "PENDING_VERIFICATION",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742764914 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742764914"
+  },
+  {
+    "id": "IITH-OSM-742765533",
+    "osmId": 742765533,
+    "name": "FACULTY TOWER",
+    "shortName": "Faculty Tower",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -281.45,
+      "y": 0,
+      "z": 824.59
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 38.98,
+      "depth": 40.44
+    },
+    "polygon": [
+      {
+        "x": -286.93,
+        "z": 825.72
+      },
+      {
+        "x": -291.17,
+        "z": 812.79
+      },
+      {
+        "x": -286.64,
+        "z": 799.6
+      },
+      {
+        "x": -281.29,
+        "z": 802.41
+      },
+      {
+        "x": -282.97,
+        "z": 814.2
+      },
+      {
+        "x": -279.59,
+        "z": 820.09
+      },
+      {
+        "x": -266.88,
+        "z": 821.79
+      },
+      {
+        "x": -259.53,
+        "z": 830.49
+      },
+      {
+        "x": -262.64,
+        "z": 835.55
+      },
+      {
+        "x": -270.27,
+        "z": 830.21
+      },
+      {
+        "x": -279.59,
+        "z": 829.92
+      },
+      {
+        "x": -287.78,
+        "z": 838.63
+      },
+      {
+        "x": -297.38,
+        "z": 840.04
+      },
+      {
+        "x": -298.51,
+        "z": 835.55
+      },
+      {
+        "x": -290.6,
+        "z": 831.89
+      }
+    ],
+    "floors": 18,
+    "height": 59.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "18-story vertical residential concrete & glass tower",
+    "description": "High-rise faculty & staff residential tower near the southern NH-65 entrance corridor.",
+    "sourceRef": "OpenStreetMap way/742765533 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742765533"
+  },
+  {
+    "id": "IITH-OSM-742765534",
+    "osmId": 742765534,
+    "name": "FACULTY TOWER",
+    "shortName": "Faculty Tower",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -249.47,
+      "y": 0,
+      "z": 813.16
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 34.47,
+      "depth": 35.68
+    },
+    "polygon": [
+      {
+        "x": -265.03,
+        "z": 803.33
+      },
+      {
+        "x": -262.48,
+        "z": 799.67
+      },
+      {
+        "x": -253.73,
+        "z": 801.08
+      },
+      {
+        "x": -248.92,
+        "z": 807.26
+      },
+      {
+        "x": -241.02,
+        "z": 808.66
+      },
+      {
+        "x": -231.7,
+        "z": 803.33
+      },
+      {
+        "x": -230.56,
+        "z": 811.47
+      },
+      {
+        "x": -239.04,
+        "z": 817.37
+      },
+      {
+        "x": -248.08,
+        "z": 821.87
+      },
+      {
+        "x": -249.21,
+        "z": 832.25
+      },
+      {
+        "x": -254.58,
+        "z": 835.35
+      },
+      {
+        "x": -257.11,
+        "z": 822.98
+      },
+      {
+        "x": -253.17,
+        "z": 812.59
+      },
+      {
+        "x": -257.96,
+        "z": 806.98
+      }
+    ],
+    "floors": 18,
+    "height": 59.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "18-story vertical residential concrete & glass tower",
+    "description": "High-rise faculty & staff residential tower near the southern NH-65 entrance corridor.",
+    "sourceRef": "OpenStreetMap way/742765534 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742765534"
+  },
+  {
+    "id": "IITH-OSM-742765715",
+    "osmId": 742765715,
+    "name": "FACULTY TOWER",
+    "shortName": "Faculty Tower",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -225.95,
+      "y": 0,
+      "z": 837.3
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 34.73,
+      "depth": 34.76
+    },
+    "polygon": [
+      {
+        "x": -243.26,
+        "z": 848.68
+      },
+      {
+        "x": -245.09,
+        "z": 843.88
+      },
+      {
+        "x": -236.12,
+        "z": 835.65
+      },
+      {
+        "x": -227.84,
+        "z": 831.76
+      },
+      {
+        "x": -226,
+        "z": 824.43
+      },
+      {
+        "x": -227.61,
+        "z": 818.04
+      },
+      {
+        "x": -221.86,
+        "z": 818.72
+      },
+      {
+        "x": -218.64,
+        "z": 827.18
+      },
+      {
+        "x": -219.56,
+        "z": 836.1
+      },
+      {
+        "x": -216.34,
+        "z": 843.65
+      },
+      {
+        "x": -210.36,
+        "z": 847.76
+      },
+      {
+        "x": -214.04,
+        "z": 852.8
+      },
+      {
+        "x": -223.7,
+        "z": 848.92
+      },
+      {
+        "x": -232.9,
+        "z": 844.57
+      }
+    ],
+    "floors": 18,
+    "height": 59.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "18-story vertical residential concrete & glass tower",
+    "description": "High-rise faculty & staff residential tower near the southern NH-65 entrance corridor.",
+    "sourceRef": "OpenStreetMap way/742765715 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742765715"
+  },
+  {
+    "id": "IITH-OSM-742766565",
+    "osmId": 742766565,
+    "name": "FACULTY TOWER",
+    "shortName": "Faculty Tower",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -505.26,
+      "y": 0,
+      "z": 765.87
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.37,
+      "depth": 55.48
+    },
+    "polygon": [
+      {
+        "x": -480.97,
+        "z": 741.33
+      },
+      {
+        "x": -496.34,
+        "z": 743.04
+      },
+      {
+        "x": -507.15,
+        "z": 758.89
+      },
+      {
+        "x": -521.95,
+        "z": 758.89
+      },
+      {
+        "x": -533.34,
+        "z": 749.26
+      },
+      {
+        "x": -530.49,
+        "z": 771.34
+      },
+      {
+        "x": -509.43,
+        "z": 774.74
+      },
+      {
+        "x": -503.74,
+        "z": 788.32
+      },
+      {
+        "x": -502.6,
+        "z": 796.81
+      },
+      {
+        "x": -491.21,
+        "z": 784.36
+      },
+      {
+        "x": -496.91,
+        "z": 767.94
+      },
+      {
+        "x": -488.94,
+        "z": 755.49
+      }
+    ],
+    "floors": 18,
+    "height": 59.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "18-story vertical residential concrete & glass tower",
+    "description": "High-rise faculty & staff residential tower near the southern NH-65 entrance corridor.",
+    "sourceRef": "OpenStreetMap way/742766565 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742766565"
+  },
+  {
+    "id": "IITH-OSM-742767992",
+    "osmId": 742767992,
+    "name": "Staff / Faculty Apartment (742767992)",
+    "shortName": "Staff / Faculty Apartment (742767992)",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -513.7,
+      "y": 0,
+      "z": 828.43
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 51.62,
+      "depth": 54.59
+    },
+    "polygon": [
+      {
+        "x": -532.43,
+        "z": 802.02
+      },
+      {
+        "x": -534.17,
+        "z": 806.82
+      },
+      {
+        "x": -533.2,
+        "z": 808.56
+      },
+      {
+        "x": -535.33,
+        "z": 809.52
+      },
+      {
+        "x": -533.2,
+        "z": 814.33
+      },
+      {
+        "x": -535.91,
+        "z": 814.9
+      },
+      {
+        "x": -531.27,
+        "z": 823.36
+      },
+      {
+        "x": -528.56,
+        "z": 824.9
+      },
+      {
+        "x": -522.19,
+        "z": 825.66
+      },
+      {
+        "x": -521.41,
+        "z": 827.97
+      },
+      {
+        "x": -523.73,
+        "z": 829.31
+      },
+      {
+        "x": -518.9,
+        "z": 838.73
+      },
+      {
+        "x": -521.22,
+        "z": 839.51
+      },
+      {
+        "x": -519.86,
+        "z": 841.42
+      },
+      {
+        "x": -522.77,
+        "z": 847.19
+      },
+      {
+        "x": -528.18,
+        "z": 856.23
+      },
+      {
+        "x": -523.53,
+        "z": 856.61
+      },
+      {
+        "x": -522.57,
+        "z": 855.27
+      },
+      {
+        "x": -520.45,
+        "z": 856.03
+      },
+      {
+        "x": -518.9,
+        "z": 852.38
+      },
+      {
+        "x": -516.38,
+        "z": 852.58
+      },
+      {
+        "x": -514.26,
+        "z": 851.23
+      },
+      {
+        "x": -516.38,
+        "z": 849.89
+      },
+      {
+        "x": -516,
+        "z": 847.96
+      },
+      {
+        "x": -514.45,
+        "z": 847.96
+      },
+      {
+        "x": -510.4,
+        "z": 845.66
+      },
+      {
+        "x": -512.71,
+        "z": 844.12
+      },
+      {
+        "x": -511.55,
+        "z": 842.39
+      },
+      {
+        "x": -513.1,
+        "z": 838.93
+      },
+      {
+        "x": -512.33,
+        "z": 836.43
+      },
+      {
+        "x": -512.33,
+        "z": 834.12
+      },
+      {
+        "x": -509.42,
+        "z": 828.55
+      },
+      {
+        "x": -505.75,
+        "z": 829.31
+      },
+      {
+        "x": -503.82,
+        "z": 827.01
+      },
+      {
+        "x": -502.47,
+        "z": 828.94
+      },
+      {
+        "x": -501.7,
+        "z": 826.44
+      },
+      {
+        "x": -498.79,
+        "z": 826.44
+      },
+      {
+        "x": -496.86,
+        "z": 826.05
+      },
+      {
+        "x": -492.61,
+        "z": 827.2
+      },
+      {
+        "x": -491.84,
+        "z": 825.66
+      },
+      {
+        "x": -488.55,
+        "z": 826.24
+      },
+      {
+        "x": -484.29,
+        "z": 826.05
+      },
+      {
+        "x": -485.65,
+        "z": 823.17
+      },
+      {
+        "x": -487.58,
+        "z": 823.36
+      },
+      {
+        "x": -486.03,
+        "z": 820.47
+      },
+      {
+        "x": -491.84,
+        "z": 821.06
+      },
+      {
+        "x": -490.1,
+        "z": 817.98
+      },
+      {
+        "x": -501.5,
+        "z": 817.98
+      },
+      {
+        "x": -501.89,
+        "z": 819.52
+      },
+      {
+        "x": -504.4,
+        "z": 820.47
+      },
+      {
+        "x": -505.37,
+        "z": 823.36
+      },
+      {
+        "x": -506.92,
+        "z": 822.58
+      },
+      {
+        "x": -507.69,
+        "z": 824.71
+      },
+      {
+        "x": -510,
+        "z": 825.09
+      },
+      {
+        "x": -511.55,
+        "z": 826.24
+      },
+      {
+        "x": -512.9,
+        "z": 822.58
+      },
+      {
+        "x": -520.05,
+        "z": 822.78
+      },
+      {
+        "x": -522.57,
+        "z": 819.9
+      },
+      {
+        "x": -522.77,
+        "z": 816.44
+      },
+      {
+        "x": -524.7,
+        "z": 815.67
+      },
+      {
+        "x": -524.31,
+        "z": 810.1
+      },
+      {
+        "x": -528.37,
+        "z": 811.64
+      },
+      {
+        "x": -529.92,
+        "z": 810.1
+      },
+      {
+        "x": -529.92,
+        "z": 807.99
+      },
+      {
+        "x": -530.49,
+        "z": 804.91
+      }
+    ],
+    "floors": 14,
+    "height": 46.3,
+    "status": "EXISTING",
+    "verificationStatus": "PENDING_VERIFICATION",
+    "architecturalStyle": "Multi-story staff/faculty apartment tower near South entrance",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742767992 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742767992"
+  },
+  {
+    "id": "IITH-OSM-742767993",
+    "osmId": 742767993,
+    "name": "Staff / Faculty Apartment (742767993)",
+    "shortName": "Staff / Faculty Apartment (742767993)",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -446.71,
+      "y": 0,
+      "z": 834.91
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 59.33,
+      "depth": 54.59
+    },
+    "polygon": [
+      {
+        "x": -447.95,
+        "z": 802.41
+      },
+      {
+        "x": -452.2,
+        "z": 805.87
+      },
+      {
+        "x": -451.62,
+        "z": 807.6
+      },
+      {
+        "x": -453.75,
+        "z": 807.4
+      },
+      {
+        "x": -453.94,
+        "z": 811.44
+      },
+      {
+        "x": -455.88,
+        "z": 811.64
+      },
+      {
+        "x": -455.88,
+        "z": 813.94
+      },
+      {
+        "x": -458.39,
+        "z": 813.94
+      },
+      {
+        "x": -458.2,
+        "z": 817.02
+      },
+      {
+        "x": -459.84,
+        "z": 817.59
+      },
+      {
+        "x": -459.94,
+        "z": 822.78
+      },
+      {
+        "x": -456.65,
+        "z": 825.29
+      },
+      {
+        "x": -450.65,
+        "z": 829.7
+      },
+      {
+        "x": -455.68,
+        "z": 832.97
+      },
+      {
+        "x": -455.29,
+        "z": 841.81
+      },
+      {
+        "x": -458.39,
+        "z": 841.62
+      },
+      {
+        "x": -458.39,
+        "z": 843.92
+      },
+      {
+        "x": -461.1,
+        "z": 846.24
+      },
+      {
+        "x": -462.84,
+        "z": 843.35
+      },
+      {
+        "x": -468.06,
+        "z": 846.04
+      },
+      {
+        "x": -468.44,
+        "z": 849.3
+      },
+      {
+        "x": -475.59,
+        "z": 854.69
+      },
+      {
+        "x": -472.31,
+        "z": 855.46
+      },
+      {
+        "x": -468.63,
+        "z": 854.12
+      },
+      {
+        "x": -466.51,
+        "z": 855.66
+      },
+      {
+        "x": -464.18,
+        "z": 854.88
+      },
+      {
+        "x": -460.32,
+        "z": 857
+      },
+      {
+        "x": -455.49,
+        "z": 855.07
+      },
+      {
+        "x": -451.62,
+        "z": 853.15
+      },
+      {
+        "x": -452.59,
+        "z": 850.84
+      },
+      {
+        "x": -450.46,
+        "z": 848.73
+      },
+      {
+        "x": -450.85,
+        "z": 844.7
+      },
+      {
+        "x": -448.72,
+        "z": 843.16
+      },
+      {
+        "x": -449.11,
+        "z": 838.54
+      },
+      {
+        "x": -446.79,
+        "z": 835.66
+      },
+      {
+        "x": -444.09,
+        "z": 835.28
+      },
+      {
+        "x": -440.41,
+        "z": 838.54
+      },
+      {
+        "x": -437.51,
+        "z": 840.47
+      },
+      {
+        "x": -434.61,
+        "z": 842.2
+      },
+      {
+        "x": -432.87,
+        "z": 840.85
+      },
+      {
+        "x": -430.35,
+        "z": 843.16
+      },
+      {
+        "x": -431.32,
+        "z": 845.66
+      },
+      {
+        "x": -427.84,
+        "z": 847.19
+      },
+      {
+        "x": -424.94,
+        "z": 845.66
+      },
+      {
+        "x": -418.18,
+        "z": 848.93
+      },
+      {
+        "x": -416.26,
+        "z": 846.54
+      },
+      {
+        "x": -418.34,
+        "z": 844.85
+      },
+      {
+        "x": -417.94,
+        "z": 842.55
+      },
+      {
+        "x": -419.29,
+        "z": 841.78
+      },
+      {
+        "x": -422.77,
+        "z": 838.05
+      },
+      {
+        "x": -423.64,
+        "z": 833.77
+      },
+      {
+        "x": -427.24,
+        "z": 831.68
+      },
+      {
+        "x": -430.94,
+        "z": 832.34
+      },
+      {
+        "x": -433.63,
+        "z": 832.49
+      },
+      {
+        "x": -436.44,
+        "z": 834.07
+      },
+      {
+        "x": -439.81,
+        "z": 833.65
+      },
+      {
+        "x": -439.42,
+        "z": 830.51
+      },
+      {
+        "x": -442.53,
+        "z": 830.99
+      },
+      {
+        "x": -447.58,
+        "z": 828
+      },
+      {
+        "x": -448.6,
+        "z": 825.27
+      },
+      {
+        "x": -444.53,
+        "z": 822.22
+      },
+      {
+        "x": -447.4,
+        "z": 820.06
+      },
+      {
+        "x": -446.8,
+        "z": 817.21
+      },
+      {
+        "x": -447.47,
+        "z": 813.54
+      },
+      {
+        "x": -447.44,
+        "z": 808.17
+      }
+    ],
+    "floors": 14,
+    "height": 46.3,
+    "status": "EXISTING",
+    "verificationStatus": "PENDING_VERIFICATION",
+    "architecturalStyle": "Multi-story staff/faculty apartment tower near South entrance",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/742767993 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-742767993"
+  },
+  {
+    "id": "IITH-OSM-743234721",
+    "osmId": 743234721,
+    "name": "Nescafe Coffee shop",
+    "shortName": "Nescafe",
+    "category": "Dining",
+    "zone": "Old Hostel Cluster",
+    "typology": "pavilion",
+    "position": {
+      "x": 342.25,
+      "y": 0,
+      "z": -456.24
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 16.45,
+      "depth": 19.45
+    },
+    "polygon": [
+      {
+        "x": 334.08,
+        "z": -465.96
+      },
+      {
+        "x": 350.47,
+        "z": -465.92
+      },
+      {
+        "x": 350.41,
+        "z": -446.51
+      },
+      {
+        "x": 334.02,
+        "z": -446.56
+      }
+    ],
+    "floors": 1,
+    "height": 4.8,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/743234721 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-743234721"
+  },
+  {
+    "id": "IITH-OSM-1021365358",
+    "osmId": 1021365358,
+    "name": "Ramanuja Hostel",
+    "shortName": "Ramanuja Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": 292.91,
+      "y": 0,
+      "z": -737.4
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 30.86,
+      "depth": 59.09
+    },
+    "polygon": [
+      {
+        "x": 278.87,
+        "z": -766.68
+      },
+      {
+        "x": 277.8,
+        "z": -707.75
+      },
+      {
+        "x": 306.29,
+        "z": -708.34
+      },
+      {
+        "x": 308.66,
+        "z": -766.84
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Ramanuja Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1021365358 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1021365358"
+  },
+  {
+    "id": "IITH-OSM-1021365359",
+    "osmId": 1021365359,
+    "name": "Gym and Fitness",
+    "shortName": "Gym and Fitness",
+    "category": "Sports",
+    "zone": "New Hostel Cluster",
+    "typology": "pavilion",
+    "position": {
+      "x": 189.13,
+      "y": 0,
+      "z": -843.82
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 16.17,
+      "depth": 21.04
+    },
+    "polygon": [
+      {
+        "x": 180.95,
+        "z": -854.24
+      },
+      {
+        "x": 181.72,
+        "z": -833.2
+      },
+      {
+        "x": 197.12,
+        "z": -833.59
+      },
+      {
+        "x": 196.72,
+        "z": -854.24
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1021365359 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1021365359"
+  },
+  {
+    "id": "IITH-OSM-1021365360",
+    "osmId": 1021365360,
+    "name": "Kapila Block",
+    "shortName": "Kapila Block",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": 230.41,
+      "y": 0,
+      "z": -862.73
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 126.24,
+      "depth": 127.04
+    },
+    "polygon": [
+      {
+        "x": 179.8,
+        "z": -919.3
+      },
+      {
+        "x": 179.41,
+        "z": -876.44
+      },
+      {
+        "x": 205.58,
+        "z": -874.53
+      },
+      {
+        "x": 207.12,
+        "z": -793.02
+      },
+      {
+        "x": 305.65,
+        "z": -793.02
+      },
+      {
+        "x": 304.88,
+        "z": -920.06
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Kapila Block positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1021365360 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1021365360"
+  },
+  {
+    "id": "IITH-OSM-1021431279",
+    "osmId": 1021431279,
+    "name": "FT",
+    "shortName": "FT",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -426.98,
+      "y": 0,
+      "z": 769.79
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 49.8,
+      "depth": 56.79
+    },
+    "polygon": [
+      {
+        "x": -415.39,
+        "z": 738.09
+      },
+      {
+        "x": -433.24,
+        "z": 746.96
+      },
+      {
+        "x": -430.21,
+        "z": 760.27
+      },
+      {
+        "x": -436.28,
+        "z": 766.66
+      },
+      {
+        "x": -456.44,
+        "z": 768.44
+      },
+      {
+        "x": -446.8,
+        "z": 782.81
+      },
+      {
+        "x": -440.55,
+        "z": 781.04
+      },
+      {
+        "x": -427.88,
+        "z": 769.33
+      },
+      {
+        "x": -413.25,
+        "z": 791.15
+      },
+      {
+        "x": -409.67,
+        "z": 794.88
+      },
+      {
+        "x": -406.64,
+        "z": 776.24
+      },
+      {
+        "x": -411.82,
+        "z": 770.21
+      },
+      {
+        "x": -422.52,
+        "z": 761.16
+      }
+    ],
+    "floors": 14,
+    "height": 46.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Multi-story staff/faculty apartment tower near South entrance",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1021431279 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1021431279"
+  },
+  {
+    "id": "IITH-OSM-1021431280",
+    "osmId": 1021431280,
+    "name": "MSME Building",
+    "shortName": "MSME Building",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -24.15,
+      "y": 0,
+      "z": -98.18
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 55.55,
+      "depth": 37.83
+    },
+    "polygon": [
+      {
+        "x": -56.89,
+        "z": -97.79
+      },
+      {
+        "x": -28.02,
+        "z": -98.52
+      },
+      {
+        "x": -28.13,
+        "z": -102.83
+      },
+      {
+        "x": -28.24,
+        "z": -106.86
+      },
+      {
+        "x": -21.86,
+        "z": -111.95
+      },
+      {
+        "x": -10.83,
+        "z": -107.79
+      },
+      {
+        "x": -7.87,
+        "z": -103.15
+      },
+      {
+        "x": -2.04,
+        "z": -103.3
+      },
+      {
+        "x": -1.34,
+        "z": -75.48
+      },
+      {
+        "x": -56.29,
+        "z": -74.12
+      }
+    ],
+    "floors": 4,
+    "height": 16.7,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1021431280 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1021431280"
+  },
+  {
+    "id": "IITH-OSM-1078115928",
+    "osmId": 1078115928,
+    "name": "BioMed Building",
+    "shortName": "BioMed Building",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -125.52,
+      "y": 0,
+      "z": -139.7
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 49.21,
+      "depth": 103.28
+    },
+    "polygon": [
+      {
+        "x": -150.42,
+        "z": -173.4
+      },
+      {
+        "x": -142.73,
+        "z": -140.11
+      },
+      {
+        "x": -149.27,
+        "z": -83.26
+      },
+      {
+        "x": -101.21,
+        "z": -91.19
+      },
+      {
+        "x": -106.41,
+        "z": -128.38
+      },
+      {
+        "x": -101.67,
+        "z": -174.99
+      },
+      {
+        "x": -126.95,
+        "z": -186.54
+      }
+    ],
+    "floors": 5,
+    "height": 20.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1078115928 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1078115928"
+  },
+  {
+    "id": "IITH-OSM-1110938612",
+    "osmId": 1110938612,
+    "name": "Chemistry Department Building",
+    "shortName": "Chemistry Dept.",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": -45.8,
+      "y": 0,
+      "z": -174.96
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 71.96,
+      "depth": 45.89
+    },
+    "polygon": [
+      {
+        "x": -74.7,
+        "z": -198.94
+      },
+      {
+        "x": -75.65,
+        "z": -186
+      },
+      {
+        "x": -69.26,
+        "z": -185.06
+      },
+      {
+        "x": -75.17,
+        "z": -169.99
+      },
+      {
+        "x": -52.93,
+        "z": -163.64
+      },
+      {
+        "x": -51.74,
+        "z": -160.82
+      },
+      {
+        "x": -43.45,
+        "z": -162.22
+      },
+      {
+        "x": -28.54,
+        "z": -158.93
+      },
+      {
+        "x": -23.81,
+        "z": -171.4
+      },
+      {
+        "x": -4.88,
+        "z": -162.7
+      },
+      {
+        "x": -3.69,
+        "z": -204.82
+      }
+    ],
+    "floors": 5,
+    "height": 20.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1110938612 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1110938612"
+  },
+  {
+    "id": "IITH-OSM-1110938613",
+    "osmId": 1110938613,
+    "name": "Research Complex",
+    "shortName": "Research Complex",
+    "category": "Research",
+    "zone": "Academic Core",
+    "typology": "research_park",
+    "position": {
+      "x": 57.94,
+      "y": 0,
+      "z": -250.51
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 54.31,
+      "depth": 72
+    },
+    "polygon": [
+      {
+        "x": 54.53,
+        "z": -285.4
+      },
+      {
+        "x": 38.17,
+        "z": -281.24
+      },
+      {
+        "x": 29.12,
+        "z": -257.01
+      },
+      {
+        "x": 32.25,
+        "z": -234.17
+      },
+      {
+        "x": 43.39,
+        "z": -215.13
+      },
+      {
+        "x": 66.36,
+        "z": -213.4
+      },
+      {
+        "x": 77.16,
+        "z": -225.86
+      },
+      {
+        "x": 81.34,
+        "z": -245.24
+      },
+      {
+        "x": 83.43,
+        "z": -264.28
+      },
+      {
+        "x": 73.67,
+        "z": -283.32
+      }
+    ],
+    "floors": 5,
+    "height": 18,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Modular RC/steel research laboratory complex",
+    "description": "Interdisciplinary Research Complex situated east of Academic Block A.",
+    "sourceRef": "OpenStreetMap way/1110938613 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1110938613"
+  },
+  {
+    "id": "IITH-OSM-1110938615",
+    "osmId": 1110938615,
+    "name": "Technology Research Park (TRP)",
+    "shortName": "TRP",
+    "category": "Research",
+    "zone": "Research & Incubation Zone",
+    "typology": "research_park",
+    "position": {
+      "x": -391.62,
+      "y": 0,
+      "z": 366.9
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 107.99,
+      "depth": 70.35
+    },
+    "polygon": [
+      {
+        "x": -445.78,
+        "z": 333.6
+      },
+      {
+        "x": -444.6,
+        "z": 401.4
+      },
+      {
+        "x": -338.32,
+        "z": 401.48
+      },
+      {
+        "x": -337.79,
+        "z": 331.13
+      }
+    ],
+    "floors": 4,
+    "height": 14.7,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Modular curtain-wall R&D bays with aluminum fins",
+    "description": "Technology Research Park (TRP) immediately west of Isthara Food Court and north of Convention Centre.",
+    "sourceRef": "OpenStreetMap way/1110938615 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1110938615"
+  },
+  {
+    "id": "IITH-OSM-1110938616",
+    "osmId": 1110938616,
+    "name": "Technology Incubation Park (TIP)",
+    "shortName": "TIP / iTIC",
+    "category": "Research",
+    "zone": "Research & Incubation Zone",
+    "typology": "research_park",
+    "position": {
+      "x": -209.06,
+      "y": 0,
+      "z": 360.13
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 90.93,
+      "depth": 79.71
+    },
+    "polygon": [
+      {
+        "x": -257.33,
+        "z": 319.91
+      },
+      {
+        "x": -254.34,
+        "z": 384.16
+      },
+      {
+        "x": -200.49,
+        "z": 398.44
+      },
+      {
+        "x": -166.4,
+        "z": 379.4
+      },
+      {
+        "x": -166.75,
+        "z": 318.73
+      }
+    ],
+    "floors": 4,
+    "height": 14.7,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "High-tech startup incubation & R&D curtain-wall block",
+    "description": "Technology Incubation Park (TIP) & deep-tech entrepreneurship cluster directly east of Isthara Food Court.",
+    "sourceRef": "OpenStreetMap way/1110938616 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1110938616"
+  },
+  {
+    "id": "IITH-OSM-1213984496",
+    "osmId": 1213984496,
+    "name": "Department of Computer Science and Electrical Engineering",
+    "shortName": "CS & EE Dept.",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": 64.84,
+      "y": 0,
+      "z": -379.16
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 84.9,
+      "depth": 123.82
+    },
+    "polygon": [
+      {
+        "x": 22.43,
+        "z": -439.94
+      },
+      {
+        "x": 25.28,
+        "z": -317.82
+      },
+      {
+        "x": 107.33,
+        "z": -317.53
+      },
+      {
+        "x": 104.34,
+        "z": -441.35
+      }
+    ],
+    "floors": 6,
+    "height": 24.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Modern departmental block for Computer Science & Electrical Engineering",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1213984496 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1213984496"
+  },
+  {
+    "id": "IITH-OSM-1213984934",
+    "osmId": 1213984934,
+    "name": "Workshop Shed Labs",
+    "shortName": "Workshop Shed Labs",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_lab",
+    "position": {
+      "x": -303.66,
+      "y": 0,
+      "z": -402.23
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 127.72,
+      "depth": 50.55
+    },
+    "polygon": [
+      {
+        "x": -367.22,
+        "z": -426.2
+      },
+      {
+        "x": -367.62,
+        "z": -377.26
+      },
+      {
+        "x": -239.9,
+        "z": -377.66
+      },
+      {
+        "x": -239.9,
+        "z": -427.81
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "High-bay industrial north-light steel truss workshops",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1213984934 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1213984934"
+  },
+  {
+    "id": "IITH-OSM-1213984935",
+    "osmId": 1213984935,
+    "name": "International Guest House",
+    "shortName": "Int. Guest House",
+    "category": "Residential",
+    "zone": "South-West Enclave",
+    "typology": "guest_house",
+    "position": {
+      "x": -527.84,
+      "y": 0,
+      "z": 594.95
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 93.98,
+      "depth": 131.09
+    },
+    "polygon": [
+      {
+        "x": -574.65,
+        "z": 530.25
+      },
+      {
+        "x": -574.34,
+        "z": 660.49
+      },
+      {
+        "x": -480.67,
+        "z": 659.67
+      },
+      {
+        "x": -481.7,
+        "z": 529.4
+      }
+    ],
+    "floors": 3,
+    "height": 11.4,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Shaded courtyard hospitality block",
+    "description": "International Guest House located south-west near Convention Centre.",
+    "sourceRef": "OpenStreetMap way/1213984935 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1213984935"
+  },
+  {
+    "id": "IITH-OSM-1213984936",
+    "osmId": 1213984936,
+    "name": "Married Student Housing (MSH)",
+    "shortName": "Married Housing (MSH)",
+    "category": "Residential",
+    "zone": "East Residential Zone",
+    "typology": "housing",
+    "position": {
+      "x": 228.78,
+      "y": 0,
+      "z": 217.73
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 73.99,
+      "depth": 87.33
+    },
+    "polygon": [
+      {
+        "x": 198.98,
+        "z": 174.42
+      },
+      {
+        "x": 191.94,
+        "z": 258.19
+      },
+      {
+        "x": 258.28,
+        "z": 261.75
+      },
+      {
+        "x": 265.93,
+        "z": 176.56
+      }
+    ],
+    "floors": 6,
+    "height": 21.3,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Mid-rise family apartment blocks with shaded balconies",
+    "description": "Married Student Housing (MSH) located east of the Administrative Block and south of Old Hostels.",
+    "sourceRef": "OpenStreetMap way/1213984936 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1213984936"
+  },
+  {
+    "id": "IITH-OSM-1213984937",
+    "osmId": 1213984937,
+    "name": "IITH Hospital",
+    "shortName": "IITH Hospital",
+    "category": "Admin",
+    "zone": "South-East Civic Zone",
+    "typology": "hospital",
+    "position": {
+      "x": 37.33,
+      "y": 0,
+      "z": 528.98
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 65.87,
+      "depth": 45.34
+    },
+    "polygon": [
+      {
+        "x": 5.07,
+        "z": 506.42
+      },
+      {
+        "x": 7.06,
+        "z": 551.76
+      },
+      {
+        "x": 70.94,
+        "z": 549.32
+      },
+      {
+        "x": 66.27,
+        "z": 508.43
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "2-story healthcare pavilion with cantilevered ambulance canopy",
+    "description": "Institute Hospital providing 24/7 medical care east of Main Road IITH.",
+    "sourceRef": "OpenStreetMap way/1213984937 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1213984937"
+  },
+  {
+    "id": "IITH-OSM-1214028278",
+    "osmId": 1214028278,
+    "name": "New Hostel Mess",
+    "shortName": "New Hostel Mess",
+    "category": "Dining",
+    "zone": "New Hostel Cluster",
+    "typology": "dining",
+    "position": {
+      "x": -104.25,
+      "y": 0,
+      "z": -619.27
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 68.21,
+      "depth": 35.29
+    },
+    "polygon": [
+      {
+        "x": -138.36,
+        "z": -637.15
+      },
+      {
+        "x": -135.56,
+        "z": -602.77
+      },
+      {
+        "x": -72.95,
+        "z": -601.86
+      },
+      {
+        "x": -70.15,
+        "z": -635.29
+      }
+    ],
+    "floors": 2,
+    "height": 8.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Double-height naturally ventilated dining hall",
+    "description": "Central dining facility serving the 10-story New Hostel cluster.",
+    "sourceRef": "OpenStreetMap way/1214028278 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1214028278"
+  },
+  {
+    "id": "IITH-OSM-1217761063",
+    "osmId": 1217761063,
+    "name": "Convention Center",
+    "shortName": "Convention Centre",
+    "category": "Academic",
+    "zone": "South Central Core",
+    "typology": "convention",
+    "position": {
+      "x": -401.75,
+      "y": 0,
+      "z": 500.08
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 85.25,
+      "depth": 113.1
+    },
+    "polygon": [
+      {
+        "x": -446.22,
+        "z": 442.84
+      },
+      {
+        "x": -444.19,
+        "z": 555.36
+      },
+      {
+        "x": -398.52,
+        "z": 552.84
+      },
+      {
+        "x": -399.54,
+        "z": 505.41
+      },
+      {
+        "x": -361.08,
+        "z": 501.76
+      },
+      {
+        "x": -360.97,
+        "z": 442.26
+      }
+    ],
+    "floors": 2,
+    "height": 15.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Sweeping curved concrete cantilevers with 36 projecting radial fins",
+    "description": "Phase-II Convention Centre located west of Main Road IITH south of TRP.",
+    "sourceRef": "OpenStreetMap way/1217761063 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1217761063"
+  },
+  {
+    "id": "IITH-OSM-1242150847",
+    "osmId": 1242150847,
+    "name": "Sports and Cultural Complex",
+    "shortName": "SNCC",
+    "category": "Sports",
+    "zone": "North Sports Complex (SNCC)",
+    "typology": "sncc",
+    "position": {
+      "x": -6.34,
+      "y": 0,
+      "z": -1063.74
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 157.87,
+      "depth": 159.22
+    },
+    "polygon": [
+      {
+        "x": -88.66,
+        "z": -1156.25
+      },
+      {
+        "x": -84.11,
+        "z": -1028.73
+      },
+      {
+        "x": -63.62,
+        "z": -1027.21
+      },
+      {
+        "x": -60.58,
+        "z": -997.03
+      },
+      {
+        "x": 41.88,
+        "z": -998.54
+      },
+      {
+        "x": 41.13,
+        "z": -1034.76
+      },
+      {
+        "x": 69.21,
+        "z": -1037.78
+      },
+      {
+        "x": 67.33,
+        "z": -1100.55
+      },
+      {
+        "x": 7.82,
+        "z": -1102.12
+      },
+      {
+        "x": 6.2,
+        "z": -1154.4
+      }
+    ],
+    "floors": 2,
+    "height": 14.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "49m column-free RC folded-plate sawtooth roof & parabolic arches",
+    "description": "Sports and Cultural Complex (SNCC) at the northern campus boundary beside the Athletic Track.",
+    "sourceRef": "OpenStreetMap way/1242150847 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1242150847"
+  },
+  {
+    "id": "IITH-OSM-1249792332",
+    "osmId": 1249792332,
+    "name": "Administrative Block",
+    "shortName": "Admin Block",
+    "category": "Admin",
+    "zone": "Academic Core",
+    "typology": "admin",
+    "position": {
+      "x": 87.98,
+      "y": 0,
+      "z": 79.49
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 58.18,
+      "depth": 58.69
+    },
+    "polygon": [
+      {
+        "x": 88.3,
+        "z": 50.25
+      },
+      {
+        "x": 78.6,
+        "z": 66.18
+      },
+      {
+        "x": 58.36,
+        "z": 65.33
+      },
+      {
+        "x": 60.04,
+        "z": 80.43
+      },
+      {
+        "x": 74.8,
+        "z": 86.3
+      },
+      {
+        "x": 76.49,
+        "z": 108.1
+      },
+      {
+        "x": 89.14,
+        "z": 107.68
+      },
+      {
+        "x": 95.05,
+        "z": 93
+      },
+      {
+        "x": 116.54,
+        "z": 91.33
+      },
+      {
+        "x": 116.13,
+        "z": 80.43
+      },
+      {
+        "x": 103.47,
+        "z": 75.4
+      },
+      {
+        "x": 98.83,
+        "z": 49.41
+      }
+    ],
+    "floors": 4,
+    "height": 14.7,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Exposed fair-faced concrete portal & cantilevered wings",
+    "description": "Main Administrative Block situated just south of the Knowledge Resource Centre.",
+    "sourceRef": "OpenStreetMap way/1249792332 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1249792332"
+  },
+  {
+    "id": "IITH-OSM-1249792333",
+    "osmId": 1249792333,
+    "name": "Knowledge Research Centre",
+    "shortName": "KRC (Library)",
+    "category": "Library",
+    "zone": "Academic Core",
+    "typology": "krc",
+    "position": {
+      "x": 81.23,
+      "y": 0,
+      "z": 1.71
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 61.55,
+      "depth": 61.22
+    },
+    "polygon": [
+      {
+        "x": 49.93,
+        "z": -28.16
+      },
+      {
+        "x": 53.3,
+        "z": 32.64
+      },
+      {
+        "x": 110.22,
+        "z": 30.96
+      },
+      {
+        "x": 111.48,
+        "z": -28.58
+      }
+    ],
+    "floors": 4,
+    "height": 19.1,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "G+3 dry-stone cladding up to 11m topped by 4 hyperbolic paraboloid concrete shell roofs",
+    "description": "Knowledge Resource Centre (Central Library) mapped directly from its real OSM footprint east of LHC.",
+    "sourceRef": "OpenStreetMap way/1249792333 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1249792333"
+  },
+  {
+    "id": "IITH-OSM-1249792334",
+    "osmId": 1249792334,
+    "name": "Lecture Hall Complex",
+    "shortName": "Lecture Hall Complex",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "lhc",
+    "position": {
+      "x": -77.71,
+      "y": 0,
+      "z": -27.81
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 191.33,
+      "depth": 76.32
+    },
+    "polygon": [
+      {
+        "x": -177.77,
+        "z": -54.99
+      },
+      {
+        "x": -181.89,
+        "z": -37.23
+      },
+      {
+        "x": -172.92,
+        "z": -26.28
+      },
+      {
+        "x": -160.09,
+        "z": -20.21
+      },
+      {
+        "x": -144.92,
+        "z": -17.11
+      },
+      {
+        "x": -134.87,
+        "z": -25.9
+      },
+      {
+        "x": -128.44,
+        "z": -36.11
+      },
+      {
+        "x": -120.43,
+        "z": -34.44
+      },
+      {
+        "x": -125.12,
+        "z": -17.7
+      },
+      {
+        "x": -122.63,
+        "z": -3.1
+      },
+      {
+        "x": -109.89,
+        "z": 2.45
+      },
+      {
+        "x": -91.11,
+        "z": 4.19
+      },
+      {
+        "x": -79.73,
+        "z": -11.05
+      },
+      {
+        "x": -74.05,
+        "z": -23.96
+      },
+      {
+        "x": -63.92,
+        "z": -20.19
+      },
+      {
+        "x": -71.12,
+        "z": -6.32
+      },
+      {
+        "x": -62.94,
+        "z": 8.68
+      },
+      {
+        "x": -44.88,
+        "z": 10.38
+      },
+      {
+        "x": -25.66,
+        "z": 7.32
+      },
+      {
+        "x": -18.39,
+        "z": -5.93
+      },
+      {
+        "x": 9.43,
+        "z": -5.91
+      },
+      {
+        "x": 9.44,
+        "z": -15.15
+      },
+      {
+        "x": 0.04,
+        "z": -18.38
+      },
+      {
+        "x": 6.58,
+        "z": -28.98
+      },
+      {
+        "x": 2.57,
+        "z": -41.11
+      },
+      {
+        "x": -7.71,
+        "z": -52.35
+      },
+      {
+        "x": -19.36,
+        "z": -56.21
+      },
+      {
+        "x": -29.86,
+        "z": -53.29
+      },
+      {
+        "x": -40.05,
+        "z": -42.9
+      },
+      {
+        "x": -46.19,
+        "z": -31.75
+      },
+      {
+        "x": -57.61,
+        "z": -37.76
+      },
+      {
+        "x": -61.62,
+        "z": -55.1
+      },
+      {
+        "x": -71.93,
+        "z": -59.18
+      },
+      {
+        "x": -84.68,
+        "z": -60.18
+      },
+      {
+        "x": -95.73,
+        "z": -52.69
+      },
+      {
+        "x": -103.57,
+        "z": -44.5
+      },
+      {
+        "x": -174.42,
+        "z": -65.94
+      }
+    ],
+    "floors": 3,
+    "height": 11.4,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "CCBA Designs sweeping curved shear walls & 2-level open pedestrian spine",
+    "description": "Lecture Hall Complex (LHC) housing 15 auditoria along the central pedestrian spine.",
+    "sourceRef": "OpenStreetMap way/1249792334 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1249792334"
+  },
+  {
+    "id": "IITH-OSM-1252801129",
+    "osmId": 1252801129,
+    "name": "Department of Design",
+    "shortName": "Dept. of Design",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "design_studio",
+    "position": {
+      "x": -21.45,
+      "y": 0,
+      "z": 68.78
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 95.35,
+      "depth": 50.84
+    },
+    "polygon": [
+      {
+        "x": -76.62,
+        "z": 52.06
+      },
+      {
+        "x": -75.83,
+        "z": 99.2
+      },
+      {
+        "x": 18.46,
+        "z": 95.76
+      },
+      {
+        "x": 18.73,
+        "z": 69.81
+      },
+      {
+        "x": 7.54,
+        "z": 58.15
+      },
+      {
+        "x": -20.69,
+        "z": 58.15
+      },
+      {
+        "x": -21.75,
+        "z": 48.36
+      }
+    ],
+    "floors": 4,
+    "height": 14.7,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "4-story north-light studios with terracotta louvers & exposed concrete",
+    "description": "Department of Design studios, workshops, and critique galleries adjacent to Administrative Block & LHC.",
+    "sourceRef": "OpenStreetMap way/1252801129 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1252801129"
+  },
+  {
+    "id": "IITH-OSM-1270800308",
+    "osmId": 1270800308,
+    "name": "Department of Mathematics, Physics & Liberal Arts",
+    "shortName": "Math, Physics & LA",
+    "category": "Academic",
+    "zone": "Academic Core",
+    "typology": "academic_quad",
+    "position": {
+      "x": 68.96,
+      "y": 0,
+      "z": -112.83
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 72.58,
+      "depth": 148.54
+    },
+    "polygon": [
+      {
+        "x": 29.96,
+        "z": -192.18
+      },
+      {
+        "x": 93.39,
+        "z": -194.13
+      },
+      {
+        "x": 93.71,
+        "z": -102.15
+      },
+      {
+        "x": 102.54,
+        "z": -78.42
+      },
+      {
+        "x": 97.64,
+        "z": -54.03
+      },
+      {
+        "x": 34.21,
+        "z": -45.59
+      },
+      {
+        "x": 31.27,
+        "z": -123.28
+      }
+    ],
+    "floors": 5,
+    "height": 20.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "Contemporary institutional RC & exposed concrete structure",
+    "description": "Mapped OpenStreetMap building footprint at IIT Hyderabad Kandi campus.",
+    "sourceRef": "OpenStreetMap way/1270800308 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270800308"
+  },
+  {
+    "id": "IITH-OSM-1270804253",
+    "osmId": 1270804253,
+    "name": "Vishveshwaraiah Hostel",
+    "shortName": "Vishveshwaraiah Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -110.05,
+      "y": 0,
+      "z": -687.58
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.75,
+      "depth": 27.14
+    },
+    "polygon": [
+      {
+        "x": -83.7,
+        "z": -673.74
+      },
+      {
+        "x": -96.08,
+        "z": -673.62
+      },
+      {
+        "x": -99,
+        "z": -676.09
+      },
+      {
+        "x": -98.89,
+        "z": -683.58
+      },
+      {
+        "x": -100.65,
+        "z": -685.68
+      },
+      {
+        "x": -109.16,
+        "z": -685.98
+      },
+      {
+        "x": -109.03,
+        "z": -673.69
+      },
+      {
+        "x": -121.4,
+        "z": -673.55
+      },
+      {
+        "x": -123.56,
+        "z": -676.61
+      },
+      {
+        "x": -123.81,
+        "z": -682.75
+      },
+      {
+        "x": -125.39,
+        "z": -685.63
+      },
+      {
+        "x": -133.13,
+        "z": -685.93
+      },
+      {
+        "x": -136.25,
+        "z": -688.78
+      },
+      {
+        "x": -136.38,
+        "z": -700.5
+      },
+      {
+        "x": -124,
+        "z": -700.44
+      },
+      {
+        "x": -121.27,
+        "z": -697.58
+      },
+      {
+        "x": -121.37,
+        "z": -690.09
+      },
+      {
+        "x": -119.42,
+        "z": -687.6
+      },
+      {
+        "x": -114.39,
+        "z": -687.85
+      },
+      {
+        "x": -111.33,
+        "z": -690.58
+      },
+      {
+        "x": -111.44,
+        "z": -700.57
+      },
+      {
+        "x": -103.4,
+        "z": -700.65
+      },
+      {
+        "x": -99.45,
+        "z": -700.69
+      },
+      {
+        "x": -96.71,
+        "z": -697.83
+      },
+      {
+        "x": -96.64,
+        "z": -690.52
+      },
+      {
+        "x": -95.27,
+        "z": -688.43
+      },
+      {
+        "x": -86.75,
+        "z": -688.13
+      },
+      {
+        "x": -83.63,
+        "z": -685.09
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Vishveshwaraiah Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804253 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804253"
+  },
+  {
+    "id": "IITH-OSM-1270804254",
+    "osmId": 1270804254,
+    "name": "Bhabha Hostel",
+    "shortName": "Bhabha Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -40.01,
+      "y": 0,
+      "z": -687.39
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.74,
+      "depth": 27.12
+    },
+    "polygon": [
+      {
+        "x": -13.67,
+        "z": -673.55
+      },
+      {
+        "x": -26.04,
+        "z": -673.43
+      },
+      {
+        "x": -28.96,
+        "z": -675.9
+      },
+      {
+        "x": -28.84,
+        "z": -683.39
+      },
+      {
+        "x": -30.6,
+        "z": -685.5
+      },
+      {
+        "x": -39.12,
+        "z": -685.8
+      },
+      {
+        "x": -39,
+        "z": -673.5
+      },
+      {
+        "x": -51.37,
+        "z": -673.38
+      },
+      {
+        "x": -53.52,
+        "z": -676.42
+      },
+      {
+        "x": -53.78,
+        "z": -682.56
+      },
+      {
+        "x": -55.36,
+        "z": -685.44
+      },
+      {
+        "x": -63.1,
+        "z": -685.74
+      },
+      {
+        "x": -66.21,
+        "z": -688.6
+      },
+      {
+        "x": -66.33,
+        "z": -700.32
+      },
+      {
+        "x": -53.96,
+        "z": -700.25
+      },
+      {
+        "x": -51.22,
+        "z": -697.39
+      },
+      {
+        "x": -51.34,
+        "z": -689.9
+      },
+      {
+        "x": -49.37,
+        "z": -687.42
+      },
+      {
+        "x": -44.36,
+        "z": -687.67
+      },
+      {
+        "x": -41.29,
+        "z": -690.39
+      },
+      {
+        "x": -41.39,
+        "z": -700.38
+      },
+      {
+        "x": -33.36,
+        "z": -700.46
+      },
+      {
+        "x": -29.4,
+        "z": -700.5
+      },
+      {
+        "x": -26.67,
+        "z": -697.64
+      },
+      {
+        "x": -26.59,
+        "z": -690.33
+      },
+      {
+        "x": -25.22,
+        "z": -688.24
+      },
+      {
+        "x": -16.71,
+        "z": -687.95
+      },
+      {
+        "x": -13.59,
+        "z": -684.9
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Bhabha Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804254 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804254"
+  },
+  {
+    "id": "IITH-OSM-1270804255",
+    "osmId": 1270804255,
+    "name": "Sarabhai Hostel",
+    "shortName": "Sarabhai Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -74.75,
+      "y": 0,
+      "z": -725.66
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.74,
+      "depth": 27.13
+    },
+    "polygon": [
+      {
+        "x": -48.41,
+        "z": -711.83
+      },
+      {
+        "x": -60.78,
+        "z": -711.71
+      },
+      {
+        "x": -63.7,
+        "z": -714.17
+      },
+      {
+        "x": -63.58,
+        "z": -721.67
+      },
+      {
+        "x": -65.34,
+        "z": -723.77
+      },
+      {
+        "x": -73.87,
+        "z": -724.07
+      },
+      {
+        "x": -73.74,
+        "z": -711.77
+      },
+      {
+        "x": -86.11,
+        "z": -711.65
+      },
+      {
+        "x": -88.27,
+        "z": -714.69
+      },
+      {
+        "x": -88.52,
+        "z": -720.84
+      },
+      {
+        "x": -90.09,
+        "z": -723.71
+      },
+      {
+        "x": -97.84,
+        "z": -724.01
+      },
+      {
+        "x": -100.95,
+        "z": -726.87
+      },
+      {
+        "x": -101.07,
+        "z": -738.59
+      },
+      {
+        "x": -88.7,
+        "z": -738.52
+      },
+      {
+        "x": -85.96,
+        "z": -735.67
+      },
+      {
+        "x": -86.08,
+        "z": -728.17
+      },
+      {
+        "x": -84.12,
+        "z": -725.68
+      },
+      {
+        "x": -79.09,
+        "z": -725.94
+      },
+      {
+        "x": -76.03,
+        "z": -728.66
+      },
+      {
+        "x": -76.14,
+        "z": -738.66
+      },
+      {
+        "x": -68.1,
+        "z": -738.73
+      },
+      {
+        "x": -64.15,
+        "z": -738.78
+      },
+      {
+        "x": -61.41,
+        "z": -735.91
+      },
+      {
+        "x": -61.33,
+        "z": -728.61
+      },
+      {
+        "x": -59.96,
+        "z": -726.51
+      },
+      {
+        "x": -51.45,
+        "z": -726.22
+      },
+      {
+        "x": -48.33,
+        "z": -723.17
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Sarabhai Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804255 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804255"
+  },
+  {
+    "id": "IITH-OSM-1270804256",
+    "osmId": 1270804256,
+    "name": "Kalam Hostel",
+    "shortName": "Kalam Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -20.71,
+      "y": 0,
+      "z": -743.08
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 27.97,
+      "depth": 53.18
+    },
+    "polygon": [
+      {
+        "x": -33.8,
+        "z": -716.46
+      },
+      {
+        "x": -34.31,
+        "z": -728.75
+      },
+      {
+        "x": -31.91,
+        "z": -731.74
+      },
+      {
+        "x": -24.37,
+        "z": -731.86
+      },
+      {
+        "x": -22.33,
+        "z": -733.68
+      },
+      {
+        "x": -22.28,
+        "z": -742.14
+      },
+      {
+        "x": -34.65,
+        "z": -741.63
+      },
+      {
+        "x": -35.16,
+        "z": -753.92
+      },
+      {
+        "x": -32.16,
+        "z": -756.15
+      },
+      {
+        "x": -25.99,
+        "z": -756.61
+      },
+      {
+        "x": -23.15,
+        "z": -758.26
+      },
+      {
+        "x": -23.09,
+        "z": -765.96
+      },
+      {
+        "x": -20.32,
+        "z": -769.15
+      },
+      {
+        "x": -8.54,
+        "z": -769.64
+      },
+      {
+        "x": -8.21,
+        "z": -757.34
+      },
+      {
+        "x": -11,
+        "z": -754.53
+      },
+      {
+        "x": -18.55,
+        "z": -754.41
+      },
+      {
+        "x": -20.98,
+        "z": -752.38
+      },
+      {
+        "x": -20.56,
+        "z": -747.4
+      },
+      {
+        "x": -17.74,
+        "z": -744.44
+      },
+      {
+        "x": -7.69,
+        "z": -744.85
+      },
+      {
+        "x": -7.36,
+        "z": -736.87
+      },
+      {
+        "x": -7.19,
+        "z": -732.95
+      },
+      {
+        "x": -9.99,
+        "z": -730.13
+      },
+      {
+        "x": -17.33,
+        "z": -729.83
+      },
+      {
+        "x": -19.4,
+        "z": -728.41
+      },
+      {
+        "x": -19.42,
+        "z": -719.94
+      },
+      {
+        "x": -22.38,
+        "z": -716.74
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Kalam Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804256 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804256"
+  },
+  {
+    "id": "IITH-OSM-1270804257",
+    "osmId": 1270804257,
+    "name": "Raman Hostel",
+    "shortName": "Raman Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -35.23,
+      "y": 0,
+      "z": -793.83
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 52.74,
+      "depth": 27.13
+    },
+    "polygon": [
+      {
+        "x": -8.88,
+        "z": -780
+      },
+      {
+        "x": -21.25,
+        "z": -779.87
+      },
+      {
+        "x": -24.18,
+        "z": -782.34
+      },
+      {
+        "x": -24.07,
+        "z": -789.83
+      },
+      {
+        "x": -25.83,
+        "z": -791.94
+      },
+      {
+        "x": -34.34,
+        "z": -792.24
+      },
+      {
+        "x": -34.21,
+        "z": -779.94
+      },
+      {
+        "x": -46.58,
+        "z": -779.82
+      },
+      {
+        "x": -48.74,
+        "z": -782.86
+      },
+      {
+        "x": -48.99,
+        "z": -789.02
+      },
+      {
+        "x": -50.57,
+        "z": -791.88
+      },
+      {
+        "x": -58.31,
+        "z": -792.18
+      },
+      {
+        "x": -61.43,
+        "z": -795.04
+      },
+      {
+        "x": -61.55,
+        "z": -806.76
+      },
+      {
+        "x": -49.17,
+        "z": -806.69
+      },
+      {
+        "x": -46.45,
+        "z": -803.84
+      },
+      {
+        "x": -46.55,
+        "z": -796.34
+      },
+      {
+        "x": -44.6,
+        "z": -793.86
+      },
+      {
+        "x": -39.57,
+        "z": -794.11
+      },
+      {
+        "x": -36.51,
+        "z": -796.83
+      },
+      {
+        "x": -36.61,
+        "z": -806.82
+      },
+      {
+        "x": -28.58,
+        "z": -806.9
+      },
+      {
+        "x": -24.62,
+        "z": -806.95
+      },
+      {
+        "x": -21.89,
+        "z": -804.09
+      },
+      {
+        "x": -21.82,
+        "z": -796.79
+      },
+      {
+        "x": -20.44,
+        "z": -794.68
+      },
+      {
+        "x": -11.93,
+        "z": -794.39
+      },
+      {
+        "x": -8.81,
+        "z": -791.35
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Raman Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804257 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804257"
+  },
+  {
+    "id": "IITH-OSM-1270804258",
+    "osmId": 1270804258,
+    "name": "Ramanuja Hostel",
+    "shortName": "Ramanuja Hostel",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -83.77,
+      "y": 0,
+      "z": -789.51
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 27.24,
+      "depth": 52.4
+    },
+    "polygon": [
+      {
+        "x": -97.76,
+        "z": -763.36
+      },
+      {
+        "x": -97.85,
+        "z": -775.66
+      },
+      {
+        "x": -95.35,
+        "z": -778.56
+      },
+      {
+        "x": -87.82,
+        "z": -778.42
+      },
+      {
+        "x": -85.71,
+        "z": -780.17
+      },
+      {
+        "x": -85.38,
+        "z": -788.63
+      },
+      {
+        "x": -97.74,
+        "z": -788.54
+      },
+      {
+        "x": -97.84,
+        "z": -800.85
+      },
+      {
+        "x": -94.77,
+        "z": -802.97
+      },
+      {
+        "x": -88.58,
+        "z": -803.2
+      },
+      {
+        "x": -85.69,
+        "z": -804.77
+      },
+      {
+        "x": -85.37,
+        "z": -812.47
+      },
+      {
+        "x": -82.48,
+        "z": -815.56
+      },
+      {
+        "x": -70.69,
+        "z": -815.65
+      },
+      {
+        "x": -70.79,
+        "z": -803.34
+      },
+      {
+        "x": -73.67,
+        "z": -800.63
+      },
+      {
+        "x": -81.22,
+        "z": -800.76
+      },
+      {
+        "x": -83.71,
+        "z": -798.82
+      },
+      {
+        "x": -83.48,
+        "z": -793.83
+      },
+      {
+        "x": -80.75,
+        "z": -790.78
+      },
+      {
+        "x": -70.7,
+        "z": -790.85
+      },
+      {
+        "x": -70.64,
+        "z": -782.86
+      },
+      {
+        "x": -70.61,
+        "z": -778.92
+      },
+      {
+        "x": -73.49,
+        "z": -776.21
+      },
+      {
+        "x": -80.85,
+        "z": -776.17
+      },
+      {
+        "x": -82.96,
+        "z": -774.8
+      },
+      {
+        "x": -83.28,
+        "z": -766.35
+      },
+      {
+        "x": -86.34,
+        "z": -763.25
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "Ramanuja Hostel positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804258 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804258"
+  },
+  {
+    "id": "IITH-OSM-1270804259",
+    "osmId": 1270804259,
+    "name": "New Hostel 1",
+    "shortName": "New Hostel 1",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -118.94,
+      "y": 0,
+      "z": -741.37
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 30.63,
+      "depth": 51.91
+    },
+    "polygon": [
+      {
+        "x": -134.71,
+        "z": -716.23
+      },
+      {
+        "x": -133.95,
+        "z": -728.51
+      },
+      {
+        "x": -131.25,
+        "z": -731.23
+      },
+      {
+        "x": -123.75,
+        "z": -730.58
+      },
+      {
+        "x": -121.51,
+        "z": -732.17
+      },
+      {
+        "x": -120.6,
+        "z": -740.59
+      },
+      {
+        "x": -132.95,
+        "z": -741.36
+      },
+      {
+        "x": -132.19,
+        "z": -753.63
+      },
+      {
+        "x": -128.97,
+        "z": -755.55
+      },
+      {
+        "x": -122.78,
+        "z": -755.36
+      },
+      {
+        "x": -119.79,
+        "z": -756.72
+      },
+      {
+        "x": -118.93,
+        "z": -764.37
+      },
+      {
+        "x": -115.84,
+        "z": -767.26
+      },
+      {
+        "x": -104.08,
+        "z": -766.54
+      },
+      {
+        "x": -105.03,
+        "z": -754.27
+      },
+      {
+        "x": -108.1,
+        "z": -751.76
+      },
+      {
+        "x": -115.6,
+        "z": -752.41
+      },
+      {
+        "x": -118.23,
+        "z": -750.65
+      },
+      {
+        "x": -118.35,
+        "z": -745.65
+      },
+      {
+        "x": -115.83,
+        "z": -742.42
+      },
+      {
+        "x": -105.81,
+        "z": -741.8
+      },
+      {
+        "x": -106.29,
+        "z": -733.83
+      },
+      {
+        "x": -106.55,
+        "z": -729.9
+      },
+      {
+        "x": -109.62,
+        "z": -727.4
+      },
+      {
+        "x": -116.95,
+        "z": -727.84
+      },
+      {
+        "x": -119.14,
+        "z": -726.64
+      },
+      {
+        "x": -120.06,
+        "z": -718.21
+      },
+      {
+        "x": -123.34,
+        "z": -715.35
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "New Hostel 1 positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804259 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804259"
+  },
+  {
+    "id": "IITH-OSM-1270804260",
+    "osmId": 1270804260,
+    "name": "New Hostel 2",
+    "shortName": "New Hostel 2",
+    "category": "Hostel",
+    "zone": "New Hostel Cluster",
+    "typology": "hostel_tower",
+    "position": {
+      "x": -158.33,
+      "y": 0,
+      "z": -696.51
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 30.94,
+      "depth": 51.87
+    },
+    "polygon": [
+      {
+        "x": -174.26,
+        "z": -671.47
+      },
+      {
+        "x": -173.42,
+        "z": -683.74
+      },
+      {
+        "x": -170.72,
+        "z": -686.45
+      },
+      {
+        "x": -163.2,
+        "z": -685.75
+      },
+      {
+        "x": -160.96,
+        "z": -687.33
+      },
+      {
+        "x": -160,
+        "z": -695.75
+      },
+      {
+        "x": -172.34,
+        "z": -696.58
+      },
+      {
+        "x": -171.5,
+        "z": -708.85
+      },
+      {
+        "x": -168.29,
+        "z": -710.75
+      },
+      {
+        "x": -162.1,
+        "z": -710.52
+      },
+      {
+        "x": -159.09,
+        "z": -711.86
+      },
+      {
+        "x": -158.18,
+        "z": -719.51
+      },
+      {
+        "x": -155.09,
+        "z": -722.38
+      },
+      {
+        "x": -143.32,
+        "z": -721.59
+      },
+      {
+        "x": -144.35,
+        "z": -709.33
+      },
+      {
+        "x": -147.42,
+        "z": -706.84
+      },
+      {
+        "x": -154.94,
+        "z": -707.53
+      },
+      {
+        "x": -157.58,
+        "z": -705.78
+      },
+      {
+        "x": -157.72,
+        "z": -700.78
+      },
+      {
+        "x": -155.22,
+        "z": -697.54
+      },
+      {
+        "x": -145.2,
+        "z": -696.86
+      },
+      {
+        "x": -145.75,
+        "z": -688.89
+      },
+      {
+        "x": -146.01,
+        "z": -684.97
+      },
+      {
+        "x": -149.09,
+        "z": -682.48
+      },
+      {
+        "x": -156.42,
+        "z": -682.97
+      },
+      {
+        "x": -158.64,
+        "z": -681.78
+      },
+      {
+        "x": -159.6,
+        "z": -673.37
+      },
+      {
+        "x": -162.88,
+        "z": -670.51
+      }
+    ],
+    "floors": 10,
+    "height": 34.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "architecturalStyle": "10-story precast radiant-cooled residential tower",
+    "description": "New Hostel 2 positioned at its real OpenStreetMap footprint in the New Hostel Cluster.",
+    "sourceRef": "OpenStreetMap way/1270804260 (ODbL)",
+    "entranceNodeId": "ENT-IITH-OSM-1270804260"
+  },
+  {
+    "id": "IITH-NODE-GATE",
+    "osmId": 11728381308,
+    "name": "Main Gate (NH-65 Entrance)",
+    "shortName": "Main Gate",
+    "category": "Gate",
+    "zone": "Southern Entrance",
+    "typology": "gate",
+    "position": {
+      "x": -305.21,
+      "y": 0,
+      "z": 1224.93
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 34,
+      "depth": 12
+    },
+    "polygon": [
+      {
+        "x": -322.21,
+        "z": 1218.93
+      },
+      {
+        "x": -288.21,
+        "z": 1218.93
+      },
+      {
+        "x": -288.21,
+        "z": 1230.93
+      },
+      {
+        "x": -322.21,
+        "z": 1230.93
+      }
+    ],
+    "floors": 1,
+    "height": 9.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "architecturalStyle": "Concrete entry portal along NH-65 Mumbai–Hyderabad Highway",
+    "description": "Main campus entrance anchored at OSM node 11728381308 (Main Gate Bus Stop) abutting NH-65.",
+    "sourceRef": "OpenStreetMap node/11728381308 (ODbL)",
+    "entranceNodeId": "ENT-IITH-NODE-GATE"
+  },
+  {
+    "id": "IITH-NODE-ISTHARA",
+    "osmId": 11801430399,
+    "name": "Isthara Food Court (Isthara Circle)",
+    "shortName": "Isthara Circle",
+    "category": "Dining",
+    "zone": "Research & Incubation Zone",
+    "typology": "pavilion",
+    "position": {
+      "x": -353.6,
+      "y": 0,
+      "z": 354.43
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 28,
+      "depth": 24
+    },
+    "polygon": [
+      {
+        "x": -367.6,
+        "z": 342.43
+      },
+      {
+        "x": -339.6,
+        "z": 342.43
+      },
+      {
+        "x": -339.6,
+        "z": 366.43
+      },
+      {
+        "x": -367.6,
+        "z": 366.43
+      }
+    ],
+    "floors": 2,
+    "height": 8.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "architecturalStyle": "Open dining pavilion between TRP and TIP (Subway, Desi Daawat, Frescos, Beijing Bites)",
+    "description": "Major student & faculty food court hub positioned directly between Technology Research Park and Technology Incubation Park.",
+    "sourceRef": "OpenStreetMap node/11801430399 (ODbL)",
+    "entranceNodeId": "ENT-IITH-NODE-ISTHARA"
+  },
+  {
+    "id": "IITH-NODE-HOSTEL-CIRCLE",
+    "osmId": 11728400508,
+    "name": "Hostel Circle",
+    "shortName": "Hostel Circle",
+    "category": "Admin",
+    "zone": "Old Hostel Cluster",
+    "typology": "circle_hub",
+    "position": {
+      "x": 182.17,
+      "y": 0,
+      "z": -496.7
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 26,
+      "depth": 26
+    },
+    "polygon": [
+      {
+        "x": 169.17,
+        "z": -509.7
+      },
+      {
+        "x": 195.17,
+        "z": -509.7
+      },
+      {
+        "x": 195.17,
+        "z": -483.7
+      },
+      {
+        "x": 169.17,
+        "z": -483.7
+      }
+    ],
+    "floors": 1,
+    "height": 1.8,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "architecturalStyle": "Primary transit roundabout & internal EV shuttle hub",
+    "description": "Central residential roundabout linking Academic Core, Girls Hostels I/J, Old Hostels, and New Hostels.",
+    "sourceRef": "OpenStreetMap node/11728400508 (ODbL)",
+    "entranceNodeId": "ENT-IITH-NODE-HOSTEL-CIRCLE"
+  },
+  {
+    "id": "IITH-NODE-TIHAN",
+    "osmId": 10653818286,
+    "name": "TiHAN Autonomous Navigation Testbed",
+    "shortName": "TiHAN Testbed",
+    "category": "Research",
+    "zone": "North-East Testbed Zone",
+    "typology": "tihan",
+    "position": {
+      "x": 297.62,
+      "y": 0,
+      "z": -1006.71
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 44,
+      "depth": 30
+    },
+    "polygon": [
+      {
+        "x": 275.62,
+        "z": -1021.71
+      },
+      {
+        "x": 319.62,
+        "z": -1021.71
+      },
+      {
+        "x": 319.62,
+        "z": -991.71
+      },
+      {
+        "x": 275.62,
+        "z": -991.71
+      }
+    ],
+    "floors": 2,
+    "height": 11.5,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "architecturalStyle": "Autonomous vehicle hangar, control tower & mapped OSM TiHAN test track grid",
+    "description": "Technology Innovation Hub on Autonomous Navigation (TiHAN) positioned accurately at the north-eastern proving ground directly beside the mapped TiHAN OSM road network.",
+    "sourceRef": "OpenStreetMap node/10653818286 (ODbL)",
+    "entranceNodeId": "ENT-IITH-NODE-TIHAN"
+  },
+  {
+    "id": "IITH-NODE-STAFF-STOP",
+    "osmId": 11728398091,
+    "name": "Staff Tower & Faculty Plaza",
+    "shortName": "Staff Tower",
+    "category": "Residential",
+    "zone": "South Tower Cluster",
+    "typology": "tower",
+    "position": {
+      "x": -369.1,
+      "y": 0,
+      "z": 823.49
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 24,
+      "depth": 20
+    },
+    "polygon": [
+      {
+        "x": -381.1,
+        "z": 813.49
+      },
+      {
+        "x": -357.1,
+        "z": 813.49
+      },
+      {
+        "x": -357.1,
+        "z": 833.49
+      },
+      {
+        "x": -381.1,
+        "z": 833.49
+      }
+    ],
+    "floors": 14,
+    "height": 45,
+    "status": "EXISTING",
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "architecturalStyle": "High-rise residential tower block adjacent to Staff Tower Bus Stop & Sampoorna",
+    "description": "Staff Tower residential landmark anchored to OSM node 11728398091.",
+    "sourceRef": "OpenStreetMap node/11728398091 (ODbL)",
+    "entranceNodeId": "ENT-IITH-NODE-STAFF-STOP"
+  },
+  {
+    "id": "IITH-NODE-BVR",
+    "osmId": 11828738924,
+    "name": "Dr. BVR Mohan Reddy School / IITH Tower Zone",
+    "shortName": "BVR / Tower Zone",
+    "category": "Academic",
+    "zone": "Central-East Spine",
+    "typology": "academic_lab",
+    "position": {
+      "x": 39.76,
+      "y": 0,
+      "z": 286.03
+    },
+    "rotationY": 0,
+    "footprint": {
+      "width": 28,
+      "depth": 22
+    },
+    "polygon": [
+      {
+        "x": 25.759999999999998,
+        "z": 275.03
+      },
+      {
+        "x": 53.76,
+        "z": 275.03
+      },
+      {
+        "x": 53.76,
+        "z": 297.03
+      },
+      {
+        "x": 25.759999999999998,
+        "z": 297.03
+      }
+    ],
+    "floors": 4,
+    "height": 16,
+    "status": "UNDER_CONSTRUCTION",
+    "verificationStatus": "PENDING_VERIFICATION",
+    "architecturalStyle": "Placeholder massing anchored to OSM wayfinding marker (bvr scient)",
+    "description": "Site marker anchored to OSM node 11828738924 (bvr scient). Footprint polygon pending official CAD/OSM trace.",
+    "sourceRef": "OpenStreetMap node/11828738924 (ODbL)",
+    "entranceNodeId": "ENT-IITH-NODE-BVR"
+  }
+]

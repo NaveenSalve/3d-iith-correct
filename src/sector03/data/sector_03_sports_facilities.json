@@ -1,0 +1,293 @@
+{
+  "sector": "Sector 03",
+  "facilities": [
+    {
+      "id": "IITH-OSM-1242150845",
+      "osmId": "way/1242150845",
+      "name": "400m Athletics Track, SNCC",
+      "shortName": "400m Track",
+      "sport": "running",
+      "subzone": "SPORTS_SNCC",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 222.91,
+        "y": 0,
+        "z": -1104.56
+      },
+      "dimensions": {
+        "width": 111.57,
+        "depth": 192.42
+      },
+      "areaM2": 17248.5,
+      "footprint": [
+        {
+          "x": 167.12,
+          "z": -1167.56
+        },
+        {
+          "x": 170.15,
+          "z": -1046.83
+        },
+        {
+          "x": 225.57,
+          "z": -1008.35
+        },
+        {
+          "x": 278.69,
+          "z": -1046.83
+        },
+        {
+          "x": 277.93,
+          "z": -1170.58
+        },
+        {
+          "x": 226.32,
+          "z": -1200.77
+        }
+      ],
+      "source": "OSM way/1242150845 + sports.iith.ac.in",
+      "notes": "Synthetic 8-lane 400 m running oval with interior natural turf field & jump pits.",
+      "entranceNodeId": "S03-ENT-TRACK"
+    },
+    {
+      "id": "IITH-OSM-742763408",
+      "osmId": "way/742763408",
+      "name": "Old Sports Ground — Football & Cricket Field",
+      "shortName": "Football / Cricket",
+      "sport": "soccer_and_cricket",
+      "subzone": "SPORTS_OLD_GROUND",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 458.74,
+        "y": 0,
+        "z": -547.18
+      },
+      "dimensions": {
+        "width": 90.93,
+        "depth": 141.72
+      },
+      "areaM2": 12279.3,
+      "footprint": [
+        {
+          "x": 413.27,
+          "z": -618.04
+        },
+        {
+          "x": 501.12,
+          "z": -616.2
+        },
+        {
+          "x": 504.2,
+          "z": -476.32
+        },
+        {
+          "x": 417.58,
+          "z": -476.32
+        }
+      ],
+      "source": "OSM way/742763408 (tagged FOOTBALL GROUND; cricket practice/shared-use noted from sports.iith.ac.in)",
+      "notes": "Combined/adjacent natural-turf playing field east of Old Hostels. No separate OSM cricket pitch polygon exists; cricket central strip rendered as shared-use overlay and noted honestly.",
+      "entranceNodeId": "S03-ENT-OLD-SPORTS"
+    },
+    {
+      "id": "IITH-OSM-742763409",
+      "osmId": "way/742763409",
+      "name": "Hockey Ground (Old Sports Zone)",
+      "shortName": "Hockey Ground",
+      "sport": "field_hockey",
+      "subzone": "SPORTS_OLD_GROUND",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 540.08,
+        "y": 0,
+        "z": -546.26
+      },
+      "dimensions": {
+        "width": 77.92,
+        "depth": 139.88
+      },
+      "areaM2": 9840.8,
+      "footprint": [
+        {
+          "x": 501.12,
+          "z": -616.2
+        },
+        {
+          "x": 573.37,
+          "z": -606.84
+        },
+        {
+          "x": 579.04,
+          "z": -478.69
+        },
+        {
+          "x": 504.2,
+          "z": -476.32
+        }
+      ],
+      "source": "OSM way/742763409",
+      "notes": "Surveyed field hockey pitch immediately east of the Football Ground.",
+      "entranceNodeId": "S03-ENT-OLD-SPORTS"
+    },
+    {
+      "id": "IITH-OSM-1214028279",
+      "osmId": "way/1214028279",
+      "name": "Badminton, TT & Squash Outdoor Complex",
+      "shortName": "Badminton/TT/Squash",
+      "sport": "badminton",
+      "subzone": "SPORTS_OLD_GROUND",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 445.91,
+        "y": 0,
+        "z": -457.13
+      },
+      "dimensions": {
+        "width": 34.66,
+        "depth": 29.04
+      },
+      "areaM2": 970.5,
+      "footprint": [
+        {
+          "x": 428.58,
+          "z": -471.65
+        },
+        {
+          "x": 429.68,
+          "z": -442.61
+        },
+        {
+          "x": 463.24,
+          "z": -442.61
+        },
+        {
+          "x": 462.37,
+          "z": -471.22
+        }
+      ],
+      "source": "OSM way/1214028279",
+      "notes": "Surveyed multi-racket court zone south of Football Ground.",
+      "entranceNodeId": "S03-ENT-COURTS"
+    },
+    {
+      "id": "IITH-OSM-1214028280",
+      "osmId": "way/1214028280",
+      "name": "Lawn Tennis Court",
+      "shortName": "Tennis Court",
+      "sport": "tennis",
+      "subzone": "SPORTS_OLD_GROUND",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 475.56,
+        "y": 0,
+        "z": -454.2
+      },
+      "dimensions": {
+        "width": 18.97,
+        "depth": 36.63
+      },
+      "areaM2": 670.9,
+      "footprint": [
+        {
+          "x": 466.07,
+          "z": -472.08
+        },
+        {
+          "x": 466.07,
+          "z": -436.32
+        },
+        {
+          "x": 484.17,
+          "z": -435.89
+        },
+        {
+          "x": 485.04,
+          "z": -472.52
+        }
+      ],
+      "source": "OSM way/1214028280",
+      "notes": "Fenced synthetic hardcourt lawn tennis facility.",
+      "entranceNodeId": "S03-ENT-COURTS"
+    },
+    {
+      "id": "IITH-OSM-1214028281",
+      "osmId": "way/1214028281",
+      "name": "Volleyball Court",
+      "shortName": "Volleyball",
+      "sport": "volleyball",
+      "subzone": "SPORTS_OLD_GROUND",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 503.68,
+        "y": 0,
+        "z": -455.07
+      },
+      "dimensions": {
+        "width": 33.35,
+        "depth": 30.13
+      },
+      "areaM2": 938.5,
+      "footprint": [
+        {
+          "x": 487,
+          "z": -469.7
+        },
+        {
+          "x": 487,
+          "z": -440.01
+        },
+        {
+          "x": 518.6,
+          "z": -441.97
+        },
+        {
+          "x": 520.35,
+          "z": -470.14
+        }
+      ],
+      "source": "OSM way/1214028281",
+      "notes": "Outdoor dual-bay volleyball courts with net posts and perimeter lighting.",
+      "entranceNodeId": "S03-ENT-COURTS"
+    },
+    {
+      "id": "IITH-OSM-1214028282",
+      "osmId": "way/1214028282",
+      "name": "Basketball Court",
+      "shortName": "Basketball",
+      "sport": "basketball",
+      "subzone": "SPORTS_OLD_GROUND",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 535.17,
+        "y": 0,
+        "z": -455.29
+      },
+      "dimensions": {
+        "width": 23.1,
+        "depth": 35.76
+      },
+      "areaM2": 763.5,
+      "footprint": [
+        {
+          "x": 523.62,
+          "z": -472.74
+        },
+        {
+          "x": 524.92,
+          "z": -437.41
+        },
+        {
+          "x": 546.72,
+          "z": -437.41
+        },
+        {
+          "x": 544.76,
+          "z": -473.17
+        }
+      ],
+      "source": "OSM way/1214028282",
+      "notes": "Fenced full-size outdoor synthetic basketball court with stanchions and floodlights.",
+      "entranceNodeId": "S03-ENT-COURTS"
+    }
+  ]
+}

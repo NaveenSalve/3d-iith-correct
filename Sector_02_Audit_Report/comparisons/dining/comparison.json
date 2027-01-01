@@ -1,0 +1,7 @@
+{
+  "cluster": "Mess A & Mess B",
+  "leftReferenceUrl": "https://www.openstreetmap.org/way/742763407",
+  "rightAuditDiagnosticImage": "../../screenshots/dining_facilities.png",
+  "assessment": "Footprints match OSM exactly, but both halls share an identical template. Missing real entries, ramps, kitchen service yards, and exterior plaza bench correction (bench 11795855827 sits inside Mess A).",
+  "aiImagesUsed": false
+}

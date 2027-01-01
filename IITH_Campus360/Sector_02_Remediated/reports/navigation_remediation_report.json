@@ -1,0 +1,26 @@
+{
+  "before": {
+    "nodes": 46,
+    "edges": 46,
+    "nodesInsideBuildings": 30,
+    "edgeCollisions": 52,
+    "silentFallback": true
+  },
+  "after": {
+    "nodes": 182,
+    "edges": 573,
+    "nodesInsideBuildings": 0,
+    "edgeCollisions": 0,
+    "silentFallback": false,
+    "resultStates": [
+      "RESOLVED",
+      "UNVERIFIED_DESTINATION",
+      "NO_VALID_ENTRANCE",
+      "NO_WALKABLE_PATH",
+      "INVALID_LOCATION"
+    ],
+    "allPairsTested": 406,
+    "allPairsResolved": 406
+  },
+  "status": "VERIFIED_PASS"
+}

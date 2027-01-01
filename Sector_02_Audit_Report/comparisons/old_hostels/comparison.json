@@ -1,0 +1,7 @@
+{
+  "cluster": "Old Hostels (Blocks A–H, 6F)",
+  "leftReferenceUrl": "https://hostel.iith.ac.in/gallery/",
+  "rightAuditDiagnosticImage": "../../screenshots/old_hostels.png",
+  "assessment": "Correctly omits GMP red louvers and uses board-formed grey concrete with horizontal slabs. Needs realistic window bays, exterior fire stairs, removal of debug amber roof bar on C/D/F/G, and confirmed scholar names.",
+  "aiImagesUsed": false
+}

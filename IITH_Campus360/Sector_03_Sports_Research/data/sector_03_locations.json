@@ -1,0 +1,349 @@
+{
+  "sector": "Sector 03",
+  "locations": [
+    {
+      "id": "IITH-OSM-1242150847",
+      "name": "Sports and Cultural Complex (SNCC)",
+      "shortName": "SNCC",
+      "category": "sports_complex",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": -9.73,
+        "y": 0,
+        "z": -1076.64
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-SNCC-SOUTH",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-SNCC-GYM-1",
+      "name": "SNCC Indoor Gymnasium 1 (West Arena)",
+      "shortName": "Gym 1",
+      "category": "indoor_gymnasium",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": -41,
+        "y": 0,
+        "z": -1126
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-SNCC-WEST",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-SNCC-GYM-2",
+      "name": "SNCC Indoor Gymnasium 2 (Central Arena)",
+      "shortName": "Gym 2",
+      "category": "indoor_gymnasium",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": -41,
+        "y": 0,
+        "z": -1064
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-SNCC-SOUTH",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-SNCC-GYM-3",
+      "name": "SNCC Indoor Gymnasium 3 (East Arena)",
+      "shortName": "Gym 3",
+      "category": "indoor_gymnasium",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": 35,
+        "y": 0,
+        "z": -1068
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-SNCC-EAST",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-SNCC-CULTURAL",
+      "name": "SNCC Cultural Activity Building",
+      "shortName": "Cultural Bldg",
+      "category": "cultural_building",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": -12,
+        "y": 0,
+        "z": -1016
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-SNCC-SOUTH",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-POOL-01",
+      "name": "SNCC Swimming Pool Complex",
+      "shortName": "Swimming Pool",
+      "category": "swimming_pool",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": 36,
+        "y": 0,
+        "z": -1134
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-POOL",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-1242150846",
+      "name": "Open Amphitheatre, SNCC (OAT)",
+      "shortName": "OAT / Amphitheatre",
+      "category": "amphitheatre",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": 120.88,
+        "y": 0,
+        "z": -1052.9
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-OAT",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-1110938615",
+      "name": "Technology Research Park (TRP)",
+      "shortName": "TRP",
+      "category": "research_park",
+      "subzone": "RESEARCH_TRP",
+      "position": {
+        "x": -391.78,
+        "y": 0,
+        "z": 366.31
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-TRP-EAST",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-TIHAN-MAIN",
+      "name": "TiHAN Main Building & Control Hub",
+      "shortName": "TiHAN Main",
+      "category": "tihan_building",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 236,
+        "y": 0,
+        "z": -935
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-TIHAN-HANGAR",
+      "name": "TiHAN UAV & Autonomous Vehicle Hangar",
+      "shortName": "TiHAN Hangar",
+      "category": "tihan_hangar",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 412,
+        "y": 0,
+        "z": -1042
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE",
+      "restricted": true
+    },
+    {
+      "id": "IITH-S03-TIHAN-GCS",
+      "name": "TiHAN Ground Control Station (GCS)",
+      "shortName": "TiHAN GCS",
+      "category": "tihan_gcs",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 408,
+        "y": 0,
+        "z": -1084
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE",
+      "restricted": true
+    },
+    {
+      "id": "IITH-OSM-1242150845",
+      "name": "400m Athletics Track, SNCC",
+      "shortName": "400m Track",
+      "category": "sports_ground",
+      "subzone": "SPORTS_SNCC",
+      "position": {
+        "x": 222.91,
+        "y": 0,
+        "z": -1104.56
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-TRACK",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-742763408",
+      "name": "Old Sports Ground — Football & Cricket Field",
+      "shortName": "Football / Cricket",
+      "category": "sports_ground",
+      "subzone": "SPORTS_OLD_GROUND",
+      "position": {
+        "x": 458.74,
+        "y": 0,
+        "z": -547.18
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-OLD-SPORTS",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-742763409",
+      "name": "Hockey Ground (Old Sports Zone)",
+      "shortName": "Hockey Ground",
+      "category": "sports_ground",
+      "subzone": "SPORTS_OLD_GROUND",
+      "position": {
+        "x": 540.08,
+        "y": 0,
+        "z": -546.26
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-OLD-SPORTS",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-1214028279",
+      "name": "Badminton, TT & Squash Outdoor Complex",
+      "shortName": "Badminton/TT/Squash",
+      "category": "sports_ground",
+      "subzone": "SPORTS_OLD_GROUND",
+      "position": {
+        "x": 445.91,
+        "y": 0,
+        "z": -457.13
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-COURTS",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-1214028280",
+      "name": "Lawn Tennis Court",
+      "shortName": "Tennis Court",
+      "category": "sports_ground",
+      "subzone": "SPORTS_OLD_GROUND",
+      "position": {
+        "x": 475.56,
+        "y": 0,
+        "z": -454.2
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-COURTS",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-1214028281",
+      "name": "Volleyball Court",
+      "shortName": "Volleyball",
+      "category": "sports_ground",
+      "subzone": "SPORTS_OLD_GROUND",
+      "position": {
+        "x": 503.68,
+        "y": 0,
+        "z": -455.07
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-COURTS",
+      "restricted": false
+    },
+    {
+      "id": "IITH-OSM-1214028282",
+      "name": "Basketball Court",
+      "shortName": "Basketball",
+      "category": "sports_ground",
+      "subzone": "SPORTS_OLD_GROUND",
+      "position": {
+        "x": 535.17,
+        "y": 0,
+        "z": -455.29
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": "S03-ENT-COURTS",
+      "restricted": false
+    },
+    {
+      "id": "IITH-S03-TIHAN-TRACK",
+      "name": "TiHAN Autonomous Vehicle Test Track",
+      "shortName": "Autonomous Vehicle Test Track",
+      "category": "test_track",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 334,
+        "y": 0,
+        "z": -1165
+      },
+      "verificationStatus": "VERIFIED",
+      "entranceNodeId": null,
+      "restricted": true
+    },
+    {
+      "id": "IITH-S03-TIHAN-DRONE-PAD",
+      "name": "TiHAN Vertiport & Heavy-Payload Drone Pad",
+      "shortName": "Vertiport & Heavy-Payload Drone Pad",
+      "category": "drone_vertiport",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 420,
+        "y": 0,
+        "z": -1148
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": null,
+      "restricted": true
+    },
+    {
+      "id": "IITH-S03-TIHAN-RUNWAY",
+      "name": "TiHAN UAV Takeoff & Landing Strip",
+      "shortName": "UAV Takeoff & Landing Strip",
+      "category": "drone_runway",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 424,
+        "y": 0,
+        "z": -1248
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": null,
+      "restricted": true
+    },
+    {
+      "id": "IITH-S03-TIHAN-RAIN",
+      "name": "TiHAN Rainfall Simulator Gantry",
+      "shortName": "Rainfall Simulator Gantry",
+      "category": "rainfall_simulator",
+      "subzone": "RESEARCH_TIHAN",
+      "position": {
+        "x": 304,
+        "y": 0,
+        "z": -1195
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": null,
+      "restricted": true
+    },
+    {
+      "id": "POI-TIHAN-CV2X",
+      "name": "C-V2X Smart Pole & RSU Corridor",
+      "shortName": "C-V2X Smart Pole & RSU Corridor",
+      "category": "roadside_poi",
+      "position": {
+        "x": 304,
+        "y": 4,
+        "z": -1095
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE",
+      "restricted": false
+    }
+  ]
+}

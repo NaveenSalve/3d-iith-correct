@@ -1,0 +1,67 @@
+{
+  "auditDate": "2027-01-01T12:32:51.537Z",
+  "officialSource": "https://hostel.iith.ac.in/",
+  "knownDiscrepancies": [
+    {
+      "code": "A",
+      "description": "HCU homepage states \"23 hostel blocks (16 boys and 6 girls)\". Arithmetic sum 16 + 6 = 22, NOT 23.",
+      "status": "UNRESOLVED_INSTITUTIONAL_TYPO"
+    },
+    {
+      "code": "B",
+      "description": "Detailed published HCU list has 8 girls entries + 16 boys entries = 24 entries, with \"KAPILA (Project Staff & Interns)\" duplicated in both lists -> 23 unique hostel names.",
+      "status": "RECONCILED_23_UNIQUE_NAMES"
+    },
+    {
+      "code": "C",
+      "description": "All 8 New Hostel OSM ways (1270804253–1270804260) share copy-pasted tag addr:housename=\"Gargi\" despite distinct name tags (Raman, Ramanuja, Kalam, Sarabhai, Bhabha, Vishveshwaraiah, New Hostel 1, New Hostel 2).",
+      "status": "CONFIRMED_OSM_COPY_PASTE_DEFECT"
+    },
+    {
+      "code": "D",
+      "description": "Ramanuja Hostel appears twice in OSM: way/1270804258 (New Hostels 10F leaf, 840.9 m²) and way/1021365358 (East compound 4-vertex box, 1,710.3 m²).",
+      "status": "DUPLICATE_PENDING_GROUND_VERIFICATION"
+    },
+    {
+      "code": "E",
+      "description": "East legacy Ramanuja footprint (way/1021365358) remains PENDING_VERIFICATION — no authoritative architectural or occupancy record confirms it is Ramanuja.",
+      "status": "PENDING_VERIFICATION"
+    },
+    {
+      "code": "F",
+      "description": "Old Hostel Blocks C, D, F, G lack scholar names in OSM. Likely map to Charaka/Susruta/Vyasa/Brahmagupta, but unconfirmed without official HCU block-allocation map or signage.",
+      "status": "PARTIALLY_VERIFIED_DO_NOT_SILENTLY_RENAME"
+    },
+    {
+      "code": "G",
+      "description": "New Hostel 1 (way/1270804259) and New Hostel 2 (way/1270804260) lack official scholar names in OSM (candidates include Vivekananda, SN Bose, Ramanujan, Kalpana Chawla, Anandi, Sarojini Naidu).",
+      "status": "PARTIALLY_VERIFIED_DO_NOT_SILENTLY_RENAME"
+    }
+  ],
+  "officialNamesCount": {
+    "girlsListEntries": 8,
+    "boysListEntries": 16,
+    "totalEntriesWithDuplicateKapila": 24,
+    "uniqueNames": 23
+  },
+  "mappedInSector02": {
+    "totalBuildingRecords": 25,
+    "hostelBlocksModelled": 20,
+    "diningHallsModelled": 2,
+    "amenityBuildingsModelled": 3,
+    "missingOsmAmenityBuilding": "OLD GYM (way/742764810) and Nescafe Coffee shop (way/743234721)",
+    "unmappedOfficialHostelNames": [
+      "Charaka",
+      "Susruta",
+      "Vyasa",
+      "Brahmagupta",
+      "Vivekananda",
+      "SN Bose",
+      "Ramanujan",
+      "Kalpana Chawla",
+      "Anandi",
+      "Sarojini Naidu"
+    ]
+  },
+  "recommendation": "Do NOT silently rename Blocks C/D/F/G, New Hostel 1/2, or merge Ramanuja east box until official HCU floor-allocation PDF or site signage photos are verified."
+}

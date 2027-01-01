@@ -1,0 +1,61 @@
+{
+  "title": "Sector 01 — Final Architectural Discrepancy Report",
+  "generatedAt": "2027-01-01T03:54:00Z",
+  "classificationScale": ["CRITICAL", "HIGH", "MEDIUM", "LOW"],
+  "issues": [
+    {
+      "id": "DISC-01",
+      "buildingId": "IITH-AC-004",
+      "building": "Department of Design (DoD)",
+      "severity": "HIGH",
+      "category": "Facade Material Color",
+      "finding": "Model used bright terracotta vertical louvers, whereas documented architectural descriptions (figuregroundinc.com) emphasize exposed concrete and a neutral white base with restrained earthy tones.",
+      "resolution": "FIXED — Switched DoD vertical louver fins from terracotta to neutral white concrete & dark anodized accents."
+    },
+    {
+      "id": "DISC-02",
+      "buildingId": "IITH-AC-005",
+      "building": "Research Centers Complex (RCC)",
+      "severity": "HIGH",
+      "category": "Floor Height & Unverified Solar Array",
+      "finding": "Previous blockout used 18.0 m estimated height and included an unverified rooftop solar PV array. Official JICA design reports specify G+4 above grade (4.0 + 4.0 + 4.5 + 4.5 + 4.5 = 21.5 m, ~25.7 m max including pit/roof).",
+      "resolution": "FIXED — Updated RCC floor-to-floor profile to 21.5 m above grade (22.0 m w/ plinth) and removed the unverified rooftop PV array while keeping facade status PENDING_VERIFICATION."
+    },
+    {
+      "id": "DISC-03",
+      "buildingId": "IITH-AC-001",
+      "building": "Admin Block / Hall of Fame",
+      "severity": "MEDIUM",
+      "category": "Unverified Plaza Water Feature",
+      "finding": "No verified primary photograph confirmed a reflecting water pool basin immediately north of the Hall of Fame entrance canopy.",
+      "resolution": "FIXED — Replaced speculative reflecting water basin with clean granite arrival forecourt paving matching campus walkways."
+    },
+    {
+      "id": "DISC-04",
+      "buildingId": "IITH-AC-001",
+      "building": "Admin Block / Hall of Fame",
+      "severity": "MEDIUM",
+      "category": "Floor Count Cross-Check",
+      "finding": "One video source describes a curved multi-storey G+5 Administrative Building on campus, while OSM way/1249792332 has 12 orthogonal/angled wings estimated at 4 floors (14.7 m).",
+      "resolution": "LOGGED FOR SITE VERIFICATION — Preserved surveyed OSM way/1249792332 polygon & height without guessing unconfirmed floor count."
+    },
+    {
+      "id": "DISC-05",
+      "buildingId": "IITH-AC-002",
+      "building": "Knowledge Resource Centre (KRC)",
+      "severity": "LOW",
+      "category": "Fine Ornamental Detail",
+      "finding": "Core features (parabolic arches, 4 hypar shells, dry-stone cladding to 11 m, angled vertical fins, rooftop PV solar panels, adjacent Japanese garden) are all verified via IITH Brochure 2026 / UTokyo-IIS / JICA. Exact Tōrō stone lantern position inside the Japanese garden is unconfirmed.",
+      "resolution": "RETAINED & FLAGGED — Kept verified KRC geometry untouched; flagged lantern micro-placement LOW pending close-up garden photography."
+    },
+    {
+      "id": "DISC-06",
+      "buildingId": "ALL",
+      "building": "Sector 01 Briefing Compass Statements",
+      "severity": "CRITICAL",
+      "category": "Source Document Orientation Mismatch",
+      "finding": "Original prompt compass directions (e.g., KRC SE of Admin, LHC E of DoD, Research Centre E of KRC, Admin SW of DoD) contradicted live surveyed OpenStreetMap coordinates.",
+      "resolution": "VERIFIED & RETAINED OSM — Preserved surveyed OSM lat/lon positions and documented exact bearings in geographical_audit.json."
+    }
+  ]
+}

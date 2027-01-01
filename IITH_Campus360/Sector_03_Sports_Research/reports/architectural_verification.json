@@ -1,0 +1,34 @@
+{
+  "sncc": {
+    "osmId": "way/1242150847",
+    "architects": "University of Tokyo + Nihon Sekkei + APL Design Workshop",
+    "foldedPlateRoofsImplemented": true,
+    "roofInspiration": "17th-century Bengal Jor-Bangla curved folded concrete shells",
+    "status": "VERIFIED_FOOTPRINT_PARAMETRIC_ROOF"
+  },
+  "swimmingPool": {
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Placed in open NE notch of SNCC enclave; no standalone OSM polygon exists."
+  },
+  "oat": {
+    "osmId": "way/1242150846",
+    "status": "VERIFIED",
+    "tiers": 7
+  },
+  "trp": {
+    "osmId": "way/1110938615",
+    "areaSqFt": 150000,
+    "cantileveredSlabs": true,
+    "tensileCourtyardCanopies": true,
+    "labCountDiscrepancy": "Official profile reports 16 dry + 16 wet labs; user brief specifies 27 dry + 20 wet labs, 2 seminar rooms, 2 admin offices, 15 conference rooms.",
+    "status": "VERIFIED_FOOTPRINT_PARTIAL_METADATA"
+  },
+  "tihan": {
+    "trackWaysCount": 30,
+    "rainfallSimulatorGantry": true,
+    "hangarClearSpanPortal": true,
+    "vertiportAndUavStrip": true,
+    "noAirportFabricated": true,
+    "status": "VERIFIED_TRACK_PARTIAL_BUILDINGS"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "finding": "TWO distinct OSM polygons carry the name \"Ramanuja Hostel\".",
+  "way1270804258": {
+    "cluster": "new_hostels",
+    "posXZ": [
+      -83.77,
+      -789.51
+    ],
+    "verts": 28,
+    "areaSqM": 840.9,
+    "floors": 10,
+    "assessment": "Matches GMP New Hostel leaf cluster pattern."
+  },
+  "way1021365358": {
+    "cluster": "additional_hostels",
+    "posXZ": [
+      292.91,
+      -737.4
+    ],
+    "verts": 4,
+    "areaSqM": 1710.3,
+    "assessment": "Coarse legacy rectangle east of Mess A. Kept SEPARATE and PENDING_VERIFICATION — NOT merged or deleted without site survey."
+  }
+}

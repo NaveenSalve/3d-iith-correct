@@ -1,0 +1,345 @@
+{
+  "title": "IIT Hyderabad Campus360 — Sector 01 Geographical Validation Report",
+  "generatedAt": "2027-01-01T11:46:18.810Z",
+  "coordinateDatum": {
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "campusBoundaryWayId": 305851274,
+    "projection": "Local ENU tangent plane (+X East, +Y Up, +Z South / North = -Z)",
+    "gisLicense": "© OpenStreetMap contributors (ODbL 1.0)"
+  },
+  "sectorBoundsM": {
+    "minX": -216.9,
+    "maxX": 151.5,
+    "minZ": -320.4,
+    "maxZ": 143.1,
+    "centerX": -32.7,
+    "centerZ": -88.65,
+    "widthM": 368.4,
+    "depthM": 463.5
+  },
+  "buildings": [
+    {
+      "buildingId": "IITH-AC-001",
+      "name": "Admin Block / Hall of Fame",
+      "osmWayId": 1249792332,
+      "osmUrl": "https://www.openstreetmap.org/way/1249792332",
+      "latitude": 17.591579,
+      "longitude": 78.124546,
+      "localXYZ_meters": {
+        "x": 87.98,
+        "y": 0,
+        "z": 79.49
+      },
+      "bboxDimensionsM": {
+        "widthM": 58.18,
+        "depthM": 58.69,
+        "heightM": 14.7
+      },
+      "footprintAreaSqM": 1724.2,
+      "polygonVertexCount": 12,
+      "primaryEdgeBearingDeg": 211.3,
+      "nearestOsmRoad": {
+        "distanceToCentroidM": 50.9,
+        "nearestRoad": {
+          "id": "OSM-WAY-742766636-seg0",
+          "osmId": 742766636,
+          "name": "Main road IITH",
+          "highway": "service"
+        }
+      },
+      "entranceAlignedToPathway": true,
+      "footprintComparison": "Exact 1:1 vertex extrusion from live OSM Overpass API extract (zero repositioning).",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "identityNotes": "Matches OSM 12-vertex cross-wing footprint; rear elevation details partially verified.",
+      "sourceReferences": [
+        "https://www.iith.ac.in/visit/",
+        "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3",
+        "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+        "https://www.openstreetmap.org/way/1249792332"
+      ]
+    },
+    {
+      "buildingId": "IITH-AC-002",
+      "name": "Knowledge Resource Centre (KRC)",
+      "osmWayId": 1249792333,
+      "osmUrl": "https://www.openstreetmap.org/way/1249792333",
+      "latitude": 17.592282,
+      "longitude": 78.124483,
+      "localXYZ_meters": {
+        "x": 81.23,
+        "y": 0,
+        "z": 1.71
+      },
+      "bboxDimensionsM": {
+        "widthM": 61.55,
+        "depthM": 61.22,
+        "heightM": 19.1
+      },
+      "footprintAreaSqM": 3565.3,
+      "polygonVertexCount": 4,
+      "primaryEdgeBearingDeg": 176.8,
+      "nearestOsmRoad": {
+        "distanceToCentroidM": 49.8,
+        "nearestRoad": {
+          "id": "OSM-WAY-1261897174-seg10",
+          "osmId": 1261897174,
+          "name": "Acad Block Footpath",
+          "highway": "pedestrian"
+        }
+      },
+      "entranceAlignedToPathway": true,
+      "footprintComparison": "Exact 1:1 vertex extrusion from live OSM Overpass API extract (zero repositioning).",
+      "verificationStatus": "VERIFIED",
+      "identityNotes": "Matches IITH Official Brochure 2026 (G+3, 9,325.61 sq.m built-up, dry-stone cladding up to 11 m, 4 hypar roof shells + PV panels, angled fins, Japanese garden).",
+      "sourceReferences": [
+        "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+        "https://library.iith.ac.in/",
+        "https://www.iith.ac.in/visit/",
+        "https://www.openstreetmap.org/way/1249792333"
+      ]
+    },
+    {
+      "buildingId": "IITH-AC-003",
+      "name": "Lecture Hall Complex (LHC)",
+      "osmWayId": 1249792334,
+      "osmUrl": "https://www.openstreetmap.org/way/1249792334",
+      "latitude": 17.592549,
+      "longitude": 78.122985,
+      "localXYZ_meters": {
+        "x": -77.71,
+        "y": 0,
+        "z": -27.81
+      },
+      "bboxDimensionsM": {
+        "widthM": 191.33,
+        "depthM": 76.32,
+        "heightM": 11.4
+      },
+      "footprintAreaSqM": 8308.6,
+      "polygonVertexCount": 37,
+      "primaryEdgeBearingDeg": 193.1,
+      "nearestOsmRoad": {
+        "distanceToCentroidM": 60.3,
+        "nearestRoad": {
+          "id": "OSM-WAY-1469147211-seg24",
+          "osmId": 1469147211,
+          "name": "Campus Pathway",
+          "highway": "service"
+        }
+      },
+      "entranceAlignedToPathway": true,
+      "footprintComparison": "Exact 1:1 vertex extrusion from live OSM Overpass API extract (zero repositioning).",
+      "verificationStatus": "VERIFIED",
+      "identityNotes": "Matches CCBA Designs / ArchDaily #1027596 (37 curved vertices, 15 auditoria, two-level central pedestrian spine).",
+      "sourceReferences": [
+        "https://www.ccba.in/project/indian-institute-of-technology-%28iit%29",
+        "https://www.archdaily.com/1027596/lecture-hall-complex-iit-hyderabad-ccba-designs",
+        "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+        "https://www.openstreetmap.org/way/1249792334"
+      ]
+    },
+    {
+      "buildingId": "IITH-AC-004",
+      "name": "Department of Design (DoD)",
+      "osmWayId": 1252801129,
+      "osmUrl": "https://www.openstreetmap.org/way/1252801129",
+      "latitude": 17.591676,
+      "longitude": 78.123515,
+      "localXYZ_meters": {
+        "x": -21.45,
+        "y": 0,
+        "z": 68.78
+      },
+      "bboxDimensionsM": {
+        "widthM": 95.35,
+        "depthM": 50.84,
+        "heightM": 14.7
+      },
+      "footprintAreaSqM": 4104.5,
+      "polygonVertexCount": 7,
+      "primaryEdgeBearingDeg": 179,
+      "nearestOsmRoad": {
+        "distanceToCentroidM": 55.6,
+        "nearestRoad": {
+          "id": "OSM-WAY-1261897174-seg10",
+          "osmId": 1261897174,
+          "name": "Acad Block Footpath",
+          "highway": "pedestrian"
+        }
+      },
+      "entranceAlignedToPathway": true,
+      "footprintComparison": "Exact 1:1 vertex extrusion from live OSM Overpass API extract (zero repositioning).",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "identityNotes": "Matches OSM building:levels=4 tag and stepped L-plan footprint; rear/south elevation photos partially verified.",
+      "sourceReferences": [
+        "https://design.iith.ac.in/about/facilities/",
+        "https://code.design.iith.ac.in/about",
+        "https://www.openstreetmap.org/way/1252801129"
+      ]
+    },
+    {
+      "buildingId": "IITH-AC-005",
+      "name": "Research Centre / Research Complex",
+      "osmWayId": 1110938613,
+      "osmUrl": "https://www.openstreetmap.org/way/1110938613",
+      "latitude": 17.594561,
+      "longitude": 78.124263,
+      "localXYZ_meters": {
+        "x": 57.94,
+        "y": 0,
+        "z": -250.51
+      },
+      "bboxDimensionsM": {
+        "widthM": 54.31,
+        "depthM": 72,
+        "heightM": 18
+      },
+      "footprintAreaSqM": 3103.6,
+      "polygonVertexCount": 10,
+      "primaryEdgeBearingDeg": 255.7,
+      "nearestOsmRoad": {
+        "distanceToCentroidM": 37.1,
+        "nearestRoad": {
+          "id": "OSM-WAY-1261897174-seg10",
+          "osmId": 1261897174,
+          "name": "Acad Block Footpath",
+          "highway": "pedestrian"
+        }
+      },
+      "entranceAlignedToPathway": true,
+      "footprintComparison": "Exact 1:1 vertex extrusion from live OSM Overpass API extract (zero repositioning).",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "identityNotes": "Identity confirmed as Research Centers Complex (RCC) via directly adjacent OSM way/1215695221 (\"Road to RCC\" ending at x=100.08, z=-235.87). Facade elevation details remain PENDING_VERIFICATION.",
+      "sourceReferences": [
+        "https://www.openstreetmap.org/way/1110938613",
+        "https://www.iith.ac.in/visit/"
+      ]
+    }
+  ],
+  "pairwiseDistances": [
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-002",
+      "toName": "KRC",
+      "distanceM": 78.1,
+      "bearingDeg": 355,
+      "compassFromTo": "N"
+    },
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-003",
+      "toName": "LHC",
+      "distanceM": 197.4,
+      "bearingDeg": 302.9,
+      "compassFromTo": "WNW"
+    },
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-004",
+      "toName": "Design Dept.",
+      "distanceM": 110,
+      "bearingDeg": 275.6,
+      "compassFromTo": "W"
+    },
+    {
+      "fromId": "IITH-AC-001",
+      "fromName": "Admin Block",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 331.4,
+      "bearingDeg": 354.8,
+      "compassFromTo": "N"
+    },
+    {
+      "fromId": "IITH-AC-002",
+      "fromName": "KRC",
+      "toId": "IITH-AC-003",
+      "toName": "LHC",
+      "distanceM": 161.7,
+      "bearingDeg": 280.5,
+      "compassFromTo": "W"
+    },
+    {
+      "fromId": "IITH-AC-002",
+      "fromName": "KRC",
+      "toId": "IITH-AC-004",
+      "toName": "Design Dept.",
+      "distanceM": 122.6,
+      "bearingDeg": 236.8,
+      "compassFromTo": "WSW"
+    },
+    {
+      "fromId": "IITH-AC-002",
+      "fromName": "KRC",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 253.3,
+      "bearingDeg": 354.7,
+      "compassFromTo": "N"
+    },
+    {
+      "fromId": "IITH-AC-003",
+      "fromName": "LHC",
+      "toId": "IITH-AC-004",
+      "toName": "Design Dept.",
+      "distanceM": 111.8,
+      "bearingDeg": 149.8,
+      "compassFromTo": "SSE"
+    },
+    {
+      "fromId": "IITH-AC-003",
+      "fromName": "LHC",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 260.8,
+      "bearingDeg": 31.3,
+      "compassFromTo": "NNE"
+    },
+    {
+      "fromId": "IITH-AC-004",
+      "fromName": "Design Dept.",
+      "toId": "IITH-AC-005",
+      "toName": "Research Centre",
+      "distanceM": 329,
+      "bearingDeg": 14,
+      "compassFromTo": "NNE"
+    }
+  ],
+  "spatialMismatchesVsBriefing": [
+    {
+      "pair": "Admin Block vs Department of Design",
+      "briefingStatement": "Southwest of Department of Design",
+      "actualOsmRelation": "110.0 m East (bearing 95.6° from DoD to Admin)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    },
+    {
+      "pair": "KRC vs Admin Block",
+      "briefingStatement": "Southeast of Admin Block",
+      "actualOsmRelation": "78.1 m North (bearing 355.0° from Admin to KRC)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    },
+    {
+      "pair": "Lecture Hall Complex vs Department of Design",
+      "briefingStatement": "East of Department of Design",
+      "actualOsmRelation": "111.8 m North-Northwest (bearing 329.8° from DoD to LHC)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    },
+    {
+      "pair": "Research Centre vs KRC",
+      "briefingStatement": "East of KRC",
+      "actualOsmRelation": "253.3 m North (bearing 354.7° from KRC to Research Centre; Dept. of Math/Physics/LA sits between them)",
+      "action": "Retained surveyed OSM coordinate positions; flagged for official campus map overlay check."
+    }
+  ],
+  "summary": {
+    "totalBuildingsValidated": 5,
+    "exactOsmFootprintsPreserved": 5,
+    "verifiedArchitecture": 2,
+    "partiallyVerified": 2,
+    "pendingVerification": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "cluster": "Old Girls Hostels (Maitreyi & Gargi)",
+  "leftReferenceUrl": "https://www.openstreetmap.org/way/742763426",
+  "rightAuditDiagnosticImage": "../../screenshots/girls_hostels.png",
+  "assessment": "Curved 6F footprints accurately align with OSM. Lacks real facade vertical fins/balcony proportions, entrance porticos, and distinct roof structures.",
+  "aiImagesUsed": false
+}

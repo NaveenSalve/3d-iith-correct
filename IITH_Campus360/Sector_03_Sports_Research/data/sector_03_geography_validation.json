@@ -1,0 +1,45 @@
+{
+  "sector": "Sector 03 — Sports, Recreation & Research Infrastructure",
+  "origin": {
+    "lat": 17.5922973,
+    "lon": 78.1237173,
+    "datum": "Local ENU (+X East, +Y Up, +Z South)"
+  },
+  "mapOrientationNote": "Official IITH campus PDF map has North pointing RIGHT; aligned using OSM compass coordinates.",
+  "osmSource": "/tmp/iith_osm_raw.json (ODbL, Overpass API extract)",
+  "surveyedOsmPolygons": 10,
+  "tihanOsmTrackWays": 30,
+  "publicOsmRoadWays": 49,
+  "swimmingPoolClearsSnccCore": true,
+  "protectedSectorsUntouched": [
+    "Sector 01 (Academic Core)",
+    "Sector 02 (Residential & Hostel Zone)"
+  ],
+  "excludedDuplicates": [
+    "RCC (IITH-OSM-1110938613) — assigned to Sector 01",
+    "OLD GYM (way/742764810) — assigned to Sector 02",
+    "RECREATION ROOM (way/742764808) — assigned to Sector 02",
+    "Gym and Fitness (way/1021365359) — assigned to Sector 02"
+  ],
+  "navigationChecks": {
+    "nodesTotal": 33,
+    "edgesTotal": 35,
+    "nodesInsideBuildingsOrPitches": 0,
+    "nodeCollisions": [],
+    "edgesCrossingBuildingsOrPitches": 0,
+    "edgeCollisions": [],
+    "restrictedTihanTracksExcludedFromPublicRouting": true
+  },
+  "counts": {
+    "buildingsAndWings": 11,
+    "sportsFacilities": 7,
+    "researchFacilitiesAndPois": 16,
+    "searchableLocations": 23
+  },
+  "honestGaps": [
+    "Swimming pool has no standalone OSM polygon; placed in open NE notch of SNCC enclave (PARTIALLY_VERIFIED).",
+    "TiHAN Main Building, Hangar, GCS, Vertiport, UAV Runway, and Rainfall Simulator have no standalone OSM building polygons; placed adjacent to verified OSM TiHAN ways (PARTIALLY_VERIFIED).",
+    "Cricket ground shares the Old Sports Football field area in OSM (way/742763408); no separate OSM cricket pitch polygon exists.",
+    "TRP lab count discrepancy logged: official profile reports 16 dry + 16 wet labs; user brief specifies 27 dry + 20 wet labs."
+  ]
+}

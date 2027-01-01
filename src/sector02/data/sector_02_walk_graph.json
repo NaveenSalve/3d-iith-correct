@@ -1,0 +1,4753 @@
+{
+  "metadata": {
+    "remediationVersion": "v2-remediated",
+    "generatedAt": "2027-01-01T12:42:14.826Z",
+    "nodeViolations": 0,
+    "edgeViolations": 0,
+    "componentsCount": 1
+  },
+  "nodes": [
+    {
+      "id": "HUB-CIRCLE",
+      "label": "Hostel Circle",
+      "x": 165.64,
+      "z": -496.73,
+      "type": "hub"
+    },
+    {
+      "id": "HUB-BRIDGE-E",
+      "label": "New Mess – Acads Bridge",
+      "x": -36,
+      "z": -608,
+      "type": "hub"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-01",
+      "label": "Raman Entrance",
+      "buildingId": "IITH-RES-NEW-01",
+      "x": 3.78,
+      "z": -793.83,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-02",
+      "label": "Ramanuja Entrance",
+      "buildingId": "IITH-RES-NEW-02",
+      "x": -121.27,
+      "z": -799.56,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-03",
+      "label": "Kalam Entrance",
+      "buildingId": "IITH-RES-NEW-03",
+      "x": 6.79,
+      "z": -727.21,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-04",
+      "label": "New Hostel 1 Entrance",
+      "buildingId": "IITH-RES-NEW-04",
+      "x": -146.2,
+      "z": -768.63,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-05",
+      "label": "Sarabhai Entrance",
+      "buildingId": "IITH-RES-NEW-05",
+      "x": -74.75,
+      "z": -686.65,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-06",
+      "label": "New Hostel 2 Entrance",
+      "buildingId": "IITH-RES-NEW-06",
+      "x": -158.33,
+      "z": -657.98,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-07",
+      "label": "Visweswaraya Entrance",
+      "buildingId": "IITH-RES-NEW-07",
+      "x": -110.05,
+      "z": -648.57,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-NEW-08",
+      "label": "Bhabha Entrance",
+      "buildingId": "IITH-RES-NEW-08",
+      "x": -40.01,
+      "z": -648.38,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-01",
+      "label": "Aryabhatta Entrance",
+      "buildingId": "IITH-RES-OLD-01",
+      "x": 173.26,
+      "z": -597.41,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-02",
+      "label": "Bhaskara Entrance",
+      "buildingId": "IITH-RES-OLD-02",
+      "x": 251.98,
+      "z": -619.35,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-03",
+      "label": "Block C Entrance",
+      "buildingId": "IITH-RES-OLD-03",
+      "x": 280.58,
+      "z": -598.95,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-04",
+      "label": "Block D Entrance",
+      "buildingId": "IITH-RES-OLD-04",
+      "x": 356.59,
+      "z": -619.89,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-05",
+      "label": "Kautilya Entrance",
+      "buildingId": "IITH-RES-OLD-05",
+      "x": 379.68,
+      "z": -542.79,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-06",
+      "label": "Block F Entrance",
+      "buildingId": "IITH-RES-OLD-06",
+      "x": 303.08,
+      "z": -561.49,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-07",
+      "label": "Block G Entrance",
+      "buildingId": "IITH-RES-OLD-07",
+      "x": 232.81,
+      "z": -561.36,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-OLD-08",
+      "label": "Varahamihira Entrance",
+      "buildingId": "IITH-RES-OLD-08",
+      "x": 208.61,
+      "z": -559.73,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-GIRLS-01",
+      "label": "Maitreyi Entrance",
+      "buildingId": "IITH-RES-GIRLS-01",
+      "x": 211.67,
+      "z": -468.23,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-GIRLS-02",
+      "label": "Gargi Entrance",
+      "buildingId": "IITH-RES-GIRLS-02",
+      "x": 259.7,
+      "z": -383.01,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-ADD-01",
+      "label": "Kapila Entrance",
+      "buildingId": "IITH-RES-ADD-01",
+      "x": 230.41,
+      "z": -782.86,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-ADD-02",
+      "label": "Ramanuja (E) Entrance",
+      "buildingId": "IITH-RES-ADD-02",
+      "x": 310.27,
+      "z": -737.48,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-DIN-MESS-A",
+      "label": "Mess A Entrance",
+      "buildingId": "IITH-DIN-MESS-A",
+      "x": 206.01,
+      "z": -711.43,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-DIN-MESS-B",
+      "label": "Mess B Entrance",
+      "buildingId": "IITH-DIN-MESS-B",
+      "x": -132.55,
+      "z": -647.57,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-AMN-TINKERS",
+      "label": "Tinker's Lab Entrance",
+      "buildingId": "IITH-AMN-TINKERS",
+      "x": 233.08,
+      "z": -572.2,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-AMN-REC",
+      "label": "Rec Room Entrance",
+      "buildingId": "IITH-AMN-REC",
+      "x": 206.73,
+      "z": -593.28,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-AMN-GYM",
+      "label": "Hostel Gym Entrance",
+      "buildingId": "IITH-AMN-GYM",
+      "x": 189.13,
+      "z": -822.25,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-AMN-NESCAFE",
+      "label": "NESCAFÉ Entrance",
+      "buildingId": "IITH-AMN-NESCAFE",
+      "x": 342.25,
+      "z": -472.14,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-AMN-OLD-GYM",
+      "label": "Old Gym Entrance",
+      "buildingId": "IITH-AMN-OLD-GYM",
+      "x": 317.34,
+      "z": -564.32,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-ENT-IITH-RES-HCU-001",
+      "label": "HCU Pavilion Entrance",
+      "buildingId": "IITH-RES-HCU-001",
+      "x": 332,
+      "z": -586.3,
+      "type": "entrance"
+    },
+    {
+      "id": "WP-001",
+      "label": "Hostel Access",
+      "x": 142.49,
+      "z": -475.45,
+      "type": "junction"
+    },
+    {
+      "id": "WP-002",
+      "label": "Hostel Access",
+      "x": 119.07,
+      "z": -475.33,
+      "type": "junction"
+    },
+    {
+      "id": "WP-003",
+      "label": "Hostel Access",
+      "x": 65.88,
+      "z": -474.39,
+      "type": "junction"
+    },
+    {
+      "id": "WP-004",
+      "label": "Hostel Access",
+      "x": 13.9,
+      "z": -473.38,
+      "type": "junction"
+    },
+    {
+      "id": "WP-005",
+      "label": "Hostel Access",
+      "x": -44.19,
+      "z": -472.96,
+      "type": "junction"
+    },
+    {
+      "id": "WP-006",
+      "label": "Hostel Access",
+      "x": -222.51,
+      "z": -470.89,
+      "type": "junction"
+    },
+    {
+      "id": "WP-007",
+      "label": "Hostel Access",
+      "x": 150.43,
+      "z": -460.05,
+      "type": "junction"
+    },
+    {
+      "id": "WP-008",
+      "label": "Hostel Access",
+      "x": 150.51,
+      "z": -491.63,
+      "type": "junction"
+    },
+    {
+      "id": "WP-009",
+      "label": "Hostel Access",
+      "x": 168.41,
+      "z": -494.52,
+      "type": "junction"
+    },
+    {
+      "id": "WP-010",
+      "label": "Hostel Access",
+      "x": 181.16,
+      "z": -481.69,
+      "type": "junction"
+    },
+    {
+      "id": "WP-011",
+      "label": "Hostel Access",
+      "x": 178.02,
+      "z": -463.89,
+      "type": "junction"
+    },
+    {
+      "id": "WP-012",
+      "label": "Hostel Access",
+      "x": 287.74,
+      "z": -476.55,
+      "type": "junction"
+    },
+    {
+      "id": "WP-013",
+      "label": "Hostel Access",
+      "x": 363.44,
+      "z": -477.71,
+      "type": "junction"
+    },
+    {
+      "id": "WP-014",
+      "label": "Hostel Access",
+      "x": 397.32,
+      "z": -478.18,
+      "type": "junction"
+    },
+    {
+      "id": "WP-015",
+      "label": "Hostel Access",
+      "x": 397.22,
+      "z": -508.83,
+      "type": "junction"
+    },
+    {
+      "id": "WP-016",
+      "label": "Hostel Access",
+      "x": 396.62,
+      "z": -569.04,
+      "type": "junction"
+    },
+    {
+      "id": "WP-017",
+      "label": "Hostel Access",
+      "x": 394.7,
+      "z": -642.1,
+      "type": "junction"
+    },
+    {
+      "id": "WP-018",
+      "label": "Old Hostel outer path",
+      "x": 184.46,
+      "z": -523.01,
+      "type": "junction"
+    },
+    {
+      "id": "WP-019",
+      "label": "Old Hostel outer path",
+      "x": 172.72,
+      "z": -533.17,
+      "type": "junction"
+    },
+    {
+      "id": "WP-020",
+      "label": "Old Hostel outer path",
+      "x": 172.82,
+      "z": -560.38,
+      "type": "junction"
+    },
+    {
+      "id": "WP-021",
+      "label": "Old Hostel outer path",
+      "x": 172.9,
+      "z": -586.16,
+      "type": "junction"
+    },
+    {
+      "id": "WP-022",
+      "label": "Old Hostel outer path",
+      "x": 172.99,
+      "z": -611.72,
+      "type": "junction"
+    },
+    {
+      "id": "WP-023",
+      "label": "Old Hostel outer path",
+      "x": 206.21,
+      "z": -618.34,
+      "type": "junction"
+    },
+    {
+      "id": "WP-024",
+      "label": "Old Hostel outer path",
+      "x": 281.43,
+      "z": -619.4,
+      "type": "junction"
+    },
+    {
+      "id": "WP-025",
+      "label": "Old Hostel outer path",
+      "x": 317.04,
+      "z": -619.91,
+      "type": "junction"
+    },
+    {
+      "id": "WP-026",
+      "label": "Old Hostel outer path",
+      "x": 367.5,
+      "z": -620.63,
+      "type": "junction"
+    },
+    {
+      "id": "WP-027",
+      "label": "Old Hostel outer path",
+      "x": 379.86,
+      "z": -612.87,
+      "type": "junction"
+    },
+    {
+      "id": "WP-028",
+      "label": "Old Hostel outer path",
+      "x": 380.18,
+      "z": -586.14,
+      "type": "junction"
+    },
+    {
+      "id": "WP-029",
+      "label": "Old Hostel outer path",
+      "x": 380.83,
+      "z": -534,
+      "type": "junction"
+    },
+    {
+      "id": "WP-030",
+      "label": "Old Hostel outer path",
+      "x": 271.96,
+      "z": -524.21,
+      "type": "junction"
+    },
+    {
+      "id": "WP-031",
+      "label": "Old Hostel outer path",
+      "x": 233.12,
+      "z": -523.67,
+      "type": "junction"
+    },
+    {
+      "id": "WP-032",
+      "label": "Main road IITH",
+      "x": 163.8,
+      "z": -405.64,
+      "type": "junction"
+    },
+    {
+      "id": "WP-033",
+      "label": "Hostel Access",
+      "x": 207.69,
+      "z": -559.85,
+      "type": "junction"
+    },
+    {
+      "id": "WP-034",
+      "label": "Hostel Access",
+      "x": 232.9,
+      "z": -558.21,
+      "type": "junction"
+    },
+    {
+      "id": "WP-035",
+      "label": "Hostel Access",
+      "x": 260.88,
+      "z": -584.46,
+      "type": "junction"
+    },
+    {
+      "id": "WP-036",
+      "label": "Hostel Access",
+      "x": 238.82,
+      "z": -584.15,
+      "type": "junction"
+    },
+    {
+      "id": "WP-037",
+      "label": "Hostel Access",
+      "x": 270.8,
+      "z": -552.61,
+      "type": "junction"
+    },
+    {
+      "id": "WP-038",
+      "label": "Hostel Access",
+      "x": 281.38,
+      "z": -577.53,
+      "type": "junction"
+    },
+    {
+      "id": "WP-039",
+      "label": "Hostel Access",
+      "x": 317.56,
+      "z": -585.32,
+      "type": "junction"
+    },
+    {
+      "id": "WP-040",
+      "label": "Hostel Access",
+      "x": 317.84,
+      "z": -565.44,
+      "type": "junction"
+    },
+    {
+      "id": "WP-041",
+      "label": "Hostel Access",
+      "x": -212.76,
+      "z": -375.17,
+      "type": "junction"
+    },
+    {
+      "id": "WP-042",
+      "label": "Hostel Access",
+      "x": -220.93,
+      "z": -388.86,
+      "type": "junction"
+    },
+    {
+      "id": "WP-043",
+      "label": "TiHAN",
+      "x": 329.74,
+      "z": -941.38,
+      "type": "junction"
+    },
+    {
+      "id": "WP-044",
+      "label": "TiHAN",
+      "x": 330.22,
+      "z": -917.28,
+      "type": "junction"
+    },
+    {
+      "id": "WP-045",
+      "label": "TiHAN",
+      "x": 331,
+      "z": -877.06,
+      "type": "junction"
+    },
+    {
+      "id": "WP-046",
+      "label": "TiHAN",
+      "x": 331.36,
+      "z": -847.83,
+      "type": "junction"
+    },
+    {
+      "id": "WP-047",
+      "label": "TiHAN",
+      "x": 332.14,
+      "z": -783.88,
+      "type": "junction"
+    },
+    {
+      "id": "WP-048",
+      "label": "TiHAN",
+      "x": 331.94,
+      "z": -660.74,
+      "type": "junction"
+    },
+    {
+      "id": "WP-049",
+      "label": "TiHAN",
+      "x": 335.83,
+      "z": -645.3,
+      "type": "junction"
+    },
+    {
+      "id": "WP-050",
+      "label": "TiHAN",
+      "x": 349.91,
+      "z": -642.83,
+      "type": "junction"
+    },
+    {
+      "id": "WP-051",
+      "label": "Hostel Access",
+      "x": -163.53,
+      "z": -777.37,
+      "type": "junction"
+    },
+    {
+      "id": "WP-052",
+      "label": "Hostel Access",
+      "x": -159.23,
+      "z": -858.08,
+      "type": "junction"
+    },
+    {
+      "id": "WP-053",
+      "label": "Hostel Access",
+      "x": -159.76,
+      "z": -927.86,
+      "type": "junction"
+    },
+    {
+      "id": "WP-054",
+      "label": "IIT H Hospital Road",
+      "x": 260.6,
+      "z": -363.68,
+      "type": "junction"
+    },
+    {
+      "id": "WP-055",
+      "label": "IIT H Hospital Road",
+      "x": 272.39,
+      "z": -412.54,
+      "type": "junction"
+    },
+    {
+      "id": "WP-056",
+      "label": "Hostel Access",
+      "x": -43.8,
+      "z": -416.52,
+      "type": "junction"
+    },
+    {
+      "id": "WP-057",
+      "label": "Hostel Access",
+      "x": 194.53,
+      "z": -505.93,
+      "type": "junction"
+    },
+    {
+      "id": "WP-058",
+      "label": "TiHAN",
+      "x": 272.29,
+      "z": -782.08,
+      "type": "junction"
+    },
+    {
+      "id": "WP-059",
+      "label": "TiHAN",
+      "x": 254.43,
+      "z": -781.53,
+      "type": "junction"
+    },
+    {
+      "id": "WP-060",
+      "label": "TiHAN",
+      "x": 209.27,
+      "z": -780.18,
+      "type": "junction"
+    },
+    {
+      "id": "WP-061",
+      "label": "TiHAN",
+      "x": 184.64,
+      "z": -779.44,
+      "type": "junction"
+    },
+    {
+      "id": "WP-062",
+      "label": "TiHAN",
+      "x": 272.75,
+      "z": -702.29,
+      "type": "junction"
+    },
+    {
+      "id": "WP-063",
+      "label": "New Mess - Old Hostel",
+      "x": -12.35,
+      "z": -585.33,
+      "type": "junction"
+    },
+    {
+      "id": "WP-064",
+      "label": "New Mess - Old Hostel",
+      "x": 8.6,
+      "z": -585.43,
+      "type": "junction"
+    },
+    {
+      "id": "WP-065",
+      "label": "New Mess - Old Hostel",
+      "x": 50.97,
+      "z": -585.62,
+      "type": "junction"
+    },
+    {
+      "id": "WP-066",
+      "label": "Hostel Circle - Old Hostel",
+      "x": 149.05,
+      "z": -509.78,
+      "type": "junction"
+    },
+    {
+      "id": "WP-067",
+      "label": "Hostel Circle - Old Hostel",
+      "x": 152.58,
+      "z": -523.82,
+      "type": "junction"
+    },
+    {
+      "id": "WP-068",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 230.5,
+      "z": -507.43,
+      "type": "junction"
+    },
+    {
+      "id": "WP-069",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 262.8,
+      "z": -506.94,
+      "type": "junction"
+    },
+    {
+      "id": "WP-070",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 287.4,
+      "z": -503.08,
+      "type": "junction"
+    },
+    {
+      "id": "WP-071",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 308.57,
+      "z": -502.19,
+      "type": "junction"
+    },
+    {
+      "id": "WP-072",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 329.29,
+      "z": -503.54,
+      "type": "junction"
+    },
+    {
+      "id": "WP-073",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 344.55,
+      "z": -508.75,
+      "type": "junction"
+    },
+    {
+      "id": "WP-074",
+      "label": "Old Hostel - Dry Cafteria",
+      "x": 355.48,
+      "z": -497.65,
+      "type": "junction"
+    },
+    {
+      "id": "WP-075",
+      "label": "Main Road - Old Hostel",
+      "x": 230.92,
+      "z": -482.62,
+      "type": "junction"
+    },
+    {
+      "id": "WP-076",
+      "label": "Old Hostel Footpath",
+      "x": 388.68,
+      "z": -629.01,
+      "type": "junction"
+    },
+    {
+      "id": "WP-077",
+      "label": "Old Hostel Footpath",
+      "x": 305.03,
+      "z": -634.34,
+      "type": "junction"
+    },
+    {
+      "id": "WP-078",
+      "label": "Main Road IIT H Foothpath",
+      "x": 170.47,
+      "z": -449.11,
+      "type": "junction"
+    },
+    {
+      "id": "WP-079",
+      "label": "Hostel Access",
+      "x": 390.93,
+      "z": -452.78,
+      "type": "junction"
+    },
+    {
+      "id": "WP-080",
+      "label": "Hostel Access",
+      "x": 391.23,
+      "z": -437.99,
+      "type": "junction"
+    },
+    {
+      "id": "WP-081",
+      "label": "Hostel Access",
+      "x": 192.87,
+      "z": -467.93,
+      "type": "junction"
+    },
+    {
+      "id": "WP-082",
+      "label": "Hostel Access",
+      "x": 243.84,
+      "z": -469.52,
+      "type": "junction"
+    },
+    {
+      "id": "WP-083",
+      "label": "Hostel Access",
+      "x": 278.59,
+      "z": -463.95,
+      "type": "junction"
+    },
+    {
+      "id": "WP-084",
+      "label": "Hostel Access",
+      "x": 307.72,
+      "z": -471.78,
+      "type": "junction"
+    },
+    {
+      "id": "WP-085",
+      "label": "Hostel Access",
+      "x": 341.77,
+      "z": -472.25,
+      "type": "junction"
+    },
+    {
+      "id": "WP-086",
+      "label": "Hostel Access",
+      "x": 384.07,
+      "z": -473,
+      "type": "junction"
+    },
+    {
+      "id": "WP-087",
+      "label": "Main Road Foot Path",
+      "x": 130.65,
+      "z": -465.43,
+      "type": "junction"
+    },
+    {
+      "id": "WP-088",
+      "label": "Main Road Foot Path",
+      "x": 154.76,
+      "z": -444.15,
+      "type": "junction"
+    },
+    {
+      "id": "WP-089",
+      "label": "Hostel Access",
+      "x": 34.59,
+      "z": -464.28,
+      "type": "junction"
+    },
+    {
+      "id": "WP-090",
+      "label": "Hostel Access",
+      "x": -193.02,
+      "z": -463.41,
+      "type": "junction"
+    },
+    {
+      "id": "WP-091",
+      "label": "Hostel Access",
+      "x": -214.11,
+      "z": -754.32,
+      "type": "junction"
+    },
+    {
+      "id": "WP-092",
+      "label": "Hostel Access",
+      "x": -185.53,
+      "z": -771.35,
+      "type": "junction"
+    },
+    {
+      "id": "WP-093",
+      "label": "Hostel Access",
+      "x": -164.54,
+      "z": -818.41,
+      "type": "junction"
+    },
+    {
+      "id": "WP-094",
+      "label": "Hostel Access",
+      "x": 334.98,
+      "z": -969.9,
+      "type": "junction"
+    },
+    {
+      "id": "WP-095",
+      "label": "Hostel Access",
+      "x": -78.04,
+      "z": -969.55,
+      "type": "junction"
+    },
+    {
+      "id": "WP-096",
+      "label": "Hostel Access",
+      "x": -62.67,
+      "z": -963.37,
+      "type": "junction"
+    },
+    {
+      "id": "WP-097",
+      "label": "Hostel Access",
+      "x": 57.45,
+      "z": -966.91,
+      "type": "junction"
+    },
+    {
+      "id": "WP-098",
+      "label": "Hostel Access",
+      "x": 320.98,
+      "z": -968.98,
+      "type": "junction"
+    },
+    {
+      "id": "WP-099",
+      "label": "Hostel Access",
+      "x": 314.35,
+      "z": -838.43,
+      "type": "junction"
+    },
+    {
+      "id": "WP-100",
+      "label": "Hostel Access",
+      "x": 316.93,
+      "z": -785.42,
+      "type": "junction"
+    },
+    {
+      "id": "WP-101",
+      "label": "Hostel Access",
+      "x": -155.87,
+      "z": -913.95,
+      "type": "junction"
+    },
+    {
+      "id": "WP-102",
+      "label": "Hostel Access",
+      "x": -153.65,
+      "z": -831.39,
+      "type": "junction"
+    },
+    {
+      "id": "WP-103",
+      "label": "Hostel Access",
+      "x": -144.88,
+      "z": -814.48,
+      "type": "junction"
+    },
+    {
+      "id": "WP-104",
+      "label": "Acad - Hostel Circle Foot Path",
+      "x": -141.3,
+      "z": -476.21,
+      "type": "junction"
+    },
+    {
+      "id": "WP-105",
+      "label": "Hostel Access",
+      "x": 20.86,
+      "z": -437.78,
+      "type": "junction"
+    },
+    {
+      "id": "WP-106",
+      "label": "Acad Block Footpath",
+      "x": 14.42,
+      "z": -404.14,
+      "type": "junction"
+    },
+    {
+      "id": "WP-107",
+      "label": "Acad Block Footpath",
+      "x": 16.47,
+      "z": -355.03,
+      "type": "junction"
+    },
+    {
+      "id": "WP-108",
+      "label": "Hostel Access",
+      "x": -102.07,
+      "z": -354.46,
+      "type": "junction"
+    },
+    {
+      "id": "WP-109",
+      "label": "Hostel Access",
+      "x": -74.84,
+      "z": -354.6,
+      "type": "junction"
+    },
+    {
+      "id": "WP-110",
+      "label": "Hostel Access",
+      "x": -32.79,
+      "z": -354.8,
+      "type": "junction"
+    },
+    {
+      "id": "WP-111",
+      "label": "Hostel Access",
+      "x": -74.95,
+      "z": -404.51,
+      "type": "junction"
+    },
+    {
+      "id": "WP-112",
+      "label": "Hostel Access",
+      "x": -117.18,
+      "z": -401.99,
+      "type": "junction"
+    },
+    {
+      "id": "WP-113",
+      "label": "Hostel Access",
+      "x": -115.46,
+      "z": -361.16,
+      "type": "junction"
+    },
+    {
+      "id": "WP-114",
+      "label": "New Block Pedestrian Lane",
+      "x": 5.76,
+      "z": -817.08,
+      "type": "junction"
+    },
+    {
+      "id": "WP-115",
+      "label": "New Mess - Acads Pedestrian Bridge",
+      "x": -141.04,
+      "z": -566.59,
+      "type": "junction"
+    },
+    {
+      "id": "WP-116",
+      "label": "Hostel Access",
+      "x": -16.51,
+      "z": -648.71,
+      "type": "junction"
+    },
+    {
+      "id": "WP-117",
+      "label": "Hostel Access",
+      "x": 113.89,
+      "z": -398.64,
+      "type": "junction"
+    },
+    {
+      "id": "WP-118",
+      "label": "Hostel Access",
+      "x": 132.42,
+      "z": -398.43,
+      "type": "junction"
+    },
+    {
+      "id": "WP-119",
+      "label": "TiHAN",
+      "x": 354.08,
+      "z": -941.18,
+      "type": "junction"
+    },
+    {
+      "id": "WP-120",
+      "label": "Hostel Access",
+      "x": 350.89,
+      "z": -917.06,
+      "type": "junction"
+    },
+    {
+      "id": "WP-121",
+      "label": "Hostel Access",
+      "x": 347.29,
+      "z": -847.89,
+      "type": "junction"
+    },
+    {
+      "id": "WP-122",
+      "label": "TiHAN",
+      "x": 169.45,
+      "z": -771.94,
+      "type": "junction"
+    },
+    {
+      "id": "WP-123",
+      "label": "TiHAN",
+      "x": 169.23,
+      "z": -716.29,
+      "type": "junction"
+    },
+    {
+      "id": "WP-124",
+      "label": "TiHAN",
+      "x": 205.08,
+      "z": -711.95,
+      "type": "junction"
+    },
+    {
+      "id": "WP-125",
+      "label": "TiHAN",
+      "x": 209.02,
+      "z": -740.45,
+      "type": "junction"
+    },
+    {
+      "id": "WP-126",
+      "label": "TiHAN",
+      "x": 305.32,
+      "z": -772.56,
+      "type": "junction"
+    },
+    {
+      "id": "WP-127",
+      "label": "TiHAN",
+      "x": 311.32,
+      "z": -709.81,
+      "type": "junction"
+    },
+    {
+      "id": "WP-128",
+      "label": "New Hostels South Walk",
+      "x": -135,
+      "z": -655,
+      "type": "junction"
+    },
+    {
+      "id": "WP-129",
+      "label": "New Hostels Entry Plaza",
+      "x": -80,
+      "z": -658,
+      "type": "junction"
+    },
+    {
+      "id": "WP-130",
+      "label": "Bhabha East Path",
+      "x": -15,
+      "z": -662,
+      "type": "junction"
+    },
+    {
+      "id": "WP-131",
+      "label": "New Hostels Courtyard",
+      "x": -55,
+      "z": -762,
+      "type": "junction"
+    },
+    {
+      "id": "WP-132",
+      "label": "New Hostels West Court",
+      "x": -108,
+      "z": -768,
+      "type": "junction"
+    },
+    {
+      "id": "WP-133",
+      "label": "New Hostel 1–2 Lane",
+      "x": -148,
+      "z": -740,
+      "type": "junction"
+    },
+    {
+      "id": "WP-134",
+      "label": "New Hostels North Walk",
+      "x": -62,
+      "z": -815,
+      "type": "junction"
+    },
+    {
+      "id": "WP-135",
+      "label": "Old Hostels NW Path",
+      "x": 162,
+      "z": -615,
+      "type": "junction"
+    },
+    {
+      "id": "WP-136",
+      "label": "Mess A South Forecourt",
+      "x": 225,
+      "z": -628,
+      "type": "junction"
+    },
+    {
+      "id": "WP-137",
+      "label": "Old Hostels North Spine",
+      "x": 274,
+      "z": -624,
+      "type": "junction"
+    },
+    {
+      "id": "WP-138",
+      "label": "Block D North Walk",
+      "x": 325,
+      "z": -630,
+      "type": "junction"
+    },
+    {
+      "id": "WP-139",
+      "label": "Old Hostels NE Corner",
+      "x": 382,
+      "z": -612,
+      "type": "junction"
+    },
+    {
+      "id": "WP-140",
+      "label": "Kautilya East Walk",
+      "x": 385,
+      "z": -552,
+      "type": "junction"
+    },
+    {
+      "id": "WP-141",
+      "label": "HCU Courtyard Walk",
+      "x": 332,
+      "z": -570,
+      "type": "junction"
+    },
+    {
+      "id": "WP-142",
+      "label": "Old Hostels Central Quad",
+      "x": 272,
+      "z": -575,
+      "type": "junction"
+    },
+    {
+      "id": "WP-143",
+      "label": "Old Hostels South Walk",
+      "x": 212,
+      "z": -512,
+      "type": "junction"
+    },
+    {
+      "id": "WP-144",
+      "label": "Hostel Circle East Walk",
+      "x": 252,
+      "z": -480,
+      "type": "junction"
+    },
+    {
+      "id": "WP-145",
+      "label": "Maitreyi–Gargi East Walk",
+      "x": 252,
+      "z": -420,
+      "type": "junction"
+    },
+    {
+      "id": "WP-146",
+      "label": "Maitreyi–Gargi West Walk",
+      "x": 185,
+      "z": -415,
+      "type": "junction"
+    },
+    {
+      "id": "WP-147",
+      "label": "NESCAFÉ Plaza West",
+      "x": 318,
+      "z": -468,
+      "type": "junction"
+    },
+    {
+      "id": "WP-148",
+      "label": "Commercial Row Link",
+      "x": 356,
+      "z": -492,
+      "type": "junction"
+    },
+    {
+      "id": "WP-149",
+      "label": "Kapila West Approach",
+      "x": 215,
+      "z": -765,
+      "type": "junction"
+    },
+    {
+      "id": "WP-150",
+      "label": "Kapila South Approach",
+      "x": 265,
+      "z": -790,
+      "type": "junction"
+    },
+    {
+      "id": "WP-151",
+      "label": "Hostel Gym South Walk",
+      "x": 185,
+      "z": -812,
+      "type": "junction"
+    },
+    {
+      "id": "WP-152",
+      "label": "Mess A – East Hostel Walk",
+      "x": 300,
+      "z": -690,
+      "type": "junction"
+    }
+  ],
+  "edges": [
+    {
+      "from": "WP-001",
+      "to": "WP-002",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-003",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-003",
+      "to": "WP-004",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-004",
+      "to": "WP-005",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-005",
+      "to": "WP-006",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-007",
+      "to": "WP-001",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-001",
+      "to": "WP-008",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-008",
+      "to": "WP-009",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-009",
+      "to": "WP-010",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-011",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "WP-007",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-012",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-013",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-013",
+      "to": "WP-014",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-015",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-015",
+      "to": "WP-016",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-016",
+      "to": "WP-017",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-018",
+      "to": "WP-019",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-019",
+      "to": "WP-020",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-020",
+      "to": "WP-021",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-021",
+      "to": "WP-022",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-023",
+      "to": "WP-024",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-024",
+      "to": "WP-025",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-025",
+      "to": "WP-026",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-026",
+      "to": "WP-027",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-027",
+      "to": "WP-028",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-028",
+      "to": "WP-029",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-030",
+      "to": "WP-031",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-031",
+      "to": "WP-018",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-032",
+      "to": "WP-007",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-023",
+      "to": "WP-033",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-033",
+      "to": "WP-034",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-034",
+      "to": "WP-031",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-035",
+      "to": "WP-036",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-036",
+      "to": "WP-034",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-030",
+      "to": "WP-037",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-038",
+      "to": "WP-035",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-038",
+      "to": "WP-024",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-033",
+      "to": "WP-020",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-025",
+      "to": "WP-039",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-039",
+      "to": "WP-040",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-039",
+      "to": "WP-028",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-041",
+      "to": "WP-042",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-042",
+      "to": "WP-006",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-043",
+      "to": "WP-044",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-044",
+      "to": "WP-045",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-045",
+      "to": "WP-046",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-046",
+      "to": "WP-047",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-047",
+      "to": "WP-048",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-048",
+      "to": "WP-049",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-049",
+      "to": "WP-050",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-050",
+      "to": "WP-017",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-051",
+      "to": "WP-052",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-052",
+      "to": "WP-053",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-054",
+      "to": "WP-055",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-055",
+      "to": "WP-012",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-005",
+      "to": "WP-056",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-018",
+      "to": "WP-057",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-057",
+      "to": "WP-010",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-047",
+      "to": "WP-058",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-058",
+      "to": "WP-059",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-059",
+      "to": "WP-060",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-060",
+      "to": "WP-061",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-058",
+      "to": "WP-062",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-063",
+      "to": "WP-064",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-064",
+      "to": "WP-065",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-065",
+      "to": "WP-021",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-008",
+      "to": "WP-066",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-066",
+      "to": "WP-067",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-067",
+      "to": "WP-019",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-057",
+      "to": "WP-068",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-068",
+      "to": "WP-069",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-069",
+      "to": "WP-070",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-070",
+      "to": "WP-071",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-071",
+      "to": "WP-072",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-072",
+      "to": "WP-073",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-073",
+      "to": "WP-074",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-074",
+      "to": "WP-013",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-068",
+      "to": "WP-075",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-014",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-076",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-076",
+      "to": "WP-017",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-076",
+      "to": "WP-077",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "WP-078",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-079",
+      "to": "WP-080",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-080",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "WP-081",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-081",
+      "to": "WP-082",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-083",
+      "to": "WP-012",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-082",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-084",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-084",
+      "to": "WP-085",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-085",
+      "to": "WP-086",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-086",
+      "to": "WP-014",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-079",
+      "surface": "pathway",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-087",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-087",
+      "to": "WP-007",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-007",
+      "to": "WP-088",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-089",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-089",
+      "to": "WP-004",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-005",
+      "to": "WP-090",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-090",
+      "to": "WP-006",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-091",
+      "to": "WP-092",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-092",
+      "to": "WP-051",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-051",
+      "to": "WP-093",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-094",
+      "to": "WP-043",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-044",
+      "to": "WP-046",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-046",
+      "to": "WP-048",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-096",
+      "to": "WP-097",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-098",
+      "to": "WP-094",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-098",
+      "to": "WP-046",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-046",
+      "to": "WP-099",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-099",
+      "to": "WP-047",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-047",
+      "to": "WP-100",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-101",
+      "to": "WP-102",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-103",
+      "to": "WP-093",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-103",
+      "to": "WP-051",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-104",
+      "to": "WP-001",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-004",
+      "to": "WP-105",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-105",
+      "to": "WP-106",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-106",
+      "to": "WP-107",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-108",
+      "to": "WP-109",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-109",
+      "to": "WP-110",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-110",
+      "to": "WP-107",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-109",
+      "to": "WP-111",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-111",
+      "to": "WP-056",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-056",
+      "to": "WP-106",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-111",
+      "to": "WP-112",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-112",
+      "to": "WP-113",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-113",
+      "to": "WP-108",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-114",
+      "to": "WP-064",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-115",
+      "to": "WP-104",
+      "surface": "paved_footway",
+      "accessible": true
+    },
+    {
+      "from": "WP-043",
+      "to": "WP-119",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-044",
+      "to": "WP-120",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-046",
+      "to": "WP-121",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-061",
+      "to": "WP-122",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-122",
+      "to": "WP-123",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-123",
+      "to": "WP-124",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-060",
+      "to": "WP-125",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-125",
+      "to": "WP-124",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "WP-058",
+      "to": "WP-126",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "HUB-CIRCLE",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-CIRCLE",
+      "to": "WP-008",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-CIRCLE",
+      "to": "WP-066",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-CIRCLE",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-BRIDGE-E",
+      "to": "WP-063",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-BRIDGE-E",
+      "to": "S02-ENT-IITH-RES-NEW-08",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-BRIDGE-E",
+      "to": "WP-116",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-BRIDGE-E",
+      "to": "WP-064",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-01",
+      "to": "WP-114",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-02",
+      "to": "WP-103",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-02",
+      "to": "WP-132",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-02",
+      "to": "S02-ENT-IITH-RES-NEW-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-02",
+      "to": "WP-102",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-04",
+      "to": "WP-051",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-04",
+      "to": "WP-133",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-04",
+      "to": "WP-132",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-04",
+      "to": "WP-092",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-05",
+      "to": "WP-129",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-05",
+      "to": "S02-ENT-IITH-RES-NEW-08",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-06",
+      "to": "WP-128",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-06",
+      "to": "S02-ENT-IITH-DIN-MESS-B",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-06",
+      "to": "S02-ENT-IITH-RES-NEW-07",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-07",
+      "to": "S02-ENT-IITH-DIN-MESS-B",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-07",
+      "to": "WP-128",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-07",
+      "to": "WP-129",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-08",
+      "to": "WP-116",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-08",
+      "to": "WP-130",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-08",
+      "to": "WP-129",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-01",
+      "to": "WP-021",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-01",
+      "to": "WP-022",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-01",
+      "to": "WP-135",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-01",
+      "to": "WP-020",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-02",
+      "to": "WP-137",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-02",
+      "to": "WP-136",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-02",
+      "to": "WP-024",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-02",
+      "to": "WP-023",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-03",
+      "to": "WP-024",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-03",
+      "to": "WP-038",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-03",
+      "to": "WP-142",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-03",
+      "to": "WP-137",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-04",
+      "to": "WP-026",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-04",
+      "to": "WP-050",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-04",
+      "to": "WP-027",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-04",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-05",
+      "to": "WP-029",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-05",
+      "to": "WP-140",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-05",
+      "to": "WP-016",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-05",
+      "to": "WP-015",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-06",
+      "to": "S02-ENT-IITH-AMN-OLD-GYM",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-06",
+      "to": "WP-040",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-06",
+      "to": "WP-039",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-06",
+      "to": "WP-141",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-07",
+      "to": "WP-034",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-07",
+      "to": "S02-ENT-IITH-AMN-TINKERS",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-07",
+      "to": "WP-036",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-07",
+      "to": "S02-ENT-IITH-RES-OLD-08",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-08",
+      "to": "WP-033",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-08",
+      "to": "WP-034",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-08",
+      "to": "S02-ENT-IITH-AMN-REC",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-OLD-08",
+      "to": "WP-020",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-01",
+      "to": "WP-081",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-01",
+      "to": "WP-075",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-01",
+      "to": "WP-082",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-01",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-02",
+      "to": "WP-054",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-02",
+      "to": "WP-055",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-GIRLS-02",
+      "to": "WP-145",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-01",
+      "to": "WP-060",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-01",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-01",
+      "to": "WP-059",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-01",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-02",
+      "to": "WP-127",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-02",
+      "to": "WP-100",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-ADD-02",
+      "to": "WP-047",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-DIN-MESS-A",
+      "to": "WP-124",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-DIN-MESS-A",
+      "to": "WP-125",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-DIN-MESS-A",
+      "to": "WP-123",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-DIN-MESS-A",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-DIN-MESS-B",
+      "to": "WP-128",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-DIN-MESS-B",
+      "to": "WP-129",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-TINKERS",
+      "to": "WP-036",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-TINKERS",
+      "to": "WP-034",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-TINKERS",
+      "to": "WP-031",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-REC",
+      "to": "WP-023",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-REC",
+      "to": "WP-033",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-GYM",
+      "to": "WP-151",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-GYM",
+      "to": "WP-061",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-GYM",
+      "to": "WP-060",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-GYM",
+      "to": "WP-122",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-NESCAFE",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-NESCAFE",
+      "to": "WP-013",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-NESCAFE",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-NESCAFE",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-OLD-GYM",
+      "to": "WP-040",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-OLD-GYM",
+      "to": "WP-141",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-OLD-GYM",
+      "to": "WP-039",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-AMN-OLD-GYM",
+      "to": "WP-025",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-HCU-001",
+      "to": "WP-039",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-HCU-001",
+      "to": "WP-028",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-HCU-001",
+      "to": "WP-077",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-001",
+      "to": "WP-087",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-001",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-001",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-001",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-007",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-008",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-066",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-002",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-003",
+      "to": "WP-089",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-007",
+      "to": "WP-078",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-007",
+      "to": "WP-008",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-007",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-007",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-008",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-008",
+      "to": "WP-067",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-008",
+      "to": "WP-087",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-008",
+      "to": "WP-011",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-009",
+      "to": "WP-066",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-009",
+      "to": "WP-057",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-009",
+      "to": "WP-011",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-009",
+      "to": "WP-018",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-081",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-078",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-001",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-010",
+      "to": "WP-018",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "S02-ENT-IITH-RES-GIRLS-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-011",
+      "to": "WP-001",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-070",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-071",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-012",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-013",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-013",
+      "to": "WP-086",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-013",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-013",
+      "to": "WP-073",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-074",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-014",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-015",
+      "to": "WP-029",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-015",
+      "to": "WP-086",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-015",
+      "to": "WP-074",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-015",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-016",
+      "to": "WP-140",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-016",
+      "to": "WP-028",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-016",
+      "to": "WP-029",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-016",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-017",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-017",
+      "to": "WP-027",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-017",
+      "to": "WP-026",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-017",
+      "to": "S02-ENT-IITH-RES-OLD-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-018",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-018",
+      "to": "WP-067",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-018",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-018",
+      "to": "WP-066",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-019",
+      "to": "WP-066",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-019",
+      "to": "WP-057",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-019",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-019",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-020",
+      "to": "WP-067",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-020",
+      "to": "WP-022",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-020",
+      "to": "WP-135",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-020",
+      "to": "WP-066",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-021",
+      "to": "WP-135",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-021",
+      "to": "WP-019",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-022",
+      "to": "WP-135",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-022",
+      "to": "WP-136",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-023",
+      "to": "WP-136",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-023",
+      "to": "WP-135",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-024",
+      "to": "WP-137",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-024",
+      "to": "WP-077",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-024",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-024",
+      "to": "WP-142",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-025",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-025",
+      "to": "WP-077",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-025",
+      "to": "WP-049",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-025",
+      "to": "S02-ENT-IITH-RES-OLD-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-026",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-026",
+      "to": "WP-076",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-026",
+      "to": "WP-050",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-026",
+      "to": "WP-049",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-027",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-027",
+      "to": "WP-076",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-027",
+      "to": "WP-050",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-027",
+      "to": "WP-016",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-028",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-028",
+      "to": "WP-140",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-028",
+      "to": "S02-ENT-IITH-RES-OLD-05",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-028",
+      "to": "WP-076",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-029",
+      "to": "WP-140",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-029",
+      "to": "WP-073",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-029",
+      "to": "WP-074",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-029",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-030",
+      "to": "WP-069",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-030",
+      "to": "WP-070",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-030",
+      "to": "WP-071",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-030",
+      "to": "WP-068",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-031",
+      "to": "WP-068",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-031",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-031",
+      "to": "WP-069",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-031",
+      "to": "S02-ENT-IITH-RES-OLD-07",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-032",
+      "to": "WP-146",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-032",
+      "to": "WP-118",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-032",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-032",
+      "to": "WP-078",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-033",
+      "to": "S02-ENT-IITH-RES-OLD-07",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-034",
+      "to": "WP-068",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-037",
+      "to": "WP-142",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-037",
+      "to": "WP-069",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-037",
+      "to": "WP-070",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-038",
+      "to": "WP-142",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-038",
+      "to": "WP-137",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-039",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-040",
+      "to": "WP-141",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-040",
+      "to": "WP-025",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-043",
+      "to": "WP-098",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-043",
+      "to": "WP-120",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-044",
+      "to": "WP-119",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-044",
+      "to": "WP-098",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-044",
+      "to": "WP-094",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-045",
+      "to": "WP-121",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-045",
+      "to": "WP-099",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-045",
+      "to": "WP-120",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-047",
+      "to": "WP-126",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-048",
+      "to": "WP-050",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-048",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-048",
+      "to": "WP-077",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-048",
+      "to": "WP-152",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-049",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-049",
+      "to": "WP-077",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-049",
+      "to": "S02-ENT-IITH-RES-OLD-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-049",
+      "to": "WP-027",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-050",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-050",
+      "to": "WP-025",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-050",
+      "to": "WP-076",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-050",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-051",
+      "to": "WP-133",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-051",
+      "to": "S02-ENT-IITH-RES-NEW-02",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-051",
+      "to": "WP-102",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-051",
+      "to": "WP-091",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-052",
+      "to": "WP-102",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-052",
+      "to": "WP-093",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-052",
+      "to": "WP-103",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-052",
+      "to": "WP-101",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-053",
+      "to": "WP-101",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-054",
+      "to": "WP-145",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-055",
+      "to": "WP-145",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-055",
+      "to": "WP-083",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-057",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-057",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-057",
+      "to": "WP-081",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-057",
+      "to": "S02-ENT-IITH-RES-GIRLS-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-058",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-058",
+      "to": "S02-ENT-IITH-RES-ADD-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-058",
+      "to": "WP-100",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-059",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-059",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-059",
+      "to": "WP-126",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-060",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-060",
+      "to": "WP-151",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-060",
+      "to": "WP-122",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-060",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-061",
+      "to": "WP-151",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-061",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-061",
+      "to": "S02-ENT-IITH-RES-ADD-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-061",
+      "to": "WP-125",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-062",
+      "to": "WP-152",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-066",
+      "to": "WP-001",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-066",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-066",
+      "to": "WP-057",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-066",
+      "to": "WP-087",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-067",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-067",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-067",
+      "to": "WP-057",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-067",
+      "to": "WP-001",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-068",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-068",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-068",
+      "to": "WP-082",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-068",
+      "to": "S02-ENT-IITH-RES-GIRLS-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-069",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-069",
+      "to": "WP-012",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-069",
+      "to": "WP-075",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-069",
+      "to": "WP-082",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-070",
+      "to": "WP-084",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-070",
+      "to": "WP-083",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-070",
+      "to": "WP-072",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-070",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-071",
+      "to": "WP-084",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-071",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-071",
+      "to": "WP-073",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-071",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-072",
+      "to": "WP-074",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-072",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-072",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-072",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-073",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-073",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-073",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-073",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-074",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-074",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-074",
+      "to": "WP-085",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-074",
+      "to": "WP-086",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-075",
+      "to": "WP-082",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-075",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-075",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-075",
+      "to": "WP-081",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-076",
+      "to": "WP-139",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-076",
+      "to": "S02-ENT-IITH-RES-OLD-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-076",
+      "to": "WP-049",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-077",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-077",
+      "to": "WP-137",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-077",
+      "to": "WP-050",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-077",
+      "to": "S02-ENT-IITH-RES-OLD-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-078",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-078",
+      "to": "WP-081",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-078",
+      "to": "WP-146",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-078",
+      "to": "WP-001",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-079",
+      "to": "WP-086",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-079",
+      "to": "WP-013",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-079",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-079",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-080",
+      "to": "WP-086",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-080",
+      "to": "WP-013",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-081",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-081",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-081",
+      "to": "WP-007",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-081",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-082",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-082",
+      "to": "WP-083",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-082",
+      "to": "WP-145",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-082",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-083",
+      "to": "WP-084",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-083",
+      "to": "WP-144",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-083",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-083",
+      "to": "WP-069",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-084",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-084",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-084",
+      "to": "WP-072",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-084",
+      "to": "WP-073",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-085",
+      "to": "WP-147",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-085",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-085",
+      "to": "WP-079",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-085",
+      "to": "WP-012",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-086",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-086",
+      "to": "S02-ENT-IITH-AMN-NESCAFE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-086",
+      "to": "WP-073",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-087",
+      "to": "WP-088",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-087",
+      "to": "WP-078",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-087",
+      "to": "HUB-CIRCLE",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-087",
+      "to": "WP-011",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-088",
+      "to": "WP-146",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-088",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-088",
+      "to": "WP-008",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-088",
+      "to": "WP-118",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-089",
+      "to": "WP-105",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-090",
+      "to": "WP-104",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-092",
+      "to": "WP-133",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-092",
+      "to": "WP-093",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-093",
+      "to": "WP-102",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-093",
+      "to": "S02-ENT-IITH-RES-NEW-02",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-093",
+      "to": "S02-ENT-IITH-RES-NEW-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-094",
+      "to": "WP-119",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-094",
+      "to": "WP-120",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-095",
+      "to": "WP-096",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-098",
+      "to": "WP-119",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-099",
+      "to": "WP-121",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-099",
+      "to": "WP-100",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-100",
+      "to": "WP-126",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-100",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-102",
+      "to": "WP-103",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-103",
+      "to": "S02-ENT-IITH-RES-NEW-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-108",
+      "to": "WP-112",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-108",
+      "to": "WP-111",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-109",
+      "to": "WP-113",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-116",
+      "to": "WP-130",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-117",
+      "to": "WP-118",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-117",
+      "to": "WP-032",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-118",
+      "to": "WP-146",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-119",
+      "to": "WP-120",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-122",
+      "to": "WP-151",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-122",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-122",
+      "to": "WP-125",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-123",
+      "to": "WP-125",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-124",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-125",
+      "to": "WP-149",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-125",
+      "to": "S02-ENT-IITH-RES-ADD-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-126",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-127",
+      "to": "WP-152",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-127",
+      "to": "WP-048",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-128",
+      "to": "WP-129",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-130",
+      "to": "HUB-BRIDGE-E",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-132",
+      "to": "WP-051",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-136",
+      "to": "WP-137",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-136",
+      "to": "WP-024",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-137",
+      "to": "WP-025",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-137",
+      "to": "WP-138",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-138",
+      "to": "S02-ENT-IITH-RES-OLD-04",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-138",
+      "to": "WP-026",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-138",
+      "to": "WP-027",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-139",
+      "to": "WP-049",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-140",
+      "to": "WP-015",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-141",
+      "to": "WP-028",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-143",
+      "to": "WP-010",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-143",
+      "to": "S02-ENT-IITH-RES-GIRLS-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-143",
+      "to": "WP-019",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-143",
+      "to": "WP-009",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-144",
+      "to": "S02-ENT-IITH-RES-GIRLS-01",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-144",
+      "to": "WP-031",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-144",
+      "to": "WP-030",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-144",
+      "to": "WP-143",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-145",
+      "to": "WP-083",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-146",
+      "to": "WP-011",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-146",
+      "to": "WP-007",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-147",
+      "to": "WP-072",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-147",
+      "to": "WP-148",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-147",
+      "to": "WP-013",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-147",
+      "to": "WP-070",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-148",
+      "to": "WP-071",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-148",
+      "to": "WP-084",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-148",
+      "to": "S02-ENT-IITH-RES-OLD-05",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-149",
+      "to": "WP-151",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-149",
+      "to": "WP-150",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-152",
+      "to": "WP-077",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "WP-152",
+      "to": "WP-049",
+      "surface": "walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-04",
+      "to": "WP-128",
+      "surface": "connector_path",
+      "accessible": true
+    },
+    {
+      "from": "WP-095",
+      "to": "WP-053",
+      "surface": "connector_path",
+      "accessible": true
+    },
+    {
+      "from": "S02-ENT-IITH-RES-NEW-03",
+      "to": "S02-ENT-IITH-RES-NEW-01",
+      "surface": "connector_path",
+      "accessible": true
+    },
+    {
+      "from": "WP-131",
+      "to": "S02-ENT-IITH-AMN-GYM",
+      "surface": "connector_path",
+      "accessible": true
+    },
+    {
+      "from": "WP-134",
+      "to": "WP-114",
+      "surface": "connector_path",
+      "accessible": true
+    }
+  ]
+}

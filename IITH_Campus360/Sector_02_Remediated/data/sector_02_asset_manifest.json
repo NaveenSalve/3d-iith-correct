@@ -1,0 +1,302 @@
+{
+  "masterGlb": {
+    "file": "models/IITH_Sector_02_Remediated.glb",
+    "kb": 1938.5,
+    "materials": 45,
+    "namedMaterials": 45
+  },
+  "assets": [
+    {
+      "id": "IITH-RES-NEW-01",
+      "name": "Raman Hostel",
+      "file": "models/buildings/iith-res-new-01.glb",
+      "kb": 100.8,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-02",
+      "name": "Ramanuja Hostel",
+      "file": "models/buildings/iith-res-new-02.glb",
+      "kb": 100.8,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-03",
+      "name": "Kalam Hostel",
+      "file": "models/buildings/iith-res-new-03.glb",
+      "kb": 100.8,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-04",
+      "name": "New Hostel 1",
+      "file": "models/buildings/iith-res-new-04.glb",
+      "kb": 100.7,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-05",
+      "name": "Sarabhai Hostel",
+      "file": "models/buildings/iith-res-new-05.glb",
+      "kb": 100.8,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-06",
+      "name": "New Hostel 2",
+      "file": "models/buildings/iith-res-new-06.glb",
+      "kb": 100.8,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-07",
+      "name": "Visweswaraya Hostel",
+      "file": "models/buildings/iith-res-new-07.glb",
+      "kb": 100.7,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-08",
+      "name": "Bhabha Hostel",
+      "file": "models/buildings/iith-res-new-08.glb",
+      "kb": 100.7,
+      "materials": 8,
+      "namedMaterials": 8,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-01",
+      "name": "Aryabhatta Hostel",
+      "file": "models/buildings/iith-res-old-01.glb",
+      "kb": 38.3,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-02",
+      "name": "Bhaskara Hostel",
+      "file": "models/buildings/iith-res-old-02.glb",
+      "kb": 38.6,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-03",
+      "name": "Hostel Block C",
+      "file": "models/buildings/iith-res-old-03.glb",
+      "kb": 38.5,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-04",
+      "name": "Hostel Block D",
+      "file": "models/buildings/iith-res-old-04.glb",
+      "kb": 38.5,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-05",
+      "name": "Kautilya Block (Block E)",
+      "file": "models/buildings/iith-res-old-05.glb",
+      "kb": 38.6,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-06",
+      "name": "Hostel Block F",
+      "file": "models/buildings/iith-res-old-06.glb",
+      "kb": 38.5,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-07",
+      "name": "Hostel Block G",
+      "file": "models/buildings/iith-res-old-07.glb",
+      "kb": 38.6,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-OLD-08",
+      "name": "Varahamihira Hostel (Block H)",
+      "file": "models/buildings/iith-res-old-08.glb",
+      "kb": 38.5,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-RES-GIRLS-01",
+      "name": "Maitreyi Hostel (Block I)",
+      "file": "models/buildings/iith-res-girls-01.glb",
+      "kb": 59.8,
+      "materials": 6,
+      "namedMaterials": 6,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-RES-GIRLS-02",
+      "name": "Gargi Hostel (Block J)",
+      "file": "models/buildings/iith-res-girls-02.glb",
+      "kb": 59.9,
+      "materials": 6,
+      "namedMaterials": 6,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-RES-ADD-01",
+      "name": "Kapila Block (Project Staff & Interns)",
+      "file": "models/buildings/iith-res-add-01.glb",
+      "kb": 19.1,
+      "materials": 4,
+      "namedMaterials": 4,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-ADD-02",
+      "name": "Ramanuja Hostel (East Compound Footprint)",
+      "file": "models/buildings/iith-res-add-02.glb",
+      "kb": 3.3,
+      "materials": 2,
+      "namedMaterials": 2,
+      "status": "PENDING_VERIFICATION"
+    },
+    {
+      "id": "IITH-DIN-MESS-A",
+      "name": "Mess A — Old Hostel Mess",
+      "file": "models/buildings/iith-din-mess-a.glb",
+      "kb": 33.1,
+      "materials": 7,
+      "namedMaterials": 7,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-DIN-MESS-B",
+      "name": "Mess B — New Hostel Mess",
+      "file": "models/buildings/iith-din-mess-b.glb",
+      "kb": 33.1,
+      "materials": 7,
+      "namedMaterials": 7,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-AMN-TINKERS",
+      "name": "Tinker's Lab",
+      "file": "models/buildings/iith-amn-tinkers.glb",
+      "kb": 9.1,
+      "materials": 4,
+      "namedMaterials": 4,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-AMN-REC",
+      "name": "Hostel Recreation Room",
+      "file": "models/buildings/iith-amn-rec.glb",
+      "kb": 9,
+      "materials": 4,
+      "namedMaterials": 4,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-AMN-GYM",
+      "name": "Gym and Fitness Centre",
+      "file": "models/buildings/iith-amn-gym.glb",
+      "kb": 9,
+      "materials": 4,
+      "namedMaterials": 4,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-AMN-NESCAFE",
+      "name": "NESCAFÉ Coffee Shop",
+      "file": "models/buildings/iith-amn-nescafe.glb",
+      "kb": 12.8,
+      "materials": 5,
+      "namedMaterials": 5,
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-AMN-OLD-GYM",
+      "name": "Old Gym (Fitness Centre)",
+      "file": "models/buildings/iith-amn-old-gym.glb",
+      "kb": 9.1,
+      "materials": 4,
+      "namedMaterials": 4,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "iith-res-hcu-001",
+      "file": "models/buildings/iith-res-hcu-001.glb",
+      "kb": 27,
+      "materials": 6,
+      "namedMaterials": 6
+    },
+    {
+      "id": "hostel_circle",
+      "file": "models/buildings/hostel_circle.glb",
+      "kb": 121.4,
+      "materials": 11,
+      "namedMaterials": 11
+    },
+    {
+      "id": "wet_canteen_schematic",
+      "file": "models/buildings/wet_canteen_schematic.glb",
+      "kb": 7,
+      "materials": 4,
+      "namedMaterials": 4
+    },
+    {
+      "id": "roads",
+      "file": "models/environment/roads.glb",
+      "kb": 107.3,
+      "materials": 3,
+      "namedMaterials": 3
+    },
+    {
+      "id": "pathways",
+      "file": "models/environment/pathways.glb",
+      "kb": 73.7,
+      "materials": 3,
+      "namedMaterials": 3
+    },
+    {
+      "id": "landscaping",
+      "file": "models/environment/landscaping.glb",
+      "kb": 55.6,
+      "materials": 6,
+      "namedMaterials": 6
+    },
+    {
+      "id": "infrastructure",
+      "file": "models/environment/infrastructure.glb",
+      "kb": 202,
+      "materials": 8,
+      "namedMaterials": 8
+    }
+  ]
+}

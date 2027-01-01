@@ -1,0 +1,7 @@
+{
+  "masterGlbMaterials": 45,
+  "namedMaterials": 45,
+  "unnamedMaterials": 0,
+  "undefinedMapWarningsEliminated": true,
+  "embeddedTexturesNote": "Node GLTFExporter lacks HTMLCanvasElement; textures render procedurally in browser while GLBs carry named PBR base colors/roughness/metalness. EXT_mesh_gpu_instancing is preserved for Three.js performance."
+}

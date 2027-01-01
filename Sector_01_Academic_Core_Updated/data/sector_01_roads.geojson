@@ -1,0 +1,1333 @@
+{
+  "type": "FeatureCollection",
+  "name": "IITH_Sector_01_Roads_And_Footprints",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-742766636-seg0",
+        "osmId": 742766636,
+        "name": "Main road IITH",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125027,
+            17.591356
+          ],
+          [
+            78.125027,
+            17.591381
+          ],
+          [
+            78.125024,
+            17.592015
+          ],
+          [
+            78.125018,
+            17.592848
+          ],
+          [
+            78.12501,
+            17.593066
+          ],
+          [
+            78.125005,
+            17.593112
+          ],
+          [
+            78.125029,
+            17.593159
+          ],
+          [
+            78.125074,
+            17.593205
+          ],
+          [
+            78.125227,
+            17.59337
+          ],
+          [
+            78.125275,
+            17.593421
+          ],
+          [
+            78.125292,
+            17.59346
+          ],
+          [
+            78.125289,
+            17.593519
+          ],
+          [
+            78.12529,
+            17.593861
+          ],
+          [
+            78.125287,
+            17.594161
+          ],
+          [
+            78.125282,
+            17.59443
+          ],
+          [
+            78.125272,
+            17.595087
+          ],
+          [
+            78.125271,
+            17.595223
+          ],
+          [
+            78.12527,
+            17.595338
+          ],
+          [
+            78.125261,
+            17.595962
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-742766846-seg1",
+        "osmId": 742766846,
+        "name": "Main Gate - Hostel Road",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125027,
+            17.591356
+          ],
+          [
+            78.125051,
+            17.591274
+          ],
+          [
+            78.125078,
+            17.591201
+          ],
+          [
+            78.125113,
+            17.591051
+          ],
+          [
+            78.125129,
+            17.590945
+          ],
+          [
+            78.125148,
+            17.590846
+          ],
+          [
+            78.125155,
+            17.590645
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-898464921-seg2",
+        "osmId": 898464921,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.121731,
+            17.59231
+          ],
+          [
+            78.121725,
+            17.592698
+          ],
+          [
+            78.121719,
+            17.593283
+          ],
+          [
+            78.121726,
+            17.593313
+          ],
+          [
+            78.12173,
+            17.593342
+          ],
+          [
+            78.12174,
+            17.593382
+          ],
+          [
+            78.121823,
+            17.593532
+          ],
+          [
+            78.121952,
+            17.593744
+          ],
+          [
+            78.121961,
+            17.593771
+          ],
+          [
+            78.121965,
+            17.593801
+          ],
+          [
+            78.121963,
+            17.593831
+          ],
+          [
+            78.12197,
+            17.594397
+          ],
+          [
+            78.121959,
+            17.595209
+          ],
+          [
+            78.121949,
+            17.59525
+          ],
+          [
+            78.121941,
+            17.595288
+          ],
+          [
+            78.121933,
+            17.595319
+          ],
+          [
+            78.121918,
+            17.595354
+          ],
+          [
+            78.121712,
+            17.595687
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-898478670-seg3",
+        "osmId": 898478670,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.124931,
+            17.59085
+          ],
+          [
+            78.125148,
+            17.590846
+          ],
+          [
+            78.126065,
+            17.590857
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-898480337-seg4",
+        "osmId": 898480337,
+        "name": "Main road IITH",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.124936,
+            17.5907
+          ],
+          [
+            78.124931,
+            17.59085
+          ],
+          [
+            78.124942,
+            17.590911
+          ],
+          [
+            78.124981,
+            17.591133
+          ],
+          [
+            78.125027,
+            17.591356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-898482012-seg5",
+        "osmId": 898482012,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.126056,
+            17.594167
+          ],
+          [
+            78.125287,
+            17.594161
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1215695221-seg6",
+        "osmId": 1215695221,
+        "name": "Road to RCC",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125287,
+            17.594161
+          ],
+          [
+            78.124664,
+            17.594162
+          ],
+          [
+            78.12466,
+            17.594428
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1259746207-seg7",
+        "osmId": 1259746207,
+        "name": "Main Road IIT H Foothpath",
+        "highway": "path",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125289,
+            17.596283
+          ],
+          [
+            78.125313,
+            17.594189
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1259746213-seg8",
+        "osmId": 1259746213,
+        "name": "Campus Pathway",
+        "highway": "path",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125959,
+            17.594182
+          ],
+          [
+            78.12532,
+            17.594176
+          ],
+          [
+            78.125315,
+            17.594177
+          ],
+          [
+            78.125314,
+            17.594181
+          ],
+          [
+            78.125313,
+            17.594189
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897148-seg9",
+        "osmId": 1261897148,
+        "name": "Main Road Foot Path",
+        "highway": "footway",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125182,
+            17.59622
+          ],
+          [
+            78.125193,
+            17.595156
+          ],
+          [
+            78.125179,
+            17.595137
+          ],
+          [
+            78.125153,
+            17.595124
+          ],
+          [
+            78.125119,
+            17.595111
+          ],
+          [
+            78.125074,
+            17.595103
+          ],
+          [
+            78.125039,
+            17.595099
+          ],
+          [
+            78.125003,
+            17.595108
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897174-seg10",
+        "osmId": 1261897174,
+        "name": "Acad Block Footpath",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.123873,
+            17.595505
+          ],
+          [
+            78.123901,
+            17.594861
+          ],
+          [
+            78.123926,
+            17.594282
+          ],
+          [
+            78.123959,
+            17.593519
+          ],
+          [
+            78.124052,
+            17.591383
+          ],
+          [
+            78.124086,
+            17.590702
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897175-seg11",
+        "osmId": 1261897175,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.123926,
+            17.594282
+          ],
+          [
+            78.122844,
+            17.594284
+          ],
+          [
+            78.122842,
+            17.594863
+          ],
+          [
+            78.12276,
+            17.594863
+          ],
+          [
+            78.122755,
+            17.5955
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897176-seg12",
+        "osmId": 1261897176,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.123408,
+            17.595503
+          ],
+          [
+            78.123407,
+            17.594817
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897177-seg13",
+        "osmId": 1261897177,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.122842,
+            17.594863
+          ],
+          [
+            78.123901,
+            17.594861
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897180-seg14",
+        "osmId": 1261897180,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.122844,
+            17.594284
+          ],
+          [
+            78.122863,
+            17.593928
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897181-seg15",
+        "osmId": 1261897181,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.122863,
+            17.593928
+          ],
+          [
+            78.122906,
+            17.593856
+          ],
+          [
+            78.122934,
+            17.593696
+          ],
+          [
+            78.12332,
+            17.593557
+          ],
+          [
+            78.123779,
+            17.593445
+          ],
+          [
+            78.123959,
+            17.593519
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897182-seg16",
+        "osmId": 1261897182,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.12332,
+            17.593557
+          ],
+          [
+            78.123353,
+            17.593441
+          ],
+          [
+            78.123346,
+            17.593253
+          ],
+          [
+            78.123452,
+            17.593226
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1261897183-seg17",
+        "osmId": 1261897183,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.122863,
+            17.593928
+          ],
+          [
+            78.122792,
+            17.593889
+          ],
+          [
+            78.122797,
+            17.593545
+          ],
+          [
+            78.122806,
+            17.593226
+          ],
+          [
+            78.123117,
+            17.593256
+          ],
+          [
+            78.123346,
+            17.593253
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1458225334-seg18",
+        "osmId": 1458225334,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125272,
+            17.595087
+          ],
+          [
+            78.125043,
+            17.595086
+          ],
+          [
+            78.124967,
+            17.595088
+          ],
+          [
+            78.124828,
+            17.595092
+          ],
+          [
+            78.124811,
+            17.595096
+          ],
+          [
+            78.124801,
+            17.595124
+          ],
+          [
+            78.124791,
+            17.595899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1458225335-seg19",
+        "osmId": 1458225335,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.124967,
+            17.595088
+          ],
+          [
+            78.124965,
+            17.595897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1458225336-seg20",
+        "osmId": 1458225336,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.125043,
+            17.595086
+          ],
+          [
+            78.125046,
+            17.594475
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1458225337-seg21",
+        "osmId": 1458225337,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.124811,
+            17.595096
+          ],
+          [
+            78.123976,
+            17.595084
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1468742442-seg22",
+        "osmId": 1468742442,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.123759,
+            17.590396
+          ],
+          [
+            78.123757,
+            17.590925
+          ],
+          [
+            78.123733,
+            17.590962
+          ],
+          [
+            78.123596,
+            17.590964
+          ],
+          [
+            78.123574,
+            17.590928
+          ],
+          [
+            78.12359,
+            17.590393
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1469147209-seg23",
+        "osmId": 1469147209,
+        "name": "Campus Pathway",
+        "highway": "pedestrian",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.120877,
+            17.591991
+          ],
+          [
+            78.121559,
+            17.59199
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM-WAY-1469147211-seg24",
+        "osmId": 1469147211,
+        "name": "Campus Pathway",
+        "highway": "service",
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.121731,
+            17.59231
+          ],
+          [
+            78.121582,
+            17.592307
+          ],
+          [
+            78.121561,
+            17.592289
+          ],
+          [
+            78.121559,
+            17.59199
+          ],
+          [
+            78.121558,
+            17.591938
+          ],
+          [
+            78.121578,
+            17.591924
+          ],
+          [
+            78.121595,
+            17.591923
+          ],
+          [
+            78.122464,
+            17.591932
+          ],
+          [
+            78.122484,
+            17.59195
+          ],
+          [
+            78.12249,
+            17.59228
+          ],
+          [
+            78.122472,
+            17.592303
+          ],
+          [
+            78.122419,
+            17.592318
+          ],
+          [
+            78.121731,
+            17.59231
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "IITH-AC-001",
+        "osmWayId": 1249792332,
+        "name": "Admin Block / Hall of Fame",
+        "status": "PARTIALLY_VERIFIED",
+        "footprintAreaSqM": 1724.2,
+        "featureType": "building_footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.124549,
+              17.591843
+            ],
+            [
+              78.124458,
+              17.591699
+            ],
+            [
+              78.124267,
+              17.591707
+            ],
+            [
+              78.124283,
+              17.591571
+            ],
+            [
+              78.124422,
+              17.591518
+            ],
+            [
+              78.124438,
+              17.591321
+            ],
+            [
+              78.124557,
+              17.591324
+            ],
+            [
+              78.124613,
+              17.591457
+            ],
+            [
+              78.124816,
+              17.591472
+            ],
+            [
+              78.124812,
+              17.591571
+            ],
+            [
+              78.124692,
+              17.591616
+            ],
+            [
+              78.124649,
+              17.591851
+            ],
+            [
+              78.124549,
+              17.591843
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "IITH-AC-002",
+        "osmWayId": 1249792333,
+        "name": "Knowledge Resource Centre (KRC)",
+        "status": "VERIFIED",
+        "footprintAreaSqM": 3565.3,
+        "featureType": "building_footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.124188,
+              17.592552
+            ],
+            [
+              78.12422,
+              17.592002
+            ],
+            [
+              78.124756,
+              17.592018
+            ],
+            [
+              78.124768,
+              17.592556
+            ],
+            [
+              78.124188,
+              17.592552
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "IITH-AC-003",
+        "osmWayId": 1249792334,
+        "name": "Lecture Hall Complex (LHC)",
+        "status": "VERIFIED",
+        "footprintAreaSqM": 8308.6,
+        "featureType": "building_footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.122042,
+              17.592794
+            ],
+            [
+              78.122003,
+              17.592634
+            ],
+            [
+              78.122088,
+              17.592535
+            ],
+            [
+              78.122209,
+              17.59248
+            ],
+            [
+              78.122352,
+              17.592452
+            ],
+            [
+              78.122446,
+              17.592531
+            ],
+            [
+              78.122507,
+              17.592624
+            ],
+            [
+              78.122582,
+              17.592608
+            ],
+            [
+              78.122538,
+              17.592457
+            ],
+            [
+              78.122562,
+              17.592325
+            ],
+            [
+              78.122682,
+              17.592275
+            ],
+            [
+              78.122859,
+              17.592259
+            ],
+            [
+              78.122966,
+              17.592397
+            ],
+            [
+              78.123019,
+              17.592514
+            ],
+            [
+              78.123115,
+              17.59248
+            ],
+            [
+              78.123047,
+              17.592354
+            ],
+            [
+              78.123124,
+              17.592219
+            ],
+            [
+              78.123294,
+              17.592204
+            ],
+            [
+              78.123475,
+              17.592231
+            ],
+            [
+              78.123544,
+              17.592351
+            ],
+            [
+              78.123806,
+              17.592351
+            ],
+            [
+              78.123806,
+              17.592434
+            ],
+            [
+              78.123718,
+              17.592463
+            ],
+            [
+              78.123779,
+              17.592559
+            ],
+            [
+              78.123742,
+              17.592669
+            ],
+            [
+              78.123645,
+              17.59277
+            ],
+            [
+              78.123535,
+              17.592805
+            ],
+            [
+              78.123436,
+              17.592779
+            ],
+            [
+              78.12334,
+              17.592685
+            ],
+            [
+              78.123282,
+              17.592584
+            ],
+            [
+              78.123174,
+              17.592638
+            ],
+            [
+              78.123137,
+              17.592795
+            ],
+            [
+              78.123039,
+              17.592832
+            ],
+            [
+              78.122919,
+              17.592841
+            ],
+            [
+              78.122815,
+              17.592773
+            ],
+            [
+              78.122741,
+              17.592699
+            ],
+            [
+              78.122074,
+              17.592893
+            ],
+            [
+              78.122042,
+              17.592794
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "IITH-AC-004",
+        "osmWayId": 1252801129,
+        "name": "Department of Design (DoD)",
+        "status": "PARTIALLY_VERIFIED",
+        "footprintAreaSqM": 4104.5,
+        "featureType": "building_footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.122995,
+              17.591827
+            ],
+            [
+              78.123003,
+              17.591401
+            ],
+            [
+              78.123891,
+              17.591432
+            ],
+            [
+              78.123894,
+              17.591667
+            ],
+            [
+              78.123788,
+              17.591772
+            ],
+            [
+              78.123522,
+              17.591772
+            ],
+            [
+              78.123512,
+              17.59186
+            ],
+            [
+              78.122995,
+              17.591827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "IITH-AC-005",
+        "osmWayId": 1110938613,
+        "name": "Research Centre / Research Complex",
+        "status": "PENDING_VERIFICATION",
+        "footprintAreaSqM": 3103.6,
+        "featureType": "building_footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.124231,
+              17.594876
+            ],
+            [
+              78.124077,
+              17.594838
+            ],
+            [
+              78.123992,
+              17.594619
+            ],
+            [
+              78.124021,
+              17.594413
+            ],
+            [
+              78.124126,
+              17.594241
+            ],
+            [
+              78.124343,
+              17.594225
+            ],
+            [
+              78.124444,
+              17.594338
+            ],
+            [
+              78.124484,
+              17.594513
+            ],
+            [
+              78.124504,
+              17.594685
+            ],
+            [
+              78.124412,
+              17.594857
+            ],
+            [
+              78.124231,
+              17.594876
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

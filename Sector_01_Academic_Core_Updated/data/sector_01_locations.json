@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "sector": "Sector 01 — Central Academic Core",
+    "institute": "Indian Institute of Technology Hyderabad (IITH), Kandi, Sangareddy, Telangana 502284",
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "coordinateSystem": "Local ENU tangent plane (+X East, +Y Up, +Z South / North = -Z)",
+    "gisSource": "OpenStreetMap live Overpass API extract (© OpenStreetMap contributors, ODbL 1.0)",
+    "bounds": {
+      "minX": -216.9,
+      "maxX": 151.5,
+      "minZ": -320.4,
+      "maxZ": 143.1,
+      "centerX": -32.7,
+      "centerZ": -88.65,
+      "widthM": 368.4,
+      "depthM": 463.5
+    },
+    "generatedAt": "2027-01-01T11:32:49.978Z",
+    "missingInputFiles": [
+      "IITH_Campus360_Buildings.glb (not present in workspace)",
+      "IITH_Campus360_First_Asset_Collection.zip (not present in workspace)"
+    ],
+    "verificationCounts": {
+      "VERIFIED": 2,
+      "PARTIALLY_VERIFIED": 2,
+      "PENDING_VERIFICATION": 1
+    }
+  },
+  "locations": [
+    {
+      "id": "IITH-AC-001",
+      "name": "Admin Block / Hall of Fame",
+      "shortName": "Admin Block",
+      "kind": "building",
+      "status": "PARTIALLY_VERIFIED",
+      "lat": 17.591579,
+      "lon": 78.124546,
+      "position": {
+        "x": 87.98,
+        "y": 0,
+        "z": 79.49
+      },
+      "osmWayId": 1249792332,
+      "entranceNodeId": "ENT-IITH-OSM-1249792332"
+    },
+    {
+      "id": "IITH-AC-002",
+      "name": "Knowledge Resource Centre (KRC)",
+      "shortName": "KRC",
+      "kind": "building",
+      "status": "VERIFIED",
+      "lat": 17.592282,
+      "lon": 78.124483,
+      "position": {
+        "x": 81.23,
+        "y": 0,
+        "z": 1.71
+      },
+      "osmWayId": 1249792333,
+      "entranceNodeId": "ENT-IITH-OSM-1249792333"
+    },
+    {
+      "id": "IITH-AC-003",
+      "name": "Lecture Hall Complex (LHC)",
+      "shortName": "LHC",
+      "kind": "building",
+      "status": "VERIFIED",
+      "lat": 17.592549,
+      "lon": 78.122985,
+      "position": {
+        "x": -77.71,
+        "y": 0,
+        "z": -27.81
+      },
+      "osmWayId": 1249792334,
+      "entranceNodeId": "ENT-IITH-OSM-1249792334"
+    },
+    {
+      "id": "IITH-AC-004",
+      "name": "Department of Design (DoD)",
+      "shortName": "Design Dept.",
+      "kind": "building",
+      "status": "PARTIALLY_VERIFIED",
+      "lat": 17.591676,
+      "lon": 78.123515,
+      "position": {
+        "x": -21.45,
+        "y": 0,
+        "z": 68.78
+      },
+      "osmWayId": 1252801129,
+      "entranceNodeId": "ENT-IITH-OSM-1252801129"
+    },
+    {
+      "id": "IITH-AC-005",
+      "name": "Research Centre / Research Complex",
+      "shortName": "Research Centre",
+      "kind": "building",
+      "status": "PENDING_VERIFICATION",
+      "lat": 17.594561,
+      "lon": 78.124263,
+      "position": {
+        "x": 57.94,
+        "y": 0,
+        "z": -250.51
+      },
+      "osmWayId": 1110938613,
+      "entranceNodeId": "ENT-IITH-OSM-1110938613"
+    },
+    {
+      "id": "IITH-S01-POI-11795842629",
+      "name": "Informal Seating - Bollards",
+      "shortName": "Informal Seating - Bollards",
+      "kind": "bench",
+      "status": "VERIFIED",
+      "lat": 17.591511,
+      "lon": 78.125085,
+      "position": {
+        "x": 145.1,
+        "y": 0,
+        "z": 86.99
+      },
+      "osmNodeId": 11795842629
+    },
+    {
+      "id": "IITH-S01-POI-11795855839",
+      "name": "Informal Seating",
+      "shortName": "Informal Seating",
+      "kind": "bench",
+      "status": "VERIFIED",
+      "lat": 17.595066,
+      "lon": 78.123323,
+      "position": {
+        "x": -41.8,
+        "y": 0,
+        "z": -306.46
+      },
+      "osmNodeId": 11795855839
+    },
+    {
+      "id": "IITH-S01-POI-11795855840",
+      "name": "Formal Seating - OAT",
+      "shortName": "Formal Seating - OAT",
+      "kind": "bench",
+      "status": "VERIFIED",
+      "lat": 17.594791,
+      "lon": 78.12357,
+      "position": {
+        "x": -15.65,
+        "y": 0,
+        "z": -276.04
+      },
+      "osmNodeId": 11795855840
+    },
+    {
+      "id": "IITH-S01-POI-11795855841",
+      "name": "Formal Seating - Aphitheater",
+      "shortName": "Formal Seating - Aphitheater",
+      "kind": "bench",
+      "status": "VERIFIED",
+      "lat": 17.593781,
+      "lon": 78.122993,
+      "position": {
+        "x": -76.84,
+        "y": 0,
+        "z": -164.27
+      },
+      "osmNodeId": 11795855841
+    },
+    {
+      "id": "IITH-S01-POI-11813547552",
+      "name": "A block coffee Kiosk",
+      "shortName": "A block coffee Kiosk",
+      "kind": "cafe",
+      "status": "VERIFIED",
+      "lat": 17.594618,
+      "lon": 78.123061,
+      "position": {
+        "x": -69.6,
+        "y": 0,
+        "z": -256.84
+      },
+      "osmNodeId": 11813547552
+    },
+    {
+      "id": "IITH-S01-POI-11813556622",
+      "name": "MSME cafe",
+      "shortName": "MSME cafe",
+      "kind": "cafe",
+      "status": "VERIFIED",
+      "lat": 17.593117,
+      "lon": 78.123287,
+      "position": {
+        "x": -45.65,
+        "y": 0,
+        "z": -90.69
+      },
+      "osmNodeId": 11813556622
+    },
+    {
+      "id": "IITH-S01-POI-11813562072",
+      "name": "KRC Food Court",
+      "shortName": "KRC Food Court",
+      "kind": "fast_food",
+      "status": "VERIFIED",
+      "lat": 17.59219,
+      "lon": 78.124583,
+      "position": {
+        "x": 91.88,
+        "y": 0,
+        "z": 11.86
+      },
+      "osmNodeId": 11813562072
+    }
+  ]
+}

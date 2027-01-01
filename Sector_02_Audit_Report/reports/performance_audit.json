@@ -1,0 +1,41 @@
+{
+  "auditDate": "2027-01-01T12:32:51.549Z",
+  "combinedGlb": {
+    "file": "IITH_Sector_02_Final.glb",
+    "bytes": 1953652,
+    "kb": 1907.9,
+    "nodes": 602,
+    "meshes": 548,
+    "primitives": 548,
+    "triangles": 19096,
+    "materials": 45,
+    "uniqueMaterialNames": 1,
+    "textures": 0,
+    "images": 0,
+    "extensionsUsed": [
+      "EXT_mesh_gpu_instancing",
+      "KHR_materials_emissive_strength"
+    ]
+  },
+  "analysis": {
+    "sizeEfficiency": "1,907.9 KB (1.9 MB) is compact largely because embedded PBR textures = 0 and architectural details use lightweight instanced primitives (19,096 total triangles).",
+    "triangleCount": 19096,
+    "meshNodesInCombinedGlb": 548,
+    "materialsInCombinedGlb": 45,
+    "uniqueMaterialNames": 1,
+    "instancingExtension": [
+      "EXT_mesh_gpu_instancing",
+      "KHR_materials_emissive_strength"
+    ],
+    "drawCallEstimate": "Moderate-high (~548 meshes in final GLB; each New Hostel creates 25 mesh nodes because end-walls and roof solar panels are individual Mesh objects instead of merged/instanced).",
+    "compatibilityWarning": "EXT_mesh_gpu_instancing is used inside exported GLBs — viewers/importers without that extension (older Blender/glTF viewers) may display only 1 louver/slab/tree instance instead of all instances.",
+    "softwareGlGuard": "Present (detectSoftwareGl disables shadows and caps pixelRatio=1)."
+  },
+  "recommendations": [
+    "Assign explicit material names and bake/embed lightweight compressed textures (or KTX2/WebP) for standalone GLB portability.",
+    "Merge static non-instanced sub-meshes per building material (e.g. New Hostel end-walls, solar panels, Mess columns) to cut draw calls from ~548 to <180.",
+    "Add 2-tier LOD (far-field shell vs near-field louvers/stilt columns) if integrating Sector 02 into Full Campus mode.",
+    "Dispose all BufferGeometries on React unmount and lazy-load Sector 01 / Sector 02 / Full Campus via React.lazy() to reduce initial JS bundle.",
+    "Add an optional \"bake instances\" flag for external Blender-compatible GLB exports."
+  ]
+}

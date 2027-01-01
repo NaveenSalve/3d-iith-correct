@@ -1,0 +1,51 @@
+{
+  "title": "IITH Official HCU Hostel Inventory Reconciliation",
+  "source": "https://hostel.iith.ac.in/",
+  "discrepancyNote": "HCU homepage states \"23 hostel blocks (16 boys and 6 girls)\" — arithmetic sum 16+6=22, NOT 23. Detailed published list contains 8 girls entries and 16 boys entries, with KAPILA listed in both (23 unique names / 24 list entries).",
+  "officialGirlsNames": [
+    "Aryabhatta",
+    "Bhaskara",
+    "Maitreyi",
+    "Gargi",
+    "Kalpana Chawla",
+    "Anandi",
+    "Sarojini Naidu",
+    "Kapila (Project Staff & Interns)"
+  ],
+  "officialBoysNames": [
+    "Charaka",
+    "Susruta",
+    "Kautilya",
+    "Vyasa",
+    "Brahmagupta",
+    "Varahamihira",
+    "Ramanuja",
+    "Vivekananda",
+    "SN Bose",
+    "Ramanujan",
+    "Raman",
+    "Kalam",
+    "Bhabha",
+    "Sarabhai",
+    "Visweswaraya",
+    "Kapila (Project Staff & Interns)"
+  ],
+  "osmDataQuirks": [
+    "All 8 New Hostel OSM ways (1270804253–1270804260) contain copy-pasted tag addr:housename=\"Gargi\" despite distinct hostel names.",
+    "Ramanuja Hostel appears twice in OSM: way/1270804258 (New Hostels, 10F leaf) and way/1021365358 (Additional Hostels east, 4-vert box).",
+    "Blocks C, D, F, G in Old Hostels lack scholar names in OSM and remain mapped as Hostel Block C/D/F/G pending ground signage."
+  ],
+  "physicalBuildingsCount": 25,
+  "unmappedOfficialNames": [
+    "Charaka",
+    "Susruta",
+    "Vyasa",
+    "Brahmagupta",
+    "Vivekananda",
+    "SN Bose",
+    "Ramanujan",
+    "Kalpana Chawla",
+    "Anandi",
+    "Sarojini Naidu"
+  ]
+}

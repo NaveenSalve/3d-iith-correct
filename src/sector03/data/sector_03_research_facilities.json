@@ -1,0 +1,1255 @@
+{
+  "sector": "Sector 03",
+  "tihanWays": [
+    {
+      "id": "tihan-way-898466266",
+      "osmId": "way/898466266",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 329.29,
+          "z": -972.55
+        },
+        {
+          "x": 330.3,
+          "z": -971.24
+        },
+        {
+          "x": 329.74,
+          "z": -941.38
+        },
+        {
+          "x": 330.22,
+          "z": -917.28
+        },
+        {
+          "x": 331,
+          "z": -877.06
+        },
+        {
+          "x": 331.36,
+          "z": -847.83
+        },
+        {
+          "x": 332.14,
+          "z": -783.88
+        },
+        {
+          "x": 331.94,
+          "z": -660.74
+        },
+        {
+          "x": 332.97,
+          "z": -653.79
+        },
+        {
+          "x": 333.9,
+          "z": -649.33
+        },
+        {
+          "x": 335.83,
+          "z": -645.3
+        },
+        {
+          "x": 338.57,
+          "z": -643.19
+        },
+        {
+          "x": 342.81,
+          "z": -642.74
+        },
+        {
+          "x": 349.91,
+          "z": -642.83
+        },
+        {
+          "x": 394.7,
+          "z": -642.1
+        },
+        {
+          "x": 525.79,
+          "z": -641.99
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1021365361",
+      "osmId": "way/1021365361",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 332.14,
+          "z": -783.88
+        },
+        {
+          "x": 272.29,
+          "z": -782.08
+        },
+        {
+          "x": 254.43,
+          "z": -781.53
+        },
+        {
+          "x": 209.27,
+          "z": -780.18
+        },
+        {
+          "x": 184.64,
+          "z": -779.44
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1021365362",
+      "osmId": "way/1021365362",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 272.29,
+          "z": -782.08
+        },
+        {
+          "x": 272.31,
+          "z": -770.31
+        },
+        {
+          "x": 272.75,
+          "z": -702.29
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1144594287",
+      "osmId": "way/1144594287",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 297.78,
+          "z": -972.82
+        },
+        {
+          "x": 297.72,
+          "z": -985.24
+        },
+        {
+          "x": 297.64,
+          "z": -1006.67
+        },
+        {
+          "x": 297.76,
+          "z": -1022.85
+        },
+        {
+          "x": 297.32,
+          "z": -1110.18
+        },
+        {
+          "x": 297.05,
+          "z": -1164.72
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1261897161",
+      "osmId": "way/1261897161",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 301.06,
+          "z": -987.34
+        },
+        {
+          "x": 301.1,
+          "z": -985.36
+        },
+        {
+          "x": 301.17,
+          "z": -981.45
+        },
+        {
+          "x": 302.08,
+          "z": -979.54
+        },
+        {
+          "x": 304.47,
+          "z": -978.29
+        },
+        {
+          "x": 352.4,
+          "z": -978.74
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710398",
+      "osmId": "way/1468710398",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 329.74,
+          "z": -941.38
+        },
+        {
+          "x": 332.95,
+          "z": -941.34
+        },
+        {
+          "x": 341.73,
+          "z": -941.28
+        },
+        {
+          "x": 354.08,
+          "z": -941.18
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710401",
+      "osmId": "way/1468710401",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 184.64,
+          "z": -779.44
+        },
+        {
+          "x": 174.82,
+          "z": -776.97
+        },
+        {
+          "x": 169.45,
+          "z": -771.94
+        },
+        {
+          "x": 169.23,
+          "z": -716.29
+        },
+        {
+          "x": 171.04,
+          "z": -712.58
+        },
+        {
+          "x": 174.55,
+          "z": -711.57
+        },
+        {
+          "x": 205.08,
+          "z": -711.95
+        },
+        {
+          "x": 207.57,
+          "z": -714.33
+        },
+        {
+          "x": 208.12,
+          "z": -718.88
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710402",
+      "osmId": "way/1468710402",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 209.27,
+          "z": -780.18
+        },
+        {
+          "x": 209.02,
+          "z": -740.45
+        },
+        {
+          "x": 208.12,
+          "z": -718.88
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710403",
+      "osmId": "way/1468710403",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 272.31,
+          "z": -770.31
+        },
+        {
+          "x": 305.32,
+          "z": -772.56
+        },
+        {
+          "x": 309.75,
+          "z": -771.28
+        },
+        {
+          "x": 310.83,
+          "z": -768.75
+        },
+        {
+          "x": 311.32,
+          "z": -709.81
+        },
+        {
+          "x": 307.19,
+          "z": -704.43
+        },
+        {
+          "x": 303.05,
+          "z": -701.7
+        },
+        {
+          "x": 272.75,
+          "z": -702.29
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710404",
+      "osmId": "way/1468710404",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": -144.35,
+          "z": -1008.96
+        },
+        {
+          "x": -101.99,
+          "z": -986.4
+        },
+        {
+          "x": -82.27,
+          "z": -975.9
+        },
+        {
+          "x": -78.22,
+          "z": -973.77
+        },
+        {
+          "x": -74.01,
+          "z": -971.76
+        },
+        {
+          "x": -68.53,
+          "z": -969.98
+        },
+        {
+          "x": -62.01,
+          "z": -970.52
+        },
+        {
+          "x": 294.89,
+          "z": -972.84
+        },
+        {
+          "x": 297.78,
+          "z": -972.82
+        },
+        {
+          "x": 326.14,
+          "z": -972.57
+        },
+        {
+          "x": 329.29,
+          "z": -972.55
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710405",
+      "osmId": "way/1468710405",
+      "lanes": 3,
+      "oneway": false,
+      "points": [
+        {
+          "x": 297.72,
+          "z": -985.24
+        },
+        {
+          "x": 301.1,
+          "z": -985.36
+        },
+        {
+          "x": 305.66,
+          "z": -985.49
+        },
+        {
+          "x": 306.5,
+          "z": -986.98
+        },
+        {
+          "x": 306.49,
+          "z": -990.32
+        },
+        {
+          "x": 306.25,
+          "z": -1007.81
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710406",
+      "osmId": "way/1468710406",
+      "lanes": 3,
+      "oneway": false,
+      "points": [
+        {
+          "x": 306.25,
+          "z": -1007.81
+        },
+        {
+          "x": 306.11,
+          "z": -1073.22
+        },
+        {
+          "x": 304.74,
+          "z": -1119.02
+        },
+        {
+          "x": 304.06,
+          "z": -1141.41
+        },
+        {
+          "x": 302.46,
+          "z": -1194.78
+        },
+        {
+          "x": 302.35,
+          "z": -1198.43
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710407",
+      "osmId": "way/1468710407",
+      "lanes": 3,
+      "oneway": false,
+      "points": [
+        {
+          "x": 302.35,
+          "z": -1198.43
+        },
+        {
+          "x": 301.76,
+          "z": -1254.92
+        },
+        {
+          "x": 300.74,
+          "z": -1328.74
+        },
+        {
+          "x": 300.25,
+          "z": -1349.3
+        },
+        {
+          "x": 300.2,
+          "z": -1355.02
+        },
+        {
+          "x": 299.82,
+          "z": -1396.72
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710408",
+      "osmId": "way/1468710408",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 306.11,
+          "z": -1073.22
+        },
+        {
+          "x": 331.33,
+          "z": -1073
+        },
+        {
+          "x": 337.29,
+          "z": -1072.94
+        },
+        {
+          "x": 358.39,
+          "z": -1073.62
+        },
+        {
+          "x": 362.33,
+          "z": -1119.38
+        },
+        {
+          "x": 359.73,
+          "z": -1119.37
+        },
+        {
+          "x": 313.97,
+          "z": -1118.86
+        },
+        {
+          "x": 304.74,
+          "z": -1119.02
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710409",
+      "osmId": "way/1468710409",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 337.29,
+          "z": -1072.94
+        },
+        {
+          "x": 341.72,
+          "z": -1082.34
+        },
+        {
+          "x": 346.66,
+          "z": -1093.27
+        },
+        {
+          "x": 345.32,
+          "z": -1100.76
+        },
+        {
+          "x": 340.04,
+          "z": -1104.54
+        },
+        {
+          "x": 331.06,
+          "z": -1102.54
+        },
+        {
+          "x": 325.11,
+          "z": -1102.54
+        },
+        {
+          "x": 319.16,
+          "z": -1106.56
+        },
+        {
+          "x": 315.45,
+          "z": -1114.59
+        },
+        {
+          "x": 313.97,
+          "z": -1118.86
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710410",
+      "osmId": "way/1468710410",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 331.33,
+          "z": -1073
+        },
+        {
+          "x": 332.11,
+          "z": -1052.37
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710411",
+      "osmId": "way/1468710411",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 306.25,
+          "z": -1007.81
+        },
+        {
+          "x": 312.77,
+          "z": -1001.94
+        },
+        {
+          "x": 323.51,
+          "z": -996.31
+        },
+        {
+          "x": 331.14,
+          "z": -995.43
+        },
+        {
+          "x": 341.47,
+          "z": -998.54
+        },
+        {
+          "x": 347.89,
+          "z": -1002.67
+        },
+        {
+          "x": 352.33,
+          "z": -1006.19
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710412",
+      "osmId": "way/1468710412",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 352.01,
+          "z": -998.2
+        },
+        {
+          "x": 352.33,
+          "z": -1006.19
+        },
+        {
+          "x": 353.02,
+          "z": -1015.3
+        },
+        {
+          "x": 358.39,
+          "z": -1073.62
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710414",
+      "osmId": "way/1468710414",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 304.06,
+          "z": -1141.41
+        },
+        {
+          "x": 310.45,
+          "z": -1148.25
+        },
+        {
+          "x": 320.4,
+          "z": -1156.2
+        },
+        {
+          "x": 331.12,
+          "z": -1160.59
+        },
+        {
+          "x": 341.16,
+          "z": -1160.08
+        },
+        {
+          "x": 350.33,
+          "z": -1157.04
+        },
+        {
+          "x": 359.01,
+          "z": -1151.63
+        },
+        {
+          "x": 364.18,
+          "z": -1146.64
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710415",
+      "osmId": "way/1468710415",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 301.76,
+          "z": -1254.92
+        },
+        {
+          "x": 346.77,
+          "z": -1255.18
+        },
+        {
+          "x": 374.77,
+          "z": -1255.34
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710418",
+      "osmId": "way/1468710418",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 302.46,
+          "z": -1194.78
+        },
+        {
+          "x": 347.63,
+          "z": -1176.09
+        },
+        {
+          "x": 365.7,
+          "z": -1168.86
+        },
+        {
+          "x": 364.18,
+          "z": -1146.64
+        },
+        {
+          "x": 362.33,
+          "z": -1119.38
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710420",
+      "osmId": "way/1468710420",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 374.77,
+          "z": -1255.34
+        },
+        {
+          "x": 370.37,
+          "z": -1217.24
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710421",
+      "osmId": "way/1468710421",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 374.77,
+          "z": -1255.34
+        },
+        {
+          "x": 388.6,
+          "z": -1329.57
+        },
+        {
+          "x": 361.77,
+          "z": -1332.3
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710422",
+      "osmId": "way/1468710422",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 347.63,
+          "z": -1176.09
+        },
+        {
+          "x": 346.67,
+          "z": -1250.14
+        },
+        {
+          "x": 346.77,
+          "z": -1255.18
+        },
+        {
+          "x": 346.71,
+          "z": -1261.69
+        },
+        {
+          "x": 346.04,
+          "z": -1312.88
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710423",
+      "osmId": "way/1468710423",
+      "lanes": 2,
+      "oneway": true,
+      "points": [
+        {
+          "x": 335.37,
+          "z": -1316.01
+        },
+        {
+          "x": 331.41,
+          "z": -1319.99
+        },
+        {
+          "x": 329.01,
+          "z": -1325.06
+        },
+        {
+          "x": 328.42,
+          "z": -1330.64
+        },
+        {
+          "x": 329.63,
+          "z": -1335.86
+        },
+        {
+          "x": 332.43,
+          "z": -1340.43
+        },
+        {
+          "x": 336.55,
+          "z": -1343.89
+        },
+        {
+          "x": 341.56,
+          "z": -1345.87
+        },
+        {
+          "x": 344.19,
+          "z": -1346.02
+        },
+        {
+          "x": 346.93,
+          "z": -1346.18
+        },
+        {
+          "x": 352.13,
+          "z": -1344.77
+        },
+        {
+          "x": 356.62,
+          "z": -1341.82
+        },
+        {
+          "x": 359.93,
+          "z": -1337.59
+        },
+        {
+          "x": 361.77,
+          "z": -1332.3
+        },
+        {
+          "x": 361.75,
+          "z": -1326.69
+        },
+        {
+          "x": 359.86,
+          "z": -1321.41
+        },
+        {
+          "x": 356.33,
+          "z": -1317.05
+        },
+        {
+          "x": 351.53,
+          "z": -1314.08
+        },
+        {
+          "x": 346.04,
+          "z": -1312.88
+        },
+        {
+          "x": 340.43,
+          "z": -1313.54
+        },
+        {
+          "x": 335.37,
+          "z": -1316.01
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710424",
+      "osmId": "way/1468710424",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 300.74,
+          "z": -1328.74
+        },
+        {
+          "x": 328.42,
+          "z": -1330.64
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710425",
+      "osmId": "way/1468710425",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 344.19,
+          "z": -1346.02
+        },
+        {
+          "x": 343.66,
+          "z": -1371.6
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1468710426",
+      "osmId": "way/1468710426",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 300.25,
+          "z": -1349.3
+        },
+        {
+          "x": 308.72,
+          "z": -1356.77
+        },
+        {
+          "x": 315.69,
+          "z": -1361.59
+        },
+        {
+          "x": 327.69,
+          "z": -1368.59
+        },
+        {
+          "x": 335.06,
+          "z": -1370.88
+        },
+        {
+          "x": 343.66,
+          "z": -1371.6
+        },
+        {
+          "x": 351.11,
+          "z": -1370.98
+        },
+        {
+          "x": 362.41,
+          "z": -1368.6
+        },
+        {
+          "x": 373.25,
+          "z": -1363.17
+        },
+        {
+          "x": 383.42,
+          "z": -1354.47
+        },
+        {
+          "x": 387.02,
+          "z": -1350.89
+        },
+        {
+          "x": 389.61,
+          "z": -1346.32
+        },
+        {
+          "x": 389.9,
+          "z": -1339.55
+        },
+        {
+          "x": 388.6,
+          "z": -1329.57
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1476557861",
+      "osmId": "way/1476557861",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 367.11,
+          "z": -1183.66
+        },
+        {
+          "x": 365.7,
+          "z": -1168.86
+        }
+      ]
+    },
+    {
+      "id": "tihan-way-1476810047",
+      "osmId": "way/1476810047",
+      "lanes": 2,
+      "oneway": false,
+      "points": [
+        {
+          "x": 370.37,
+          "z": -1217.24
+        },
+        {
+          "x": 367.11,
+          "z": -1183.66
+        }
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "IITH-S03-TIHAN-TRACK",
+      "name": "TiHAN Autonomous Vehicle Test Track",
+      "type": "test_track",
+      "subzone": "RESEARCH_TIHAN",
+      "restricted": true,
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 334,
+        "y": 0,
+        "z": -1165
+      },
+      "source": "30 OSM highway ways (way/898466266, 1468710398..1468710426, 1476557861, 1476810047)",
+      "notes": "Exact 30-segment autonomous proving circuit with 3-lane straightaway, signalized junctions, urban intersections, and 33.4 m roundabout loop (way/1468710423)."
+    },
+    {
+      "id": "IITH-S03-TIHAN-DRONE-PAD",
+      "name": "TiHAN Vertiport & Heavy-Payload Drone Pad",
+      "type": "drone_vertiport",
+      "subzone": "RESEARCH_TIHAN",
+      "restricted": true,
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 420,
+        "y": 0,
+        "z": -1148
+      },
+      "footprint": [
+        {
+          "x": 401,
+          "z": -1167
+        },
+        {
+          "x": 439,
+          "z": -1167
+        },
+        {
+          "x": 439,
+          "z": -1129
+        },
+        {
+          "x": 401,
+          "z": -1129
+        }
+      ],
+      "source": "tihan.iith.ac.in/Dronetechnologyprogram.html + heavypayload.jpg",
+      "notes": "Reinforced concrete H-pad / vertiport apron east of Hangar; no separate OSM polygon."
+    },
+    {
+      "id": "IITH-S03-TIHAN-RUNWAY",
+      "name": "TiHAN UAV Takeoff & Landing Strip",
+      "type": "drone_runway",
+      "subzone": "RESEARCH_TIHAN",
+      "restricted": true,
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 424,
+        "y": 0,
+        "z": -1248
+      },
+      "footprint": [
+        {
+          "x": 415,
+          "z": -1307
+        },
+        {
+          "x": 433,
+          "z": -1307
+        },
+        {
+          "x": 433,
+          "z": -1189
+        },
+        {
+          "x": 415,
+          "z": -1189
+        }
+      ],
+      "source": "tihan.iith.ac.in/infrastructure.html",
+      "notes": "Dedicated small-scale UAV test strip (~118 m × 18 m); explicitly NOT an airport runway."
+    },
+    {
+      "id": "IITH-S03-TIHAN-RAIN",
+      "name": "TiHAN Rainfall Simulator Gantry",
+      "type": "rainfall_simulator",
+      "subzone": "RESEARCH_TIHAN",
+      "restricted": true,
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 304,
+        "y": 0,
+        "z": -1195
+      },
+      "source": "tihan.iith.ac.in/infrastructure.html + testtrack.jpg",
+      "notes": "Overhead weather-emulation sprinkler truss straddling the 3-lane straightaway (way/1468710406)."
+    },
+    {
+      "id": "POI-TIHAN-MAKER",
+      "name": "Maker & Mobility Lab",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-TIHAN-MAIN",
+      "position": {
+        "x": 226,
+        "y": 3,
+        "z": -935
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TIHAN-DRONA",
+      "name": "DROna Drone Lab",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-TIHAN-HANGAR",
+      "position": {
+        "x": 405,
+        "y": 3,
+        "z": -1036
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TIHAN-EVTOL",
+      "name": "eVTOL Propulsion Lab",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-TIHAN-HANGAR",
+      "position": {
+        "x": 418,
+        "y": 3,
+        "z": -1048
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TIHAN-AAM",
+      "name": "Advanced Air Mobility Lab",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-TIHAN-HANGAR",
+      "position": {
+        "x": 422,
+        "y": 3,
+        "z": -1034
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TIHAN-EDGE",
+      "name": "Edge Cloud Lab",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-TIHAN-MAIN",
+      "position": {
+        "x": 245,
+        "y": 3,
+        "z": -930
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TIHAN-CV2X",
+      "name": "C-V2X Smart Pole & RSU Corridor",
+      "type": "roadside_poi",
+      "parentId": "IITH-S03-TIHAN-TRACK",
+      "position": {
+        "x": 304,
+        "y": 4,
+        "z": -1095
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TIHAN-WINDSHAPER",
+      "name": "Wind Shaper Facility",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-TIHAN-HANGAR",
+      "position": {
+        "x": 400,
+        "y": 3,
+        "z": -1050
+      },
+      "verificationStatus": "PENDING_VERIFICATION",
+      "source": "tihan.iith.ac.in"
+    },
+    {
+      "id": "POI-TRP-LABS-DRY",
+      "name": "TRP Dry Research Labs (16 official / 27 brief)",
+      "type": "interior_poi",
+      "parentId": "IITH-OSM-1110938615",
+      "position": {
+        "x": -412,
+        "y": 8,
+        "z": 366
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "trp.iith.ac.in"
+    },
+    {
+      "id": "POI-TRP-LABS-WET",
+      "name": "TRP Wet Research Labs (16 official / 20 brief)",
+      "type": "interior_poi",
+      "parentId": "IITH-OSM-1110938615",
+      "position": {
+        "x": -372,
+        "y": 8,
+        "z": 366
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "trp.iith.ac.in"
+    },
+    {
+      "id": "POI-TRP-SEMINAR",
+      "name": "TRP Seminar & Conference Suite",
+      "type": "interior_poi",
+      "parentId": "IITH-OSM-1110938615",
+      "position": {
+        "x": -392,
+        "y": 4,
+        "z": 388
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "TRP Brochure May 2024"
+    },
+    {
+      "id": "POI-SNCC-BADMINTON",
+      "name": "Indoor Badminton Courts (SNCC)",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-SNCC-GYM-1",
+      "position": {
+        "x": -41,
+        "y": 4,
+        "z": -1126
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "sports.iith.ac.in"
+    },
+    {
+      "id": "POI-SNCC-SQUASH",
+      "name": "Indoor Squash Courts (SNCC)",
+      "type": "interior_poi",
+      "parentId": "IITH-S03-SNCC-GYM-2",
+      "position": {
+        "x": -41,
+        "y": 4,
+        "z": -1064
+      },
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "source": "sports.iith.ac.in"
+    }
+  ]
+}

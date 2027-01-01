@@ -1,0 +1,21 @@
+{
+  "messA": {
+    "id": "IITH-DIN-MESS-A",
+    "osmWayId": 742763407,
+    "bboxM": [
+      73.9,
+      43.2
+    ],
+    "change": "Added south-facing entrance portico canopy & north rooftop exhaust units."
+  },
+  "messB": {
+    "id": "IITH-DIN-MESS-B",
+    "osmWayId": 1214028278,
+    "bboxM": [
+      68.2,
+      35.1
+    ],
+    "change": "Added north-facing entrance portico canopy & south rooftop exhaust units."
+  },
+  "status": "PARTIALLY_VERIFIED (distinct orientation & equipment; exact facade photos pending)."
+}

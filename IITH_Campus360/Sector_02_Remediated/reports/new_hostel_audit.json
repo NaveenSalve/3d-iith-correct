@@ -1,0 +1,71 @@
+{
+  "count": 8,
+  "osmCopyPasteDefect": "All 8 ways (1270804253–1270804260) contain addr:housename=\"Gargi\".",
+  "heightFinding": "OSM explicitly tags building:levels=10 (34.5 m). Historical GMP design literature describes G+6 leaf blocks. Kept 10F per OSM tags and honestly downgraded all 8 blocks to PARTIALLY_VERIFIED until per-block signage & exterior height photos confirm exact built floor counts.",
+  "blocks": [
+    {
+      "id": "IITH-RES-NEW-01",
+      "name": "Raman Hostel",
+      "osmWayId": 1270804257,
+      "areaSqM": 840.6,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-02",
+      "name": "Ramanuja Hostel",
+      "osmWayId": 1270804258,
+      "areaSqM": 840.9,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-03",
+      "name": "Kalam Hostel",
+      "osmWayId": 1270804256,
+      "areaSqM": 841,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-04",
+      "name": "New Hostel 1",
+      "osmWayId": 1270804259,
+      "areaSqM": 840.8,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-05",
+      "name": "Sarabhai Hostel",
+      "osmWayId": 1270804255,
+      "areaSqM": 840.4,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-06",
+      "name": "New Hostel 2",
+      "osmWayId": 1270804260,
+      "areaSqM": 840.4,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-07",
+      "name": "Visweswaraya Hostel",
+      "osmWayId": 1270804253,
+      "areaSqM": 840.7,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "IITH-RES-NEW-08",
+      "name": "Bhabha Hostel",
+      "osmWayId": 1270804254,
+      "areaSqM": 840.6,
+      "floors": 10,
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

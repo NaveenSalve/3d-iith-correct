@@ -1,0 +1,9 @@
+{
+  "buildingsTotal": 27,
+  "nodesInsideBuildings": 0,
+  "edgesCrossingBuildings": 0,
+  "benchesInsideBuildings": 0,
+  "hcuOverlapWithOldGym": false,
+  "nescafeOffsetFromOsmM": 0,
+  "validationPassed": true
+}

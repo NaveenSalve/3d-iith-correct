@@ -1,0 +1,1297 @@
+{
+  "auditDate": "2027-01-01T12:32:51.533Z",
+  "mode": "AUDIT_ONLY_NO_MODIFICATIONS",
+  "browserExecutionStatus": {
+    "headlessBrowserAvailable": false,
+    "reason": "Neither chromium, google-chrome, nor playwright is installed in this Linux container.",
+    "verificationPerformed": [
+      "Static React/TypeScript/Three.js source inspection",
+      "GLB binary magic/JSON chunk parsing across all 34 exported GLBs",
+      "Live OSM raw extract (/tmp/iith_osm_raw.json) cross-reference",
+      "Walk graph A* pathfinding & polygon collision geometry tests",
+      "Vite production build & tsc --noEmit verification (prior turn intact)",
+      "Programmatic pure-Node CAD/GIS raster PNG audit diagrams"
+    ]
+  },
+  "totals": {
+    "exportedGlbFiles": 34,
+    "totalGlbDiskBytes": 3929800,
+    "combinedFinalGlb": {
+      "file": "IITH_Sector_02_Final.glb",
+      "bytes": 1953652,
+      "kb": 1907.9,
+      "nodes": 602,
+      "meshes": 548,
+      "primitives": 548,
+      "triangles": 19096,
+      "materials": 45,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing",
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "physicalBuildingsModelled": 25,
+    "hcuMarker": 1,
+    "hostelCircleHub": 1,
+    "foodAndServicePois": 9,
+    "roadsAndPathsSegments": 78,
+    "benches": 14,
+    "walkGraphNodes": 46,
+    "walkGraphEdges": 46
+  },
+  "buildings": [
+    {
+      "id": "IITH-RES-NEW-01",
+      "name": "Raman Hostel",
+      "shortName": "Raman",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-01.glb",
+      "geometryGroup": "IITH-RES-NEW-01_Raman",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.6,
+      "dimensionsM": {
+        "width": 52.74,
+        "depth": 27.13,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.6,
+      "positionENU": {
+        "x": -35.23,
+        "y": 0,
+        "z": -793.83
+      },
+      "coordinatesWGS84": {
+        "lat": 17.59947,
+        "lon": 78.123385
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804257,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "Raman Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-NEW-02",
+      "name": "Ramanuja Hostel",
+      "shortName": "Ramanuja",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-02.glb",
+      "geometryGroup": "IITH-RES-NEW-02_Ramanuja",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.6,
+      "dimensionsM": {
+        "width": 27.24,
+        "depth": 52.4,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.9,
+      "positionENU": {
+        "x": -83.77,
+        "y": 0,
+        "z": -789.51
+      },
+      "coordinatesWGS84": {
+        "lat": 17.599431,
+        "lon": 78.122928
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804258,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "Ramanuja Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "DUPLICATE_NAME_IN_OSM (Ramanuja Hostel)"
+    },
+    {
+      "id": "IITH-RES-NEW-03",
+      "name": "Kalam Hostel",
+      "shortName": "Kalam",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-03.glb",
+      "geometryGroup": "IITH-RES-NEW-03_Kalam",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.6,
+      "dimensionsM": {
+        "width": 27.97,
+        "depth": 53.18,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 841,
+      "positionENU": {
+        "x": -20.71,
+        "y": 0,
+        "z": -743.08
+      },
+      "coordinatesWGS84": {
+        "lat": 17.599011,
+        "lon": 78.123522
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804256,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "Kalam Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-NEW-04",
+      "name": "New Hostel 1",
+      "shortName": "New Hostel 1",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-04.glb",
+      "geometryGroup": "IITH-RES-NEW-04_New_Hostel_1",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.5,
+      "dimensionsM": {
+        "width": 30.63,
+        "depth": 51.91,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.8,
+      "positionENU": {
+        "x": -118.94,
+        "y": 0,
+        "z": -741.37
+      },
+      "coordinatesWGS84": {
+        "lat": 17.598996,
+        "lon": 78.122596
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804259,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "New Hostel 1"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-NEW-05",
+      "name": "Sarabhai Hostel",
+      "shortName": "Sarabhai",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-05.glb",
+      "geometryGroup": "IITH-RES-NEW-05_Sarabhai",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.6,
+      "dimensionsM": {
+        "width": 52.74,
+        "depth": 27.13,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.4,
+      "positionENU": {
+        "x": -74.75,
+        "y": 0,
+        "z": -725.66
+      },
+      "coordinatesWGS84": {
+        "lat": 17.598854,
+        "lon": 78.123013
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804255,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "Sarabhai Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-NEW-06",
+      "name": "New Hostel 2",
+      "shortName": "New Hostel 2",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-06.glb",
+      "geometryGroup": "IITH-RES-NEW-06_New_Hostel_2",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.6,
+      "dimensionsM": {
+        "width": 30.94,
+        "depth": 51.87,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.4,
+      "positionENU": {
+        "x": -158.33,
+        "y": 0,
+        "z": -696.51
+      },
+      "coordinatesWGS84": {
+        "lat": 17.59859,
+        "lon": 78.122225
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804260,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "New Hostel 2"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-NEW-07",
+      "name": "Visweswaraya Hostel",
+      "shortName": "Visweswaraya",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-07.glb",
+      "geometryGroup": "IITH-RES-NEW-07_Visweswaraya",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.5,
+      "dimensionsM": {
+        "width": 52.75,
+        "depth": 27.14,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.7,
+      "positionENU": {
+        "x": -110.05,
+        "y": 0,
+        "z": -687.58
+      },
+      "coordinatesWGS84": {
+        "lat": 17.59851,
+        "lon": 78.12268
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804253,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "Vishveshwaraiah Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-NEW-08",
+      "name": "Bhabha Hostel",
+      "shortName": "Bhabha",
+      "cluster": "new_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/new_hostels/iith-res-new-08.glb",
+      "geometryGroup": "IITH-RES-NEW-08_Bhabha",
+      "meshes": 25,
+      "triangles": 798,
+      "materials": 8,
+      "texturesEmbedded": 0,
+      "glbKb": 100.5,
+      "dimensionsM": {
+        "width": 52.74,
+        "depth": 27.12,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 840.6,
+      "positionENU": {
+        "x": -40.01,
+        "y": 0,
+        "z": -687.39
+      },
+      "coordinatesWGS84": {
+        "lat": 17.598508,
+        "lon": 78.12334
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 1270804254,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "10",
+        "name": "Bhabha Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific floor-count verification vs Phase-1 6F GMP literature",
+        "Real exterior stair/entry door positions",
+        "Embedded GLB PBR textures"
+      ],
+      "duplicateFlag": "OSM_TAG_COPY_PASTE (addr:housename=\"Gargi\" across all 8 ways)"
+    },
+    {
+      "id": "IITH-RES-OLD-01",
+      "name": "Aryabhatta Hostel",
+      "shortName": "Aryabhatta",
+      "cluster": "old_hostels",
+      "category": "Girls/Old Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-01.glb",
+      "geometryGroup": "IITH-RES-OLD-01_Aryabhatta",
+      "meshes": 7,
+      "triangles": 320,
+      "materials": 5,
+      "texturesEmbedded": 0,
+      "glbKb": 38.1,
+      "dimensionsM": {
+        "width": 24.05,
+        "depth": 49.16,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 715.7,
+      "positionENU": {
+        "x": 188.32,
+        "y": 0,
+        "z": -591.27
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597639,
+        "lon": 78.125492
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764799,
+      "osmTags": {
+        "building": "yes",
+        "guest_house": "hostel",
+        "internet_access": "yes",
+        "name": "Aryabhatta Hostel",
+        "operator": "IIT H",
+        "tourism": "hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-02",
+      "name": "Bhaskara Hostel",
+      "shortName": "Bhaskara",
+      "cluster": "old_hostels",
+      "category": "Girls/Old Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-02.glb",
+      "geometryGroup": "IITH-RES-OLD-02_Bhaskara",
+      "meshes": 7,
+      "triangles": 320,
+      "materials": 5,
+      "texturesEmbedded": 0,
+      "glbKb": 38.5,
+      "dimensionsM": {
+        "width": 54.05,
+        "depth": 28.3,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 895.4,
+      "positionENU": {
+        "x": 247.15,
+        "y": 0,
+        "z": -601.96
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597736,
+        "lon": 78.126046
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764800,
+      "osmTags": {
+        "building": "yes",
+        "guest_house": "hostel",
+        "internet_access": "yes",
+        "name": "Bhaskara Hostel",
+        "operator": "IITH",
+        "tourism": "hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-03",
+      "name": "Hostel Block C",
+      "shortName": "Block C",
+      "cluster": "old_hostels",
+      "category": "Old Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-03.glb",
+      "geometryGroup": "IITH-RES-OLD-03_Block_C",
+      "meshes": 8,
+      "triangles": 332,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 40.3,
+      "dimensionsM": {
+        "width": 27.32,
+        "depth": 50.3,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 851.9,
+      "positionENU": {
+        "x": 296.34,
+        "y": 0,
+        "z": -592.82
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597653,
+        "lon": 78.12651
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764801,
+      "osmTags": {
+        "building": "yes",
+        "guest_house": "hostel",
+        "internet_access": "yes",
+        "name": "HOSTEL BLOCK C",
+        "operator": "IIT H",
+        "tourism": "hostel"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-04",
+      "name": "Hostel Block D",
+      "shortName": "Block D",
+      "cluster": "old_hostels",
+      "category": "Old Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-04.glb",
+      "geometryGroup": "IITH-RES-OLD-04_Block_D",
+      "meshes": 8,
+      "triangles": 332,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 40.3,
+      "dimensionsM": {
+        "width": 51.08,
+        "depth": 26.65,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 868.8,
+      "positionENU": {
+        "x": 350.07,
+        "y": 0,
+        "z": -603.96
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597754,
+        "lon": 78.127016
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764802,
+      "osmTags": {
+        "building": "yes",
+        "guest_house": "hostel",
+        "internet_access": "yes",
+        "name": "HOSTEL BLOCK D",
+        "operator": "IITH",
+        "tourism": "hostel"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-05",
+      "name": "Kautilya Block (Block E)",
+      "shortName": "Kautilya",
+      "cluster": "old_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-05.glb",
+      "geometryGroup": "IITH-RES-OLD-05_Kautilya",
+      "meshes": 7,
+      "triangles": 320,
+      "materials": 5,
+      "texturesEmbedded": 0,
+      "glbKb": 38.4,
+      "dimensionsM": {
+        "width": 28.6,
+        "depth": 50.27,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 907.1,
+      "positionENU": {
+        "x": 358.91,
+        "y": 0,
+        "z": -549.33
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597261,
+        "lon": 78.1271
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764806,
+      "osmTags": {
+        "addr:city": "Kandi",
+        "addr:housenumber": "Block E",
+        "addr:postcode": "502285",
+        "addr:street": "Main road IITH",
+        "building": "dormitory",
+        "building:levels": "6",
+        "name": "Kautilya Block",
+        "tourism": "hostel",
+        "wheelchair": "yes"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-06",
+      "name": "Hostel Block F",
+      "shortName": "Block F",
+      "cluster": "old_hostels",
+      "category": "Old Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-06.glb",
+      "geometryGroup": "IITH-RES-OLD-06_Block_F",
+      "meshes": 8,
+      "triangles": 332,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 40.3,
+      "dimensionsM": {
+        "width": 54.08,
+        "depth": 27.74,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 806,
+      "positionENU": {
+        "x": 298.23,
+        "y": 0,
+        "z": -545.74
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597228,
+        "lon": 78.126528
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764805,
+      "osmTags": {
+        "building": "yes",
+        "guest_house": "hostel",
+        "internet_access": "no",
+        "name": "HOSTEL BLOCK F",
+        "operator": "IIT H",
+        "tourism": "hostel"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-07",
+      "name": "Hostel Block G",
+      "shortName": "Block G",
+      "cluster": "old_hostels",
+      "category": "Old Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-07.glb",
+      "geometryGroup": "IITH-RES-OLD-07_Block_G",
+      "meshes": 8,
+      "triangles": 332,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 40.4,
+      "dimensionsM": {
+        "width": 28.46,
+        "depth": 52.64,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 899.2,
+      "positionENU": {
+        "x": 252.41,
+        "y": 0,
+        "z": -555.71
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597318,
+        "lon": 78.126096
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764804,
+      "osmTags": {
+        "building": "yes",
+        "guest_house": "hostel",
+        "internet_access": "yes",
+        "name": "HOSTEL BLOCK G",
+        "operator": "IIT H",
+        "tourism": "hostel"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-OLD-08",
+      "name": "Varahamihira Hostel (Block H)",
+      "shortName": "Varahamihira",
+      "cluster": "old_hostels",
+      "category": "Boys Hostel",
+      "glbFile": "models/old_hostels/iith-res-old-08.glb",
+      "geometryGroup": "IITH-RES-OLD-08_Varahamihira",
+      "meshes": 7,
+      "triangles": 320,
+      "materials": 5,
+      "texturesEmbedded": 0,
+      "glbKb": 38.4,
+      "dimensionsM": {
+        "width": 53.22,
+        "depth": 28.01,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 782.2,
+      "positionENU": {
+        "x": 203.6,
+        "y": 0,
+        "z": -542.5
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597199,
+        "lon": 78.125636
+      },
+      "polygonVertexCount": 16,
+      "osmWayId": 742764803,
+      "osmTags": {
+        "addr:housename": "H Block Varahamihira",
+        "building": "dormitory",
+        "building:levels": "6",
+        "name": "Varahamihra Hostel"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-GIRLS-01",
+      "name": "Maitreyi Hostel (Block I)",
+      "shortName": "Maitreyi",
+      "cluster": "old_girls_hostels",
+      "category": "Girls Hostel",
+      "glbFile": "models/old_girls_hostels/iith-res-girls-01.glb",
+      "geometryGroup": "IITH-RES-GIRLS-01_Maitreyi",
+      "meshes": 6,
+      "triangles": 552,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 59.7,
+      "dimensionsM": {
+        "width": 52.2,
+        "depth": 27.67,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 878.1,
+      "positionENU": {
+        "x": 211.67,
+        "y": 0,
+        "z": -434.02
+      },
+      "coordinatesWGS84": {
+        "lat": 17.596219,
+        "lon": 78.125712
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 742763426,
+      "osmTags": {
+        "addr:housename": "Maithreyi",
+        "building": "college",
+        "building:levels": "6",
+        "name": "Girls Hostel Block I - maitreyi"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-GIRLS-02",
+      "name": "Gargi Hostel (Block J)",
+      "shortName": "Gargi",
+      "cluster": "old_girls_hostels",
+      "category": "Girls Hostel",
+      "glbFile": "models/old_girls_hostels/iith-res-girls-02.glb",
+      "geometryGroup": "IITH-RES-GIRLS-02_Gargi",
+      "meshes": 6,
+      "triangles": 552,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 59.7,
+      "dimensionsM": {
+        "width": 52.58,
+        "depth": 27.29,
+        "height": 21.3,
+        "floors": 6
+      },
+      "footprintAreaSqM": 840.5,
+      "positionENU": {
+        "x": 222.11,
+        "y": 0,
+        "z": -393.08
+      },
+      "coordinatesWGS84": {
+        "lat": 17.595849,
+        "lon": 78.12581
+      },
+      "polygonVertexCount": 28,
+      "osmWayId": 742763425,
+      "osmTags": {
+        "addr:housename": "Gargi",
+        "building": "college",
+        "building:levels": "6",
+        "name": "Girls Hostel Block J ( gargi )"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-ADD-01",
+      "name": "Kapila Block (Project Staff & Interns)",
+      "shortName": "Kapila",
+      "cluster": "additional_hostels",
+      "category": "Shared / Staff Hostel",
+      "glbFile": "models/additional_hostels/iith-res-add-01.glb",
+      "geometryGroup": "IITH-RES-ADD-01_Kapila",
+      "meshes": 10,
+      "triangles": 118,
+      "materials": 4,
+      "texturesEmbedded": 0,
+      "glbKb": 19,
+      "dimensionsM": {
+        "width": 126.24,
+        "depth": 127.04,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 13711.6,
+      "positionENU": {
+        "x": 230.41,
+        "y": 0,
+        "z": -862.73
+      },
+      "coordinatesWGS84": {
+        "lat": 17.600092,
+        "lon": 78.125889
+      },
+      "polygonVertexCount": 6,
+      "osmWayId": 1021365360,
+      "osmTags": {
+        "building": "yes",
+        "name": "Kapila Block",
+        "tourism": "hostel"
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "missingComponents": [
+        "Actual surveyed wing polygons inside 13,711.6 m² compound"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-RES-ADD-02",
+      "name": "Ramanuja Hostel (East Compound Footprint)",
+      "shortName": "Ramanuja (E)",
+      "cluster": "additional_hostels",
+      "category": "Additional Hostel",
+      "glbFile": "models/additional_hostels/iith-res-add-02.glb",
+      "geometryGroup": "IITH-RES-ADD-02_Ramanuja_(E)",
+      "meshes": 2,
+      "triangles": 20,
+      "materials": 2,
+      "texturesEmbedded": 0,
+      "glbKb": 3.3,
+      "dimensionsM": {
+        "width": 30.86,
+        "depth": 59.09,
+        "height": 34.5,
+        "floors": 10
+      },
+      "footprintAreaSqM": 1710.3,
+      "positionENU": {
+        "x": 292.91,
+        "y": 0,
+        "z": -737.4
+      },
+      "coordinatesWGS84": {
+        "lat": 17.59896,
+        "lon": 78.126478
+      },
+      "polygonVertexCount": 4,
+      "osmWayId": 1021365358,
+      "osmTags": {
+        "building": "yes",
+        "name": "Ramanuja Hostel",
+        "tourism": "hostel"
+      },
+      "status": "PENDING_VERIFICATION",
+      "missingComponents": [
+        "Ground-truth verification (duplicates Ramanuja Hostel name)"
+      ],
+      "duplicateFlag": "DUPLICATE_NAME_IN_OSM (Ramanuja Hostel)"
+    },
+    {
+      "id": "IITH-DIN-MESS-A",
+      "name": "Mess A — Old Hostel Mess",
+      "shortName": "Mess A",
+      "cluster": "mess_a",
+      "category": "Dining Hall",
+      "glbFile": "models/mess_a/iith-din-mess-a.glb",
+      "geometryGroup": "IITH-DIN-MESS-A_Mess_A",
+      "meshes": 9,
+      "triangles": 128,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 21.5,
+      "dimensionsM": {
+        "width": 74.38,
+        "depth": 43.29,
+        "height": 8.1,
+        "floors": 2
+      },
+      "footprintAreaSqM": 3095.5,
+      "positionENU": {
+        "x": 206.01,
+        "y": 0,
+        "z": -668.02
+      },
+      "coordinatesWGS84": {
+        "lat": 17.598333,
+        "lon": 78.125659
+      },
+      "polygonVertexCount": 4,
+      "osmWayId": 742763407,
+      "osmTags": {
+        "addr:city": "Kandi",
+        "addr:housenumber": "Old Hostel Mess",
+        "addr:street": "IIT Hyderabad",
+        "amenity": "food_court",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Old Hostel Mess",
+        "opening_hours": "Mo-Su,PH 07:30-22:00"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Distinct Mess A vs Mess B roof & entrance architecture (currently identical template)"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-DIN-MESS-B",
+      "name": "Mess B — New Hostel Mess",
+      "shortName": "Mess B",
+      "cluster": "mess_b",
+      "category": "Dining Hall",
+      "glbFile": "models/mess_b/iith-din-mess-b.glb",
+      "geometryGroup": "IITH-DIN-MESS-B_Mess_B",
+      "meshes": 9,
+      "triangles": 128,
+      "materials": 6,
+      "texturesEmbedded": 0,
+      "glbKb": 21.5,
+      "dimensionsM": {
+        "width": 68.21,
+        "depth": 35.29,
+        "height": 8.1,
+        "floors": 2
+      },
+      "footprintAreaSqM": 2217.7,
+      "positionENU": {
+        "x": -104.25,
+        "y": 0,
+        "z": -619.27
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597892,
+        "lon": 78.122735
+      },
+      "polygonVertexCount": 4,
+      "osmWayId": 1214028278,
+      "osmTags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "New Hostel Mess"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Distinct Mess A vs Mess B roof & entrance architecture (currently identical template)"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-AMN-TINKERS",
+      "name": "Tinker's Lab",
+      "shortName": "Tinker's Lab",
+      "cluster": "old_hostels",
+      "category": "Amenity",
+      "glbFile": "models/old_hostels/iith-amn-tinkers.glb",
+      "geometryGroup": "IITH-AMN-TINKERS_Tinker's_Lab",
+      "meshes": 4,
+      "triangles": 48,
+      "materials": 4,
+      "texturesEmbedded": 0,
+      "glbKb": 8.9,
+      "dimensionsM": {
+        "width": 15.65,
+        "depth": 15,
+        "height": 4.8,
+        "floors": 1
+      },
+      "footprintAreaSqM": 202.5,
+      "positionENU": {
+        "x": 221.97,
+        "y": 0,
+        "z": -572.2
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597467,
+        "lon": 78.125809
+      },
+      "polygonVertexCount": 4,
+      "osmWayId": 742764807,
+      "osmTags": {
+        "building": "yes",
+        "name": "TINKER'S LAB"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-AMN-REC",
+      "name": "Hostel Recreation Room",
+      "shortName": "Rec Room",
+      "cluster": "old_hostels",
+      "category": "Amenity",
+      "glbFile": "models/old_hostels/iith-amn-rec.glb",
+      "geometryGroup": "IITH-AMN-REC_Rec_Room",
+      "meshes": 4,
+      "triangles": 48,
+      "materials": 4,
+      "texturesEmbedded": 0,
+      "glbKb": 8.9,
+      "dimensionsM": {
+        "width": 14.23,
+        "depth": 14.14,
+        "height": 8.1,
+        "floors": 2
+      },
+      "footprintAreaSqM": 187.6,
+      "positionENU": {
+        "x": 217.06,
+        "y": 0,
+        "z": -593.28
+      },
+      "coordinatesWGS84": {
+        "lat": 17.597658,
+        "lon": 78.125763
+      },
+      "polygonVertexCount": 4,
+      "osmWayId": 742764808,
+      "osmTags": {
+        "addr:housename": "Bhaskara",
+        "building": "dormitory",
+        "name": "RECREATION ROOM"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    },
+    {
+      "id": "IITH-AMN-GYM",
+      "name": "Gym and Fitness Centre",
+      "shortName": "Hostel Gym",
+      "cluster": "additional_hostels",
+      "category": "Amenity",
+      "glbFile": "models/additional_hostels/iith-amn-gym.glb",
+      "geometryGroup": "IITH-AMN-GYM_Hostel_Gym",
+      "meshes": 4,
+      "triangles": 48,
+      "materials": 4,
+      "texturesEmbedded": 0,
+      "glbKb": 8.9,
+      "dimensionsM": {
+        "width": 16.17,
+        "depth": 21.04,
+        "height": 8.1,
+        "floors": 2
+      },
+      "footprintAreaSqM": 325,
+      "positionENU": {
+        "x": 189.13,
+        "y": 0,
+        "z": -843.82
+      },
+      "coordinatesWGS84": {
+        "lat": 17.599921,
+        "lon": 78.1255
+      },
+      "polygonVertexCount": 4,
+      "osmWayId": 1021365359,
+      "osmTags": {
+        "building": "yes",
+        "leisure": "fitness_centre",
+        "name": "Gym and Fitness"
+      },
+      "status": "VERIFIED",
+      "missingComponents": [
+        "Building-specific window/door bay openings & signage"
+      ],
+      "duplicateFlag": null
+    }
+  ],
+  "specialAssets": [
+    {
+      "id": "IITH-RES-HCU-001",
+      "name": "Hostel Coordinating Unit (HCU) / Pavilion Block",
+      "glbFile": "models/hcu/iith-res-hcu-001.glb",
+      "file": "models/hcu/iith-res-hcu-001.glb",
+      "bytes": 27244,
+      "kb": 26.6,
+      "nodes": 12,
+      "meshes": 11,
+      "primitives": 11,
+      "triangles": 252,
+      "materials": 6,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [],
+      "status": "PARTIALLY_VERIFIED",
+      "criticalIssue": "OVERLAPS unmapped OSM way/742764810 (OLD GYM) by 13.86m x 0.13m!"
+    },
+    {
+      "id": "IITH-RES-CIRCLE-001",
+      "name": "Hostel Circle & Bus Stop",
+      "glbFile": "models/food_facilities/hostel_circle.glb",
+      "file": "models/food_facilities/hostel_circle.glb",
+      "bytes": 123984,
+      "kb": 121.1,
+      "nodes": 38,
+      "meshes": 36,
+      "primitives": 36,
+      "triangles": 1812,
+      "materials": 11,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "IITH-POI-WET-CANTEEN",
+      "name": "Wet Canteen (schematic)",
+      "glbFile": "models/food_facilities/wet_canteen_schematic.glb",
+      "file": "models/food_facilities/wet_canteen_schematic.glb",
+      "bytes": 7004,
+      "kb": 6.8,
+      "nodes": 5,
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 44,
+      "materials": 4,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [],
+      "status": "PENDING_VERIFICATION"
+    },
+    {
+      "id": "IITH-POI-NESCAFE",
+      "name": "NESCAFÉ Outlet (schematic)",
+      "glbFile": "models/food_facilities/nescafe_schematic.glb",
+      "file": "models/food_facilities/nescafe_schematic.glb",
+      "bytes": 7060,
+      "kb": 6.9,
+      "nodes": 5,
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 44,
+      "materials": 4,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [],
+      "status": "PENDING_VERIFICATION",
+      "criticalIssue": "MISPLACED 179.1m west of real OSM way/743234721 (Nescafe Coffee shop)!"
+    }
+  ],
+  "environmentGlbs": [
+    {
+      "file": "environment/infrastructure.glb",
+      "bytes": 206672,
+      "kb": 201.8,
+      "nodes": 65,
+      "meshes": 53,
+      "primitives": 53,
+      "triangles": 4752,
+      "materials": 8,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing",
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "file": "environment/landscaping.glb",
+      "bytes": 56788,
+      "kb": 55.5,
+      "nodes": 11,
+      "meshes": 10,
+      "primitives": 10,
+      "triangles": 330,
+      "materials": 6,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ]
+    },
+    {
+      "file": "environment/pathways.glb",
+      "bytes": 75368,
+      "kb": 73.6,
+      "nodes": 53,
+      "meshes": 52,
+      "primitives": 52,
+      "triangles": 548,
+      "materials": 3,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ]
+    },
+    {
+      "file": "environment/roads.glb",
+      "bytes": 109780,
+      "kb": 107.2,
+      "nodes": 65,
+      "meshes": 64,
+      "primitives": 64,
+      "triangles": 680,
+      "materials": 3,
+      "uniqueMaterialNames": 1,
+      "textures": 0,
+      "images": 0,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "nodes": [
+    {
+      "id": "HUB-CIRCLE",
+      "label": "Hostel Circle",
+      "x": 182.14,
+      "z": -496.73,
+      "type": "hub"
+    },
+    {
+      "id": "HUB-NEW-SPINE-S",
+      "label": "New Hostels South Spine",
+      "x": -90,
+      "z": -648,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-NEW-SPINE-C",
+      "label": "New Hostels Courtyard",
+      "x": -74,
+      "z": -745,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-NEW-SPINE-N",
+      "label": "New Hostels North Spine",
+      "x": -68,
+      "z": -792,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-BRIDGE-E",
+      "label": "New Mess - Acads Bridge",
+      "x": -120,
+      "z": -578,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-OLD-MESS-JCT",
+      "label": "Mess A Plaza",
+      "x": 196,
+      "z": -638,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-OLD-WEST",
+      "label": "Old Hostels West Spine",
+      "x": 228,
+      "z": -568,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-OLD-MID",
+      "label": "Old Hostels Central Quad",
+      "x": 284,
+      "z": -568,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-OLD-EAST",
+      "label": "Old Hostels East Spine",
+      "x": 332,
+      "z": -568,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-GIRLS-JCT",
+      "label": "Old Girls Hostels Walk",
+      "x": 216,
+      "z": -455,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-ADD-N",
+      "label": "Additional Hostels Path",
+      "x": 224,
+      "z": -775,
+      "type": "spine"
+    },
+    {
+      "id": "HUB-HCU",
+      "label": "HCU Pavilion Office",
+      "x": 332,
+      "z": -568,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-01",
+      "label": "Raman",
+      "x": -35.23,
+      "z": -793.83,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-02",
+      "label": "Ramanuja",
+      "x": -83.77,
+      "z": -789.51,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-03",
+      "label": "Kalam",
+      "x": -20.71,
+      "z": -743.08,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-04",
+      "label": "New Hostel 1",
+      "x": -118.94,
+      "z": -741.37,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-05",
+      "label": "Sarabhai",
+      "x": -74.75,
+      "z": -725.66,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-06",
+      "label": "New Hostel 2",
+      "x": -158.33,
+      "z": -696.51,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-07",
+      "label": "Visweswaraya",
+      "x": -110.05,
+      "z": -687.58,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-NEW-08",
+      "label": "Bhabha",
+      "x": -40.01,
+      "z": -687.39,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-01",
+      "label": "Aryabhatta",
+      "x": 188.32,
+      "z": -591.27,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-02",
+      "label": "Bhaskara",
+      "x": 247.15,
+      "z": -601.96,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-03",
+      "label": "Block C",
+      "x": 296.34,
+      "z": -592.82,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-04",
+      "label": "Block D",
+      "x": 350.07,
+      "z": -603.96,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-05",
+      "label": "Kautilya",
+      "x": 358.91,
+      "z": -549.33,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-06",
+      "label": "Block F",
+      "x": 298.23,
+      "z": -545.74,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-07",
+      "label": "Block G",
+      "x": 252.41,
+      "z": -555.71,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-OLD-08",
+      "label": "Varahamihira",
+      "x": 203.6,
+      "z": -542.5,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-GIRLS-01",
+      "label": "Maitreyi",
+      "x": 211.67,
+      "z": -434.02,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-GIRLS-02",
+      "label": "Gargi",
+      "x": 222.11,
+      "z": -393.08,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-ADD-01",
+      "label": "Kapila",
+      "x": 230.41,
+      "z": -862.73,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-RES-ADD-02",
+      "label": "Ramanuja (E)",
+      "x": 292.91,
+      "z": -737.4,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-DIN-MESS-A",
+      "label": "Mess A",
+      "x": 206.01,
+      "z": -668.02,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-DIN-MESS-B",
+      "label": "Mess B",
+      "x": -104.25,
+      "z": -619.27,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-AMN-TINKERS",
+      "label": "Tinker's Lab",
+      "x": 221.97,
+      "z": -572.2,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-AMN-REC",
+      "label": "Rec Room",
+      "x": 217.06,
+      "z": -593.28,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-AMN-GYM",
+      "label": "Hostel Gym",
+      "x": 189.13,
+      "z": -843.82,
+      "type": "entrance"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-CHAI-AMRUTH",
+      "label": "Chai Amruth",
+      "x": -62.73,
+      "z": -731.13,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-AMUL",
+      "label": "Amul Ice Cream Parlour",
+      "x": 334.79,
+      "z": -469.63,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-DOMINOS",
+      "label": "Domino's Pizza",
+      "x": 374.67,
+      "z": -508,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-ROLLZONE",
+      "label": "Roll Zone",
+      "x": 375.06,
+      "z": -520.44,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-APOLLO",
+      "label": "Apollo Pharmacy",
+      "x": 299.52,
+      "z": -550.84,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-HEALTH",
+      "label": "IIT Hyderabad Healthcenter",
+      "x": 285.85,
+      "z": -550.56,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-SALON",
+      "label": "Glo Unisex Salon Spa",
+      "x": 352.75,
+      "z": -450.07,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-WET-CANTEEN",
+      "label": "Wet Canteen",
+      "x": 205,
+      "z": -462,
+      "type": "poi"
+    },
+    {
+      "id": "S02-NODE-IITH-POI-NESCAFE",
+      "label": "NESCAFÉ Outlet",
+      "x": 162,
+      "z": -474,
+      "type": "poi"
+    }
+  ],
+  "edges": [
+    {
+      "from": "HUB-CIRCLE",
+      "to": "HUB-NEW-SPINE-S",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "HUB-NEW-SPINE-S",
+      "to": "HUB-BRIDGE-E",
+      "surface": "covered_spine",
+      "accessible": true
+    },
+    {
+      "from": "HUB-NEW-SPINE-S",
+      "to": "HUB-NEW-SPINE-C",
+      "surface": "plaza",
+      "accessible": true
+    },
+    {
+      "from": "HUB-NEW-SPINE-C",
+      "to": "HUB-NEW-SPINE-N",
+      "surface": "plaza",
+      "accessible": true
+    },
+    {
+      "from": "HUB-NEW-SPINE-S",
+      "to": "HUB-OLD-MESS-JCT",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-CIRCLE",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-OLD-WEST",
+      "to": "HUB-OLD-MESS-JCT",
+      "surface": "plaza",
+      "accessible": true
+    },
+    {
+      "from": "HUB-OLD-WEST",
+      "to": "HUB-OLD-MID",
+      "surface": "plaza",
+      "accessible": true
+    },
+    {
+      "from": "HUB-OLD-MID",
+      "to": "HUB-OLD-EAST",
+      "surface": "plaza",
+      "accessible": true
+    },
+    {
+      "from": "HUB-OLD-EAST",
+      "to": "HUB-HCU",
+      "surface": "plaza",
+      "accessible": true
+    },
+    {
+      "from": "HUB-CIRCLE",
+      "to": "HUB-GIRLS-JCT",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "HUB-OLD-MESS-JCT",
+      "to": "HUB-ADD-N",
+      "surface": "road_sidewalk",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-01",
+      "to": "HUB-NEW-SPINE-N",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-02",
+      "to": "HUB-NEW-SPINE-N",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-03",
+      "to": "HUB-NEW-SPINE-C",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-04",
+      "to": "HUB-NEW-SPINE-C",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-05",
+      "to": "HUB-NEW-SPINE-C",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-06",
+      "to": "HUB-NEW-SPINE-S",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-07",
+      "to": "HUB-NEW-SPINE-S",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-NEW-08",
+      "to": "HUB-NEW-SPINE-S",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-01",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-02",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-03",
+      "to": "HUB-OLD-MID",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-04",
+      "to": "HUB-OLD-EAST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-05",
+      "to": "HUB-OLD-EAST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-06",
+      "to": "HUB-OLD-MID",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-07",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-OLD-08",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-GIRLS-01",
+      "to": "HUB-GIRLS-JCT",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-GIRLS-02",
+      "to": "HUB-GIRLS-JCT",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-ADD-01",
+      "to": "HUB-ADD-N",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-RES-ADD-02",
+      "to": "HUB-ADD-N",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-DIN-MESS-A",
+      "to": "HUB-OLD-MESS-JCT",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-DIN-MESS-B",
+      "to": "HUB-NEW-SPINE-S",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-AMN-TINKERS",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-AMN-REC",
+      "to": "HUB-OLD-WEST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-AMN-GYM",
+      "to": "HUB-ADD-N",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-CHAI-AMRUTH",
+      "to": "HUB-NEW-SPINE-C",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-AMUL",
+      "to": "HUB-OLD-EAST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-DOMINOS",
+      "to": "HUB-OLD-EAST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-ROLLZONE",
+      "to": "HUB-OLD-EAST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-APOLLO",
+      "to": "HUB-OLD-MID",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-HEALTH",
+      "to": "HUB-OLD-MID",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-SALON",
+      "to": "HUB-OLD-EAST",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-WET-CANTEEN",
+      "to": "HUB-GIRLS-JCT",
+      "surface": "paved_walkway",
+      "accessible": true
+    },
+    {
+      "from": "S02-NODE-IITH-POI-NESCAFE",
+      "to": "HUB-CIRCLE",
+      "surface": "paved_walkway",
+      "accessible": true
+    }
+  ]
+}

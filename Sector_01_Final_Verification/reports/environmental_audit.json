@@ -1,0 +1,47 @@
+{
+  "title": "Sector 01 — Final Environment Layer Verification Audit",
+  "generatedAt": "2027-01-01T03:54:00Z",
+  "layers": {
+    "roads_glb": {
+      "verifiedRealFeatures": [
+        "OSM Main road IITH & service road centerlines clipped faithfully to Sector 01",
+        "OSM way/1215695221 ('Road to RCC') terminating at x=100.08, z=-235.87"
+      ],
+      "plausibleUnverified": [
+        "Uniform road widths (5.6–7.8 m), dashed lane centerline spacing & zebra crossing locations"
+      ],
+      "incorrectRemoved": []
+    },
+    "pathways_glb": {
+      "verifiedRealFeatures": [
+        "OSM footway & pedestrian segments (Acad Block Footpath, Main Road Foot Path)"
+      ],
+      "plausibleUnverified": [
+        "Entrance connector apron exact widths between KRC/Admin/DoD/LHC/RCC doors and plaza slabs"
+      ],
+      "incorrectRemoved": []
+    },
+    "landscaping_glb": {
+      "verifiedRealFeatures": [
+        "OSM #NoStoneUnturned Deccan granite boulders (nodes 11845025818, 11878778862, 11879478611)",
+        "Adjacent Japanese garden courtyard concept near KRC (IITH Brochure 2026)"
+      ],
+      "plausibleUnverified": [
+        "Exact individual tree species/coordinates (placed via cleared procedural scatter avoiding all roads & footprints)",
+        "Shrub hedge border shapes & stone lantern Tōrō micro-position"
+      ],
+      "incorrectRemoved": ["Admin Block unverified north reflecting water pool"]
+    },
+    "infrastructure_glb": {
+      "verifiedRealFeatures": [
+        "OSM bench nodes (11795842629, 11795855832, 11795855839, 11795855840, 11795855841)",
+        "OSM KRC Food Court node (11813562072)",
+        "OSM tourism=information wayfinding guidepost nodes"
+      ],
+      "plausibleUnverified": [
+        "Luminaire pole spacing, bollard spacing, linear drainage grates & Food Court canopy exact dimensions"
+      ],
+      "incorrectRemoved": []
+    }
+  }
+}

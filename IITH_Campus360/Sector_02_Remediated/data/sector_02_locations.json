@@ -1,0 +1,715 @@
+{
+  "metadata": {
+    "sector": "Sector 02 — Residential & Hostel Zone",
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "bounds": {
+      "minX": -219.3,
+      "maxX": 419.7,
+      "minZ": -965.1,
+      "maxZ": -334,
+      "centerX": 100.2,
+      "centerZ": -649.5,
+      "widthM": 639,
+      "depthM": 631.1
+    },
+    "generatedAt": "2027-01-01T12:42:14.826Z",
+    "verificationCounts": {
+      "VERIFIED": 12,
+      "PARTIALLY_VERIFIED": 14,
+      "PENDING_VERIFICATION": 1
+    },
+    "remediationVersion": "v2-remediated"
+  },
+  "buildings": [
+    {
+      "id": "IITH-RES-NEW-01",
+      "name": "Raman Hostel",
+      "shortName": "Raman",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.59947,
+        "lon": 78.123385
+      },
+      "position": {
+        "x": -35.23,
+        "y": 0,
+        "z": -793.83
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-01"
+    },
+    {
+      "id": "IITH-RES-NEW-02",
+      "name": "Ramanuja Hostel",
+      "shortName": "Ramanuja",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.599431,
+        "lon": 78.122928
+      },
+      "position": {
+        "x": -83.77,
+        "y": 0,
+        "z": -789.51
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-02"
+    },
+    {
+      "id": "IITH-RES-NEW-03",
+      "name": "Kalam Hostel",
+      "shortName": "Kalam",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.599011,
+        "lon": 78.123522
+      },
+      "position": {
+        "x": -20.71,
+        "y": 0,
+        "z": -743.08
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-03"
+    },
+    {
+      "id": "IITH-RES-NEW-04",
+      "name": "New Hostel 1",
+      "shortName": "New Hostel 1",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.598996,
+        "lon": 78.122596
+      },
+      "position": {
+        "x": -118.94,
+        "y": 0,
+        "z": -741.37
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-04"
+    },
+    {
+      "id": "IITH-RES-NEW-05",
+      "name": "Sarabhai Hostel",
+      "shortName": "Sarabhai",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.598854,
+        "lon": 78.123013
+      },
+      "position": {
+        "x": -74.75,
+        "y": 0,
+        "z": -725.66
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-05"
+    },
+    {
+      "id": "IITH-RES-NEW-06",
+      "name": "New Hostel 2",
+      "shortName": "New Hostel 2",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.59859,
+        "lon": 78.122225
+      },
+      "position": {
+        "x": -158.33,
+        "y": 0,
+        "z": -696.51
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-06"
+    },
+    {
+      "id": "IITH-RES-NEW-07",
+      "name": "Visweswaraya Hostel",
+      "shortName": "Visweswaraya",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.59851,
+        "lon": 78.12268
+      },
+      "position": {
+        "x": -110.05,
+        "y": 0,
+        "z": -687.58
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-07"
+    },
+    {
+      "id": "IITH-RES-NEW-08",
+      "name": "Bhabha Hostel",
+      "shortName": "Bhabha",
+      "category": "Boys Hostel",
+      "cluster": "new_hostels",
+      "coordinates": {
+        "lat": 17.598508,
+        "lon": 78.12334
+      },
+      "position": {
+        "x": -40.01,
+        "y": 0,
+        "z": -687.39
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-NEW-08"
+    },
+    {
+      "id": "IITH-RES-OLD-01",
+      "name": "Aryabhatta Hostel",
+      "shortName": "Aryabhatta",
+      "category": "Girls/Old Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597639,
+        "lon": 78.125492
+      },
+      "position": {
+        "x": 188.32,
+        "y": 0,
+        "z": -591.27
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-01"
+    },
+    {
+      "id": "IITH-RES-OLD-02",
+      "name": "Bhaskara Hostel",
+      "shortName": "Bhaskara",
+      "category": "Girls/Old Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597736,
+        "lon": 78.126046
+      },
+      "position": {
+        "x": 247.15,
+        "y": 0,
+        "z": -601.96
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-02"
+    },
+    {
+      "id": "IITH-RES-OLD-03",
+      "name": "Hostel Block C",
+      "shortName": "Block C",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597653,
+        "lon": 78.12651
+      },
+      "position": {
+        "x": 296.34,
+        "y": 0,
+        "z": -592.82
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-03"
+    },
+    {
+      "id": "IITH-RES-OLD-04",
+      "name": "Hostel Block D",
+      "shortName": "Block D",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597754,
+        "lon": 78.127016
+      },
+      "position": {
+        "x": 350.07,
+        "y": 0,
+        "z": -603.96
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-04"
+    },
+    {
+      "id": "IITH-RES-OLD-05",
+      "name": "Kautilya Block (Block E)",
+      "shortName": "Kautilya",
+      "category": "Boys Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597261,
+        "lon": 78.1271
+      },
+      "position": {
+        "x": 358.91,
+        "y": 0,
+        "z": -549.33
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-05"
+    },
+    {
+      "id": "IITH-RES-OLD-06",
+      "name": "Hostel Block F",
+      "shortName": "Block F",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597228,
+        "lon": 78.126528
+      },
+      "position": {
+        "x": 298.23,
+        "y": 0,
+        "z": -545.74
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-06"
+    },
+    {
+      "id": "IITH-RES-OLD-07",
+      "name": "Hostel Block G",
+      "shortName": "Block G",
+      "category": "Old Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597318,
+        "lon": 78.126096
+      },
+      "position": {
+        "x": 252.41,
+        "y": 0,
+        "z": -555.71
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-07"
+    },
+    {
+      "id": "IITH-RES-OLD-08",
+      "name": "Varahamihira Hostel (Block H)",
+      "shortName": "Varahamihira",
+      "category": "Boys Hostel",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597199,
+        "lon": 78.125636
+      },
+      "position": {
+        "x": 203.6,
+        "y": 0,
+        "z": -542.5
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-OLD-08"
+    },
+    {
+      "id": "IITH-RES-GIRLS-01",
+      "name": "Maitreyi Hostel (Block I)",
+      "shortName": "Maitreyi",
+      "category": "Girls Hostel",
+      "cluster": "old_girls_hostels",
+      "coordinates": {
+        "lat": 17.596219,
+        "lon": 78.125712
+      },
+      "position": {
+        "x": 211.67,
+        "y": 0,
+        "z": -434.02
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-GIRLS-01"
+    },
+    {
+      "id": "IITH-RES-GIRLS-02",
+      "name": "Gargi Hostel (Block J)",
+      "shortName": "Gargi",
+      "category": "Girls Hostel",
+      "cluster": "old_girls_hostels",
+      "coordinates": {
+        "lat": 17.595849,
+        "lon": 78.12581
+      },
+      "position": {
+        "x": 222.11,
+        "y": 0,
+        "z": -393.08
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-GIRLS-02"
+    },
+    {
+      "id": "IITH-RES-ADD-01",
+      "name": "Kapila Block (Project Staff & Interns)",
+      "shortName": "Kapila",
+      "category": "Shared / Staff Hostel",
+      "cluster": "additional_hostels",
+      "coordinates": {
+        "lat": 17.600092,
+        "lon": 78.125889
+      },
+      "position": {
+        "x": 230.41,
+        "y": 0,
+        "z": -862.73
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-RES-ADD-01"
+    },
+    {
+      "id": "IITH-RES-ADD-02",
+      "name": "Ramanuja Hostel (East Compound Footprint)",
+      "shortName": "Ramanuja (E)",
+      "category": "Additional Hostel",
+      "cluster": "additional_hostels",
+      "coordinates": {
+        "lat": 17.59896,
+        "lon": 78.126478
+      },
+      "position": {
+        "x": 292.91,
+        "y": 0,
+        "z": -737.4
+      },
+      "status": "PENDING_VERIFICATION",
+      "entranceNodeId": "S02-ENT-IITH-RES-ADD-02"
+    },
+    {
+      "id": "IITH-DIN-MESS-A",
+      "name": "Mess A — Old Hostel Mess",
+      "shortName": "Mess A",
+      "category": "Dining Hall",
+      "cluster": "mess_a",
+      "coordinates": {
+        "lat": 17.598333,
+        "lon": 78.125659
+      },
+      "position": {
+        "x": 206.01,
+        "y": 0,
+        "z": -668.02
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-DIN-MESS-A"
+    },
+    {
+      "id": "IITH-DIN-MESS-B",
+      "name": "Mess B — New Hostel Mess",
+      "shortName": "Mess B",
+      "category": "Dining Hall",
+      "cluster": "mess_b",
+      "coordinates": {
+        "lat": 17.597892,
+        "lon": 78.122735
+      },
+      "position": {
+        "x": -104.25,
+        "y": 0,
+        "z": -619.27
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-DIN-MESS-B"
+    },
+    {
+      "id": "IITH-AMN-TINKERS",
+      "name": "Tinker's Lab",
+      "shortName": "Tinker's Lab",
+      "category": "Amenity",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597467,
+        "lon": 78.125809
+      },
+      "position": {
+        "x": 221.97,
+        "y": 0,
+        "z": -572.2
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-AMN-TINKERS"
+    },
+    {
+      "id": "IITH-AMN-REC",
+      "name": "Hostel Recreation Room",
+      "shortName": "Rec Room",
+      "category": "Amenity",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597658,
+        "lon": 78.125763
+      },
+      "position": {
+        "x": 217.06,
+        "y": 0,
+        "z": -593.28
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-AMN-REC"
+    },
+    {
+      "id": "IITH-AMN-GYM",
+      "name": "Gym and Fitness Centre",
+      "shortName": "Hostel Gym",
+      "category": "Amenity",
+      "cluster": "additional_hostels",
+      "coordinates": {
+        "lat": 17.599921,
+        "lon": 78.1255
+      },
+      "position": {
+        "x": 189.13,
+        "y": 0,
+        "z": -843.82
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-AMN-GYM"
+    },
+    {
+      "id": "IITH-AMN-NESCAFE",
+      "name": "NESCAFÉ Coffee Shop",
+      "shortName": "NESCAFÉ",
+      "category": "Amenity",
+      "cluster": "food_facilities",
+      "coordinates": {
+        "lat": 17.596419,
+        "lon": 78.126943
+      },
+      "position": {
+        "x": 342.25,
+        "y": 0,
+        "z": -458.88
+      },
+      "status": "VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-AMN-NESCAFE"
+    },
+    {
+      "id": "IITH-AMN-OLD-GYM",
+      "name": "Old Gym (Fitness Centre)",
+      "shortName": "Old Gym",
+      "category": "Amenity",
+      "cluster": "old_hostels",
+      "coordinates": {
+        "lat": 17.597284,
+        "lon": 78.126858
+      },
+      "position": {
+        "x": 333.32,
+        "y": 0,
+        "z": -555.09
+      },
+      "status": "PARTIALLY_VERIFIED",
+      "entranceNodeId": "S02-ENT-IITH-AMN-OLD-GYM"
+    }
+  ],
+  "hcu": {
+    "id": "IITH-RES-HCU-001",
+    "name": "Hostel Coordinating Unit (HCU) / Pavilion Block",
+    "shortName": "HCU Pavilion",
+    "category": "Office",
+    "cluster": "hcu",
+    "position": {
+      "x": 332,
+      "y": 0,
+      "z": -579.5
+    },
+    "coordinates": {
+      "lat": 17.597503,
+      "lon": 78.126846
+    },
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Repositioned into clear courtyard between Block D (north), OLD GYM way/742764810 (south), and Kautilya Block E (east). Zero physical overlap verified. Standalone OSM polygon not yet mapped.",
+    "footprintM": {
+      "width": 12,
+      "depth": 8
+    },
+    "entranceNodeId": "S02-ENT-IITH-RES-HCU-001"
+  },
+  "hostelCircle": {
+    "id": "IITH-RES-CIRCLE-001",
+    "name": "Hostel Circle & Bus Stop",
+    "osmNodeId": 11728400508,
+    "position": {
+      "x": 182.14,
+      "y": 0,
+      "z": -496.73
+    },
+    "coordinates": {
+      "lat": 17.596785,
+      "lon": 78.125434
+    },
+    "radiusM": 18,
+    "status": "VERIFIED",
+    "note": "Exact Hostel Circle Bus Stop node (shelter=yes, lit=yes, bench=yes, bin=yes)."
+  },
+  "pois": [
+    {
+      "id": "IITH-POI-CHAI-AMRUTH",
+      "name": "Chai Amruth",
+      "kind": "cafe",
+      "osmNodeId": 11801404855,
+      "pos": {
+        "x": -62.73,
+        "z": -731.13
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.598903,
+        "lon": 78.123126
+      },
+      "position": {
+        "x": -62.73,
+        "y": 0,
+        "z": -731.13
+      }
+    },
+    {
+      "id": "IITH-POI-AMUL",
+      "name": "Amul Ice Cream Parlour",
+      "kind": "food",
+      "osmNodeId": 11813537800,
+      "pos": {
+        "x": 334.79,
+        "z": -469.63
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.59654,
+        "lon": 78.126872
+      },
+      "position": {
+        "x": 334.79,
+        "y": 0,
+        "z": -469.63
+      }
+    },
+    {
+      "id": "IITH-POI-DOMINOS",
+      "name": "Domino's Pizza",
+      "kind": "food",
+      "osmNodeId": 11801416080,
+      "pos": {
+        "x": 374.67,
+        "z": -508
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.596887,
+        "lon": 78.127248
+      },
+      "position": {
+        "x": 374.67,
+        "y": 0,
+        "z": -508
+      }
+    },
+    {
+      "id": "IITH-POI-ROLLZONE",
+      "name": "Roll Zone",
+      "kind": "food",
+      "osmNodeId": 11801416081,
+      "pos": {
+        "x": 375.06,
+        "z": -520.44
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597,
+        "lon": 78.127252
+      },
+      "position": {
+        "x": 375.06,
+        "y": 0,
+        "z": -520.44
+      }
+    },
+    {
+      "id": "IITH-POI-APOLLO",
+      "name": "Apollo Pharmacy",
+      "kind": "pharmacy",
+      "osmNodeId": 6956976770,
+      "pos": {
+        "x": 299.52,
+        "z": -550.84
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597274,
+        "lon": 78.12654
+      },
+      "position": {
+        "x": 299.52,
+        "y": 0,
+        "z": -550.84
+      }
+    },
+    {
+      "id": "IITH-POI-HEALTH",
+      "name": "IIT Hyderabad Healthcenter",
+      "kind": "clinic",
+      "osmNodeId": 6957016211,
+      "pos": {
+        "x": 285.85,
+        "z": -550.56
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.597272,
+        "lon": 78.126411
+      },
+      "position": {
+        "x": 285.85,
+        "y": 0,
+        "z": -550.56
+      }
+    },
+    {
+      "id": "IITH-POI-SALON",
+      "name": "Glo Unisex Salon Spa",
+      "kind": "shop",
+      "osmNodeId": 6953222190,
+      "pos": {
+        "x": 352.75,
+        "z": -450.07
+      },
+      "status": "VERIFIED",
+      "coordinates": {
+        "lat": 17.596364,
+        "lon": 78.127042
+      },
+      "position": {
+        "x": 352.75,
+        "y": 0,
+        "z": -450.07
+      }
+    },
+    {
+      "id": "IITH-POI-WET-CANTEEN",
+      "name": "Wet Canteen",
+      "kind": "canteen",
+      "osmNodeId": null,
+      "pos": {
+        "x": 205,
+        "z": -462
+      },
+      "status": "PENDING_VERIFICATION",
+      "coordinates": {
+        "lat": 17.596471,
+        "lon": 78.125649
+      },
+      "position": {
+        "x": 205,
+        "y": 0,
+        "z": -462
+      },
+      "note": "Schematic kiosk pending ground-truth survey & OSM polygon. Navigation intentionally returns UNVERIFIED_DESTINATION rather than falling back to Hostel Circle."
+    }
+  ]
+}

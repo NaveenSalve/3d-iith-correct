@@ -1,0 +1,52 @@
+{
+  "auditDate": "2027-01-01T12:32:51.538Z",
+  "clusters": {
+    "new_hostels_8": {
+      "count": 8,
+      "currentGeometry": "Identical procedural GMP 10F leaf template (25 meshes, 798 tris, 100.5–100.6 KB each) — white plaster bands, 45° rust-red vertical precast louvers, open stilt columns, recessed glazing, lift penthouse, solar racks.",
+      "footprintAnalysis": "All 8 OSM footprints are 28-vertex rotated clones between 840.4 and 841.0 m².",
+      "issues": [
+        "HIGH: Verify whether all 8 built blocks are truly 10 storeys (34.5 m) or whether Phase-1 GMP leaf blocks are G+6 (older literature cites 6–7F while OSM & recent tours cite 10F for new towers).",
+        "MEDIUM: Variable louver rhythm uses simple edge length threshold rather than real bedroom-vs-corridor-vs-study-bay facade schedules.",
+        "MEDIUM: Missing exterior entrance canopies, ramps, ground-floor cycle bays, staircase glass wells, and AC/chilled-water radiant manifolds.",
+        "MEDIUM: All 8 blocks share identical rooftop solar rack layout and penthouse dimensions."
+      ],
+      "evidenceStatus": "PARTIALLY_VERIFIED"
+    },
+    "old_hostels_8": {
+      "count": 8,
+      "currentGeometry": "Classic 6F orthogonal board-formed grey concrete with horizontal floor slabs, shear piers, stair tower, overhead water tank (NO GMP red louvers).",
+      "issues": [
+        "MEDIUM: All 8 blocks use generic shear piers & uniform ribbon glazing instead of distinct recessed balcony/window bays, exterior fire stairs, and ground entrance lobbies.",
+        "MEDIUM: No radiant-cooling mechanical louvers or distinct north/south elevation asymmetry.",
+        "LOW: Blocks C, D, F, G display small amber roof trim bars (debug-style indicator rather than real architectural signage)."
+      ],
+      "evidenceStatus": "PARTIALLY_VERIFIED"
+    },
+    "old_girls_hostels_2": {
+      "count": 2,
+      "currentGeometry": "Curved 6F Maitreyi (878.1 m², 28v) & Gargi (840.5 m², 28v) in warm light plaster with continuous balcony slabs and glass railings.",
+      "issues": [
+        "HIGH: OSM tags show Maitreyi & Gargi share 28-vertex leaf footprints similar to the GMP New Hostels (840.5 m²), yet current 3D model omits entrance lobbies, facade fins/louvers, and distinct window-to-wall rhythm confirmed on IITH curved blocks.",
+        "MEDIUM: Maitreyi & Gargi export identically at 552 tris / 6 meshes — no building-specific entrance porticos or roof equipment."
+      ],
+      "evidenceStatus": "PARTIALLY_VERIFIED"
+    },
+    "dining_mess_a_and_b": {
+      "count": 2,
+      "currentGeometry": "Both Mess A and Mess B use the exact same buildDiningHall() generator (9 meshes, 128 tris, 21.5 KB each), differing only in amber vs red roof fascia.",
+      "issues": [
+        "HIGH: Mess A (74×43m) and Mess B (68×35m) are visually undifferentiated templates — missing real main entry stairs/ramps, tray-return/service yards, exhaust hoods, loading docks, and outdoor seating.",
+        "MEDIUM: Clerestory & metal monitor ridge are generic approximations pending exterior photograph verification."
+      ],
+      "evidenceStatus": "PARTIALLY_VERIFIED"
+    },
+    "additional_and_amenities": {
+      "kapila": "HIGH: 13,711.6 m² compound polygon filled with 4 procedurally guessed courtyard wings (not real wing footprints).",
+      "ramanuja_east": "CRITICAL/PENDING: Translucent wireframe box pending identity confirmation.",
+      "hcu_pavilion": "CRITICAL: Overlaps unmapped OSM OLD GYM (way/742764810) by 13.86m × 0.13m.",
+      "wet_canteen": "HIGH: Schematic 10.5×8.2m kiosk pending verified footprint & photos.",
+      "nescafe": "CRITICAL: Schematic 6.8×5.4m kiosk placed 179.1m west of real OSM building way/743234721 (16.4×19.6m)."
+    }
+  }
+}

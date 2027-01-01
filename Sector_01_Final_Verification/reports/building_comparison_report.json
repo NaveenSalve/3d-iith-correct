@@ -1,0 +1,95 @@
+{
+  "title": "Sector 01 — Building-by-Building Visual Comparison Report",
+  "auditDate": "2027-01-01",
+  "photographicHandlingPolicy": "No copyrighted photographs are bundled, mirrored, or falsely presented as pixel-by-pixel renders. Each entry links verified public reference URLs and credits alongside exact 3D model audit findings.",
+  "buildings": [
+    {
+      "id": "IITH-AC-001",
+      "name": "Admin Block / Hall of Fame",
+      "osmWayId": 1249792332,
+      "status": "PARTIALLY_VERIFIED",
+      "verifiedFeatures": [
+        "12-vertex cross-wing OSM footprint (~58.2 x 58.7 m)",
+        "Fair-faced light concrete institutional language",
+        "Tour origin / Hall of Fame role (iith.ac.in/visit)"
+      ],
+      "correctedItems": [
+        "Removed unverified northern reflecting water pool; replaced with clean granite arrival forecourt"
+      ],
+      "pendingVerification": [
+        "Exact floor count (4F OSM estimate vs G+5 mention in secondary media)",
+        "Rear elevation window rhythm & exact soffit downlight fixtures"
+      ]
+    },
+    {
+      "id": "IITH-AC-002",
+      "name": "Knowledge Resource Centre (KRC)",
+      "osmWayId": 1249792333,
+      "status": "VERIFIED",
+      "verifiedFeatures": [
+        "G+3, 9,325.61 sq.m built-up area, GRIHA-4 (IITH Brochure 2026)",
+        "Square 61.55 x 61.22 m OSM footprint",
+        "Fair-faced concrete parabolic ground-floor arches of varied widths/heights",
+        "Dry-stone cladding up to ~11 m",
+        "Uniquely angled vertical shading fins on upper double-glazed reading hall",
+        "Central square atrium + 4 hyperbolic paraboloid concrete shell roofs with solar PV panels",
+        "Adjacent Japanese garden courtyard concept (UTokyo-IIS / JICA / Yoshiyuki Kawazoe)"
+      ],
+      "correctedItems": ["No destructive rebuild; existing geometry preserved cleanly"],
+      "pendingVerification": [
+        "Exact interior-facing arch span ratios & Japanese garden stone lantern placement (LOW)"
+      ]
+    },
+    {
+      "id": "IITH-AC-003",
+      "name": "Lecture Hall Complex (LHC)",
+      "osmWayId": 1249792334,
+      "status": "VERIFIED",
+      "verifiedFeatures": [
+        "Exact 37-vertex curved OSM outline (~191.3 x 76.3 m)",
+        "15 auditorium pods (60–800 seats) along flanking arcs (CCBA Designs / ArchDaily #1027596)",
+        "Two-level ~29 ft (~8.84 m) open-air central pedestrian spine street",
+        "Sweeping white fair-faced RC shear walls, fluid ramps, sculptural stairs & clerestory skylights"
+      ],
+      "correctedItems": ["Preserved all 15 auditorium pods & central spine intact"],
+      "pendingVerification": [
+        "Exact micro-profile of individual east gateway steps and pod door hardware (LOW)"
+      ]
+    },
+    {
+      "id": "IITH-AC-004",
+      "name": "Department of Design (DoD)",
+      "osmWayId": 1252801129,
+      "status": "PARTIALLY_VERIFIED",
+      "verifiedFeatures": [
+        "Exact 7-vertex stepped L-plan OSM footprint (~95.4 x 50.8 m)",
+        "4 storeys verified via OSM tag building:levels=4",
+        "Neutral white / exposed concrete facade palette with restrained earthy tones (figuregroundinc.com)"
+      ],
+      "correctedItems": [
+        "Switched unverified bright terracotta louvers to neutral white concrete & dark anodized metal fins"
+      ],
+      "pendingVerification": [
+        "Exact rear/south facade window placement, north-light sawtooth geometry & rooftop PV confirmation"
+      ]
+    },
+    {
+      "id": "IITH-AC-005",
+      "name": "Research Centers Complex (RCC)",
+      "osmWayId": 1110938613,
+      "status": "PENDING_VERIFICATION",
+      "verifiedFeatures": [
+        "Exact 10-vertex faceted OSM footprint (~54.3 x 72.0 m, 3,103.6 sq.m)",
+        "RCC identity supported by OSM way/1215695221 ('Road to RCC') terminating at east flank",
+        "JICA schematic floor-to-floor heights: 4.0 + 4.0 + 4.5 + 4.5 + 4.5 = 21.5 m above grade"
+      ],
+      "correctedItems": [
+        "Updated height profile to verified JICA 21.5 m above grade (22.0 m w/ plinth)",
+        "Removed unverified rooftop solar PV array"
+      ],
+      "pendingVerification": [
+        "Multi-angle exterior facade photographs (window rhythm, fins, exact roof equipment, entrance canopy sizing)"
+      ]
+    }
+  ]
+}

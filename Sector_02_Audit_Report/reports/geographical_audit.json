@@ -1,0 +1,637 @@
+{
+  "auditDate": "2027-01-01T12:32:51.537Z",
+  "coordinateDatum": {
+    "originLat": 17.5922973,
+    "originLon": 78.1237173,
+    "axes": "+X East, +Y Up, -Z True North",
+    "campusBoundaryOsmWayId": 305851274,
+    "officialPdfOrientationNote": "Official schematic IIT Hyderabad campus PDF map places North pointing RIGHT (90° CW). Sector 02 vectors correctly use true North-Up (-Z) projected from WGS84 OSM coordinates."
+  },
+  "buildingsAudit": [
+    {
+      "id": "IITH-RES-NEW-01",
+      "name": "Raman Hostel",
+      "osmWayId": 1270804257,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -35.23,
+        -793.83
+      ],
+      "latLon": [
+        17.59947,
+        78.123385
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-02",
+      "name": "Ramanuja Hostel",
+      "osmWayId": 1270804258,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -83.77,
+        -789.51
+      ],
+      "latLon": [
+        17.599431,
+        78.122928
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-03",
+      "name": "Kalam Hostel",
+      "osmWayId": 1270804256,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -20.71,
+        -743.08
+      ],
+      "latLon": [
+        17.599011,
+        78.123522
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-04",
+      "name": "New Hostel 1",
+      "osmWayId": 1270804259,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -118.94,
+        -741.37
+      ],
+      "latLon": [
+        17.598996,
+        78.122596
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-05",
+      "name": "Sarabhai Hostel",
+      "osmWayId": 1270804255,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -74.75,
+        -725.66
+      ],
+      "latLon": [
+        17.598854,
+        78.123013
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-06",
+      "name": "New Hostel 2",
+      "osmWayId": 1270804260,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -158.33,
+        -696.51
+      ],
+      "latLon": [
+        17.59859,
+        78.122225
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-07",
+      "name": "Visweswaraya Hostel",
+      "osmWayId": 1270804253,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -110.05,
+        -687.58
+      ],
+      "latLon": [
+        17.59851,
+        78.12268
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-NEW-08",
+      "name": "Bhabha Hostel",
+      "osmWayId": 1270804254,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -40.01,
+        -687.39
+      ],
+      "latLon": [
+        17.598508,
+        78.12334
+      ],
+      "heightSource": "OSM building:levels=10 -> 34.5m heuristic (verify built Phase-1 vs Phase-2 heights!)",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-01",
+      "name": "Aryabhatta Hostel",
+      "osmWayId": 742764799,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        188.32,
+        -591.27
+      ],
+      "latLon": [
+        17.597639,
+        78.125492
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-02",
+      "name": "Bhaskara Hostel",
+      "osmWayId": 742764800,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        247.15,
+        -601.96
+      ],
+      "latLon": [
+        17.597736,
+        78.126046
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-03",
+      "name": "Hostel Block C",
+      "osmWayId": 742764801,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        296.34,
+        -592.82
+      ],
+      "latLon": [
+        17.597653,
+        78.12651
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-04",
+      "name": "Hostel Block D",
+      "osmWayId": 742764802,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        350.07,
+        -603.96
+      ],
+      "latLon": [
+        17.597754,
+        78.127016
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-05",
+      "name": "Kautilya Block (Block E)",
+      "osmWayId": 742764806,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        358.91,
+        -549.33
+      ],
+      "latLon": [
+        17.597261,
+        78.1271
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-06",
+      "name": "Hostel Block F",
+      "osmWayId": 742764805,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        298.23,
+        -545.74
+      ],
+      "latLon": [
+        17.597228,
+        78.126528
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-07",
+      "name": "Hostel Block G",
+      "osmWayId": 742764804,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        252.41,
+        -555.71
+      ],
+      "latLon": [
+        17.597318,
+        78.126096
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-OLD-08",
+      "name": "Varahamihira Hostel (Block H)",
+      "osmWayId": 742764803,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        203.6,
+        -542.5
+      ],
+      "latLon": [
+        17.597199,
+        78.125636
+      ],
+      "heightSource": "OSM building:levels=6 on E & H; assumed 6F (21.3m) on A, B, C, D, F, G",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-GIRLS-01",
+      "name": "Maitreyi Hostel (Block I)",
+      "osmWayId": 742763426,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        211.67,
+        -434.02
+      ],
+      "latLon": [
+        17.596219,
+        78.125712
+      ],
+      "heightSource": "OSM building:levels=6 -> 21.3m",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-GIRLS-02",
+      "name": "Gargi Hostel (Block J)",
+      "osmWayId": 742763425,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        222.11,
+        -393.08
+      ],
+      "latLon": [
+        17.595849,
+        78.12581
+      ],
+      "heightSource": "OSM building:levels=6 -> 21.3m",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-RES-ADD-01",
+      "name": "Kapila Block (Project Staff & Interns)",
+      "osmWayId": 1021365360,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        230.41,
+        -862.73
+      ],
+      "latLon": [
+        17.600092,
+        78.125889
+      ],
+      "heightSource": "Site polygon only (13,711.6 m²); procedural courtyard wings are APPROXIMATED",
+      "alignmentAssessment": "COMPOUND_ONLY_WINGS_APPROXIMATED"
+    },
+    {
+      "id": "IITH-RES-ADD-02",
+      "name": "Ramanuja Hostel (East Compound Footprint)",
+      "osmWayId": 1021365358,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        292.91,
+        -737.4
+      ],
+      "latLon": [
+        17.59896,
+        78.126478
+      ],
+      "heightSource": "OSM polygon present but PENDING_VERIFICATION (duplicate Ramanuja name)",
+      "alignmentAssessment": "PENDING_VERIFICATION"
+    },
+    {
+      "id": "IITH-DIN-MESS-A",
+      "name": "Mess A — Old Hostel Mess",
+      "osmWayId": 742763407,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        206.01,
+        -668.02
+      ],
+      "latLon": [
+        17.598333,
+        78.125659
+      ],
+      "heightSource": "Heuristic floor-to-height multiplier",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-DIN-MESS-B",
+      "name": "Mess B — New Hostel Mess",
+      "osmWayId": 1214028278,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        -104.25,
+        -619.27
+      ],
+      "latLon": [
+        17.597892,
+        78.122735
+      ],
+      "heightSource": "Heuristic floor-to-height multiplier",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-AMN-TINKERS",
+      "name": "Tinker's Lab",
+      "osmWayId": 742764807,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        221.97,
+        -572.2
+      ],
+      "latLon": [
+        17.597467,
+        78.125809
+      ],
+      "heightSource": "Heuristic floor-to-height multiplier",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-AMN-REC",
+      "name": "Hostel Recreation Room",
+      "osmWayId": 742764808,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        217.06,
+        -593.28
+      ],
+      "latLon": [
+        17.597658,
+        78.125763
+      ],
+      "heightSource": "Heuristic floor-to-height multiplier",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    },
+    {
+      "id": "IITH-AMN-GYM",
+      "name": "Gym and Fitness Centre",
+      "osmWayId": 1021365359,
+      "footprintSource": "LIVE_OSM_SURVEYED_POLYGON",
+      "arbitraryLocalCoordsUsed": false,
+      "centroidXZ": [
+        189.13,
+        -843.82
+      ],
+      "latLon": [
+        17.599921,
+        78.1255
+      ],
+      "heightSource": "Heuristic floor-to-height multiplier",
+      "alignmentAssessment": "ALIGNED_TO_OSM_FOOTPRINT"
+    }
+  ],
+  "nonOsmPlacedObjects": [
+    {
+      "id": "IITH-POI-NESCAFE",
+      "placedXZ": [
+        162,
+        -474
+      ],
+      "realOsmWayId": 743234721,
+      "realOsmCenterXZ": [
+        340.61,
+        -460.83
+      ],
+      "offsetErrorM": 179.1,
+      "severity": "CRITICAL",
+      "finding": "Placed manually near Hostel Circle west edge instead of using existing OSM building way/743234721 (Nescafe Coffee shop)."
+    },
+    {
+      "id": "IITH-POI-WET-CANTEEN",
+      "placedXZ": [
+        205,
+        -462
+      ],
+      "realOsmWayId": null,
+      "severity": "HIGH",
+      "finding": "Arbitrary local coordinates between Hostel Circle and Maitreyi. No OSM polygon verified; needs ground-truth location check against campus map/satellite imagery."
+    },
+    {
+      "id": "IITH-RES-HCU-001",
+      "placedXZ": [
+        332,
+        -568
+      ],
+      "realOsmWayId": null,
+      "severity": "CRITICAL",
+      "finding": "Anchored heuristically near Kautilya Block; 15×11m pad physically OVERLAPS unmapped OSM way/742764810 (OLD GYM at 331.81, -556.60) by 13.86m × 0.13m!"
+    }
+  ],
+  "unmappedOsmBuildingsInsideMargin": [
+    {
+      "osmWayId": 742763190,
+      "name": "Academic Block B",
+      "buildingTag": "college",
+      "centerXZ": [
+        -142.08,
+        -324.29
+      ],
+      "sizeM": [
+        55.7,
+        84.4
+      ],
+      "tags": {
+        "addr:housename": "B Block",
+        "building": "college",
+        "name": "Academic Block B"
+      },
+      "zoneNote": "OUT_OF_SCOPE_ADJACENT — Southern Academic Zone overlapping bbox margin"
+    },
+    {
+      "osmWayId": 742763191,
+      "name": "Academic Block C",
+      "buildingTag": "college",
+      "centerXZ": [
+        -31.12,
+        -389.33
+      ],
+      "sizeM": [
+        69.3,
+        37
+      ],
+      "tags": {
+        "addr:housename": "C Block",
+        "building": "college",
+        "building:levels": "7",
+        "name": "Academic Block C"
+      },
+      "zoneNote": "OUT_OF_SCOPE_ADJACENT — Southern Academic Zone overlapping bbox margin"
+    },
+    {
+      "osmWayId": 742763192,
+      "name": "C Block Annex",
+      "buildingTag": "college",
+      "centerXZ": [
+        -95.24,
+        -385.37
+      ],
+      "sizeM": [
+        31.8,
+        37.2
+      ],
+      "tags": {
+        "building": "college",
+        "name": "C Block Annex"
+      },
+      "zoneNote": "OUT_OF_SCOPE_ADJACENT — Southern Academic Zone overlapping bbox margin"
+    },
+    {
+      "osmWayId": 742764810,
+      "name": "OLD GYM",
+      "buildingTag": "yes",
+      "centerXZ": [
+        331.81,
+        -556.6
+      ],
+      "sizeM": [
+        15.4,
+        15.1
+      ],
+      "tags": {
+        "building": "yes",
+        "leisure": "fitness_centre",
+        "name": "OLD GYM"
+      },
+      "zoneNote": "HIGH — OLD GYM building missed; overlaps current HCU Pavilion pad by 13.86m x 0.13m!"
+    },
+    {
+      "osmWayId": 742764913,
+      "name": "(unnamed)",
+      "buildingTag": "yes",
+      "centerXZ": [
+        356.98,
+        -459.54
+      ],
+      "sizeM": [
+        5.5,
+        18.4
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zoneNote": "MEDIUM — Unnamed small structures adjacent to Amul/Salon/Nescafe commercial row"
+    },
+    {
+      "osmWayId": 742764914,
+      "name": "(unnamed)",
+      "buildingTag": "yes",
+      "centerXZ": [
+        363.54,
+        -459.77
+      ],
+      "sizeM": [
+        5.6,
+        18.8
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zoneNote": "MEDIUM — Unnamed small structures adjacent to Amul/Salon/Nescafe commercial row"
+    },
+    {
+      "osmWayId": 743234721,
+      "name": "Nescafe Coffee shop",
+      "buildingTag": "yes",
+      "centerXZ": [
+        340.61,
+        -460.83
+      ],
+      "sizeM": [
+        16.4,
+        19.6
+      ],
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "Nescafe Coffee shop",
+        "opening_hours": "24 hours"
+      },
+      "zoneNote": "CRITICAL — Real Nescafe Coffee shop building missed; schematic kiosk placed 179.1m away!"
+    },
+    {
+      "osmWayId": 1213984496,
+      "name": "Department of Computer Science and Electrical Engineering",
+      "buildingTag": "university",
+      "centerXZ": [
+        56.36,
+        -393.58
+      ],
+      "sizeM": [
+        84.9,
+        124.5
+      ],
+      "tags": {
+        "building": "university",
+        "name": "Department of Computer Science and Electrical Engineering"
+      },
+      "zoneNote": "OUT_OF_SCOPE_ADJACENT — Southern Academic Zone overlapping bbox margin"
+    }
+  ],
+  "outOfScopeResidentialReference": {
+    "osmWayId": 1213984936,
+    "name": "Married Student Housing (MSH)",
+    "centerXZ": [
+      222.82,
+      210.28
+    ],
+    "sizeM": [
+      74,
+      87.8
+    ],
+    "note": "Properly south of Sector 02 (belongs to southern residential/family housing zone)."
+  }
+}

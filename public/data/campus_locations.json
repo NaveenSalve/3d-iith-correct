@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "IITH-LOC-001",
+    "name": "Academic Block A",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742438559",
+    "floor": null,
+    "latitude": 17.594659,
+    "longitude": 78.123309,
+    "position": {
+      "x": -43.33,
+      "y": 0,
+      "z": -261.39
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742438559"
+  },
+  {
+    "id": "IITH-LOC-002",
+    "name": "Academic Block B",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742763190",
+    "floor": null,
+    "latitude": 17.595185,
+    "longitude": 78.122353,
+    "position": {
+      "x": -144.77,
+      "y": 0,
+      "z": -319.63
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742763190"
+  },
+  {
+    "id": "IITH-LOC-003",
+    "name": "Academic Block C",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742763191",
+    "floor": null,
+    "latitude": 17.595762,
+    "longitude": 78.123361,
+    "position": {
+      "x": -37.86,
+      "y": 0,
+      "z": -383.44
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742763191"
+  },
+  {
+    "id": "IITH-LOC-004",
+    "name": "C Block Annex",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742763192",
+    "floor": null,
+    "latitude": 17.595726,
+    "longitude": 78.12285,
+    "position": {
+      "x": -92.04,
+      "y": 0,
+      "z": -379.51
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742763192"
+  },
+  {
+    "id": "IITH-LOC-005",
+    "name": "Old Hostel Mess",
+    "category": "Dining",
+    "buildingId": "IITH-OSM-742763407",
+    "floor": null,
+    "latitude": 17.598333,
+    "longitude": 78.125659,
+    "position": {
+      "x": 206.01,
+      "y": 0,
+      "z": -668.02
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742763407"
+  },
+  {
+    "id": "IITH-LOC-006",
+    "name": "Girls Hostel Block J ( gargi )",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742763425",
+    "floor": null,
+    "latitude": 17.595849,
+    "longitude": 78.12581,
+    "position": {
+      "x": 222.11,
+      "y": 0,
+      "z": -393.08
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742763425"
+  },
+  {
+    "id": "IITH-LOC-007",
+    "name": "Girls Hostel Block I - maitreyi",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742763426",
+    "floor": null,
+    "latitude": 17.596219,
+    "longitude": 78.125712,
+    "position": {
+      "x": 211.67,
+      "y": 0,
+      "z": -434.02
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742763426"
+  },
+  {
+    "id": "IITH-LOC-008",
+    "name": "Aryabhatta Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764799",
+    "floor": null,
+    "latitude": 17.597639,
+    "longitude": 78.125492,
+    "position": {
+      "x": 188.32,
+      "y": 0,
+      "z": -591.27
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764799"
+  },
+  {
+    "id": "IITH-LOC-009",
+    "name": "Bhaskara Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764800",
+    "floor": null,
+    "latitude": 17.597736,
+    "longitude": 78.126046,
+    "position": {
+      "x": 247.15,
+      "y": 0,
+      "z": -601.96
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764800"
+  },
+  {
+    "id": "IITH-LOC-010",
+    "name": "HOSTEL BLOCK C",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764801",
+    "floor": null,
+    "latitude": 17.597653,
+    "longitude": 78.12651,
+    "position": {
+      "x": 296.34,
+      "y": 0,
+      "z": -592.82
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764801"
+  },
+  {
+    "id": "IITH-LOC-011",
+    "name": "HOSTEL BLOCK D",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764802",
+    "floor": null,
+    "latitude": 17.597754,
+    "longitude": 78.127016,
+    "position": {
+      "x": 350.07,
+      "y": 0,
+      "z": -603.96
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764802"
+  },
+  {
+    "id": "IITH-LOC-012",
+    "name": "Varahamihra Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764803",
+    "floor": null,
+    "latitude": 17.597199,
+    "longitude": 78.125636,
+    "position": {
+      "x": 203.6,
+      "y": 0,
+      "z": -542.5
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764803"
+  },
+  {
+    "id": "IITH-LOC-013",
+    "name": "HOSTEL BLOCK G",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764804",
+    "floor": null,
+    "latitude": 17.597318,
+    "longitude": 78.126096,
+    "position": {
+      "x": 252.41,
+      "y": 0,
+      "z": -555.71
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764804"
+  },
+  {
+    "id": "IITH-LOC-014",
+    "name": "HOSTEL BLOCK F",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764805",
+    "floor": null,
+    "latitude": 17.597228,
+    "longitude": 78.126528,
+    "position": {
+      "x": 298.23,
+      "y": 0,
+      "z": -545.74
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764805"
+  },
+  {
+    "id": "IITH-LOC-015",
+    "name": "Kautilya Block",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-742764806",
+    "floor": null,
+    "latitude": 17.597261,
+    "longitude": 78.1271,
+    "position": {
+      "x": 358.91,
+      "y": 0,
+      "z": -549.33
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764806"
+  },
+  {
+    "id": "IITH-LOC-016",
+    "name": "TINKER'S LAB",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742764807",
+    "floor": null,
+    "latitude": 17.597467,
+    "longitude": 78.125809,
+    "position": {
+      "x": 221.97,
+      "y": 0,
+      "z": -572.2
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764807"
+  },
+  {
+    "id": "IITH-LOC-017",
+    "name": "RECREATION ROOM",
+    "category": "Sports",
+    "buildingId": "IITH-OSM-742764808",
+    "floor": null,
+    "latitude": 17.597658,
+    "longitude": 78.125763,
+    "position": {
+      "x": 217.06,
+      "y": 0,
+      "z": -593.28
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764808"
+  },
+  {
+    "id": "IITH-LOC-018",
+    "name": "OLD GYM",
+    "category": "Sports",
+    "buildingId": "IITH-OSM-742764810",
+    "floor": null,
+    "latitude": 17.597284,
+    "longitude": 78.126858,
+    "position": {
+      "x": 333.32,
+      "y": 0,
+      "z": -551.9
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742764810"
+  },
+  {
+    "id": "IITH-LOC-019",
+    "name": "Campus Structure 19",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742764913",
+    "floor": null,
+    "latitude": 17.596412,
+    "longitude": 78.127086,
+    "position": {
+      "x": 357.51,
+      "y": 0,
+      "z": -455.4
+    },
+    "verificationStatus": "PENDING_VERIFICATION",
+    "entranceNodeId": "ENT-IITH-OSM-742764913"
+  },
+  {
+    "id": "IITH-LOC-020",
+    "name": "Campus Structure 20",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-742764914",
+    "floor": null,
+    "latitude": 17.596411,
+    "longitude": 78.127149,
+    "position": {
+      "x": 364.1,
+      "y": 0,
+      "z": -455.25
+    },
+    "verificationStatus": "PENDING_VERIFICATION",
+    "entranceNodeId": "ENT-IITH-OSM-742764914"
+  },
+  {
+    "id": "IITH-LOC-021",
+    "name": "FACULTY TOWER",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-742765533",
+    "floor": null,
+    "latitude": 17.584847,
+    "longitude": 78.121065,
+    "position": {
+      "x": -281.45,
+      "y": 0,
+      "z": 824.59
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742765533"
+  },
+  {
+    "id": "IITH-LOC-022",
+    "name": "FACULTY TOWER",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-742765534",
+    "floor": null,
+    "latitude": 17.58495,
+    "longitude": 78.121366,
+    "position": {
+      "x": -249.47,
+      "y": 0,
+      "z": 813.16
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742765534"
+  },
+  {
+    "id": "IITH-LOC-023",
+    "name": "FACULTY TOWER",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-742765715",
+    "floor": null,
+    "latitude": 17.584732,
+    "longitude": 78.121588,
+    "position": {
+      "x": -225.95,
+      "y": 0,
+      "z": 837.3
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742765715"
+  },
+  {
+    "id": "IITH-LOC-024",
+    "name": "FACULTY TOWER",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-742766565",
+    "floor": null,
+    "latitude": 17.585378,
+    "longitude": 78.118956,
+    "position": {
+      "x": -505.26,
+      "y": 0,
+      "z": 765.87
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-742766565"
+  },
+  {
+    "id": "IITH-LOC-025",
+    "name": "Staff / Faculty Apartment (742767992)",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-742767992",
+    "floor": null,
+    "latitude": 17.584812,
+    "longitude": 78.118876,
+    "position": {
+      "x": -513.7,
+      "y": 0,
+      "z": 828.43
+    },
+    "verificationStatus": "PENDING_VERIFICATION",
+    "entranceNodeId": "ENT-IITH-OSM-742767992"
+  },
+  {
+    "id": "IITH-LOC-026",
+    "name": "Staff / Faculty Apartment (742767993)",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-742767993",
+    "floor": null,
+    "latitude": 17.584754,
+    "longitude": 78.119508,
+    "position": {
+      "x": -446.71,
+      "y": 0,
+      "z": 834.91
+    },
+    "verificationStatus": "PENDING_VERIFICATION",
+    "entranceNodeId": "ENT-IITH-OSM-742767993"
+  },
+  {
+    "id": "IITH-LOC-027",
+    "name": "Nescafe Coffee shop",
+    "category": "Dining",
+    "buildingId": "IITH-OSM-743234721",
+    "floor": null,
+    "latitude": 17.596419,
+    "longitude": 78.126943,
+    "position": {
+      "x": 342.25,
+      "y": 0,
+      "z": -456.24
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-743234721"
+  },
+  {
+    "id": "IITH-LOC-028",
+    "name": "Ramanuja Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1021365358",
+    "floor": null,
+    "latitude": 17.59896,
+    "longitude": 78.126478,
+    "position": {
+      "x": 292.91,
+      "y": 0,
+      "z": -737.4
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1021365358"
+  },
+  {
+    "id": "IITH-LOC-029",
+    "name": "Gym and Fitness",
+    "category": "Sports",
+    "buildingId": "IITH-OSM-1021365359",
+    "floor": null,
+    "latitude": 17.599921,
+    "longitude": 78.1255,
+    "position": {
+      "x": 189.13,
+      "y": 0,
+      "z": -843.82
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1021365359"
+  },
+  {
+    "id": "IITH-LOC-030",
+    "name": "Kapila Block",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1021365360",
+    "floor": null,
+    "latitude": 17.600092,
+    "longitude": 78.125889,
+    "position": {
+      "x": 230.41,
+      "y": 0,
+      "z": -862.73
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1021365360"
+  },
+  {
+    "id": "IITH-LOC-031",
+    "name": "FT",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-1021431279",
+    "floor": null,
+    "latitude": 17.585342,
+    "longitude": 78.119694,
+    "position": {
+      "x": -426.98,
+      "y": 0,
+      "z": 769.79
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1021431279"
+  },
+  {
+    "id": "IITH-LOC-032",
+    "name": "MSME Building",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1021431280",
+    "floor": null,
+    "latitude": 17.593184,
+    "longitude": 78.12349,
+    "position": {
+      "x": -24.15,
+      "y": 0,
+      "z": -98.18
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1021431280"
+  },
+  {
+    "id": "IITH-LOC-033",
+    "name": "BioMed Building",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1078115928",
+    "floor": null,
+    "latitude": 17.593559,
+    "longitude": 78.122534,
+    "position": {
+      "x": -125.52,
+      "y": 0,
+      "z": -139.7
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1078115928"
+  },
+  {
+    "id": "IITH-LOC-034",
+    "name": "Chemistry Department Building",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1110938612",
+    "floor": null,
+    "latitude": 17.593878,
+    "longitude": 78.123286,
+    "position": {
+      "x": -45.8,
+      "y": 0,
+      "z": -174.96
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1110938612"
+  },
+  {
+    "id": "IITH-LOC-035",
+    "name": "Research Complex",
+    "category": "Research",
+    "buildingId": "IITH-OSM-1110938613",
+    "floor": null,
+    "latitude": 17.594561,
+    "longitude": 78.124263,
+    "position": {
+      "x": 57.94,
+      "y": 0,
+      "z": -250.51
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1110938613"
+  },
+  {
+    "id": "IITH-LOC-036",
+    "name": "Technology Research Park (TRP)",
+    "category": "Research",
+    "buildingId": "IITH-OSM-1110938615",
+    "floor": null,
+    "latitude": 17.588982,
+    "longitude": 78.120027,
+    "position": {
+      "x": -391.62,
+      "y": 0,
+      "z": 366.9
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1110938615"
+  },
+  {
+    "id": "IITH-LOC-037",
+    "name": "Technology Incubation Park (TIP)",
+    "category": "Research",
+    "buildingId": "IITH-OSM-1110938616",
+    "floor": null,
+    "latitude": 17.589044,
+    "longitude": 78.121747,
+    "position": {
+      "x": -209.06,
+      "y": 0,
+      "z": 360.13
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1110938616"
+  },
+  {
+    "id": "IITH-LOC-038",
+    "name": "Department of Computer Science and Electrical Engineering",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1213984496",
+    "floor": null,
+    "latitude": 17.595723,
+    "longitude": 78.124328,
+    "position": {
+      "x": 64.84,
+      "y": 0,
+      "z": -379.16
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1213984496"
+  },
+  {
+    "id": "IITH-LOC-039",
+    "name": "Workshop Shed Labs",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1213984934",
+    "floor": null,
+    "latitude": 17.595931,
+    "longitude": 78.120856,
+    "position": {
+      "x": -303.66,
+      "y": 0,
+      "z": -402.23
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1213984934"
+  },
+  {
+    "id": "IITH-LOC-040",
+    "name": "International Guest House",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-1213984935",
+    "floor": null,
+    "latitude": 17.586922,
+    "longitude": 78.118743,
+    "position": {
+      "x": -527.84,
+      "y": 0,
+      "z": 594.95
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1213984935"
+  },
+  {
+    "id": "IITH-LOC-041",
+    "name": "Married Student Housing (MSH)",
+    "category": "Residential",
+    "buildingId": "IITH-OSM-1213984936",
+    "floor": null,
+    "latitude": 17.59033,
+    "longitude": 78.125873,
+    "position": {
+      "x": 228.78,
+      "y": 0,
+      "z": 217.73
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1213984936"
+  },
+  {
+    "id": "IITH-LOC-042",
+    "name": "IITH Hospital",
+    "category": "Admin",
+    "buildingId": "IITH-OSM-1213984937",
+    "floor": null,
+    "latitude": 17.587518,
+    "longitude": 78.124069,
+    "position": {
+      "x": 37.33,
+      "y": 0,
+      "z": 528.98
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1213984937"
+  },
+  {
+    "id": "IITH-LOC-043",
+    "name": "New Hostel Mess",
+    "category": "Dining",
+    "buildingId": "IITH-OSM-1214028278",
+    "floor": null,
+    "latitude": 17.597892,
+    "longitude": 78.122735,
+    "position": {
+      "x": -104.25,
+      "y": 0,
+      "z": -619.27
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1214028278"
+  },
+  {
+    "id": "IITH-LOC-044",
+    "name": "Convention Center",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1217761063",
+    "floor": null,
+    "latitude": 17.587779,
+    "longitude": 78.119931,
+    "position": {
+      "x": -401.75,
+      "y": 0,
+      "z": 500.08
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1217761063"
+  },
+  {
+    "id": "IITH-LOC-045",
+    "name": "Sports and Cultural Complex",
+    "category": "Sports",
+    "buildingId": "IITH-OSM-1242150847",
+    "floor": null,
+    "latitude": 17.601908,
+    "longitude": 78.123658,
+    "position": {
+      "x": -6.34,
+      "y": 0,
+      "z": -1063.74
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1242150847"
+  },
+  {
+    "id": "IITH-LOC-046",
+    "name": "Administrative Block",
+    "category": "Admin",
+    "buildingId": "IITH-OSM-1249792332",
+    "floor": null,
+    "latitude": 17.591579,
+    "longitude": 78.124546,
+    "position": {
+      "x": 87.98,
+      "y": 0,
+      "z": 79.49
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1249792332"
+  },
+  {
+    "id": "IITH-LOC-047",
+    "name": "Knowledge Research Centre",
+    "category": "Library",
+    "buildingId": "IITH-OSM-1249792333",
+    "floor": null,
+    "latitude": 17.592282,
+    "longitude": 78.124483,
+    "position": {
+      "x": 81.23,
+      "y": 0,
+      "z": 1.71
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1249792333"
+  },
+  {
+    "id": "IITH-LOC-048",
+    "name": "Lecture Hall Complex",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1249792334",
+    "floor": null,
+    "latitude": 17.592549,
+    "longitude": 78.122985,
+    "position": {
+      "x": -77.71,
+      "y": 0,
+      "z": -27.81
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1249792334"
+  },
+  {
+    "id": "IITH-LOC-049",
+    "name": "Department of Design",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1252801129",
+    "floor": null,
+    "latitude": 17.591676,
+    "longitude": 78.123515,
+    "position": {
+      "x": -21.45,
+      "y": 0,
+      "z": 68.78
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1252801129"
+  },
+  {
+    "id": "IITH-LOC-050",
+    "name": "Department of Mathematics, Physics & Liberal Arts",
+    "category": "Academic",
+    "buildingId": "IITH-OSM-1270800308",
+    "floor": null,
+    "latitude": 17.593317,
+    "longitude": 78.124367,
+    "position": {
+      "x": 68.96,
+      "y": 0,
+      "z": -112.83
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270800308"
+  },
+  {
+    "id": "IITH-LOC-051",
+    "name": "Vishveshwaraiah Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804253",
+    "floor": null,
+    "latitude": 17.59851,
+    "longitude": 78.12268,
+    "position": {
+      "x": -110.05,
+      "y": 0,
+      "z": -687.58
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804253"
+  },
+  {
+    "id": "IITH-LOC-052",
+    "name": "Bhabha Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804254",
+    "floor": null,
+    "latitude": 17.598508,
+    "longitude": 78.12334,
+    "position": {
+      "x": -40.01,
+      "y": 0,
+      "z": -687.39
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804254"
+  },
+  {
+    "id": "IITH-LOC-053",
+    "name": "Sarabhai Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804255",
+    "floor": null,
+    "latitude": 17.598854,
+    "longitude": 78.123013,
+    "position": {
+      "x": -74.75,
+      "y": 0,
+      "z": -725.66
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804255"
+  },
+  {
+    "id": "IITH-LOC-054",
+    "name": "Kalam Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804256",
+    "floor": null,
+    "latitude": 17.599011,
+    "longitude": 78.123522,
+    "position": {
+      "x": -20.71,
+      "y": 0,
+      "z": -743.08
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804256"
+  },
+  {
+    "id": "IITH-LOC-055",
+    "name": "Raman Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804257",
+    "floor": null,
+    "latitude": 17.59947,
+    "longitude": 78.123385,
+    "position": {
+      "x": -35.23,
+      "y": 0,
+      "z": -793.83
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804257"
+  },
+  {
+    "id": "IITH-LOC-056",
+    "name": "Ramanuja Hostel",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804258",
+    "floor": null,
+    "latitude": 17.599431,
+    "longitude": 78.122928,
+    "position": {
+      "x": -83.77,
+      "y": 0,
+      "z": -789.51
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804258"
+  },
+  {
+    "id": "IITH-LOC-057",
+    "name": "New Hostel 1",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804259",
+    "floor": null,
+    "latitude": 17.598996,
+    "longitude": 78.122596,
+    "position": {
+      "x": -118.94,
+      "y": 0,
+      "z": -741.37
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804259"
+  },
+  {
+    "id": "IITH-LOC-058",
+    "name": "New Hostel 2",
+    "category": "Hostel",
+    "buildingId": "IITH-OSM-1270804260",
+    "floor": null,
+    "latitude": 17.59859,
+    "longitude": 78.122225,
+    "position": {
+      "x": -158.33,
+      "y": 0,
+      "z": -696.51
+    },
+    "verificationStatus": "OSM_FOOTPRINT_VERIFIED",
+    "entranceNodeId": "ENT-IITH-OSM-1270804260"
+  },
+  {
+    "id": "IITH-LOC-059",
+    "name": "Main Gate (NH-65 Entrance)",
+    "category": "Gate",
+    "buildingId": "IITH-NODE-GATE",
+    "floor": null,
+    "latitude": 17.58123,
+    "longitude": 78.120841,
+    "position": {
+      "x": -305.21,
+      "y": 0,
+      "z": 1224.93
+    },
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "entranceNodeId": "ENT-IITH-NODE-GATE"
+  },
+  {
+    "id": "IITH-LOC-060",
+    "name": "Isthara Food Court (Isthara Circle)",
+    "category": "Dining",
+    "buildingId": "IITH-NODE-ISTHARA",
+    "floor": null,
+    "latitude": 17.589095,
+    "longitude": 78.120385,
+    "position": {
+      "x": -353.6,
+      "y": 0,
+      "z": 354.43
+    },
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "entranceNodeId": "ENT-IITH-NODE-ISTHARA"
+  },
+  {
+    "id": "IITH-LOC-061",
+    "name": "Hostel Circle",
+    "category": "Admin",
+    "buildingId": "IITH-NODE-HOSTEL-CIRCLE",
+    "floor": null,
+    "latitude": 17.596785,
+    "longitude": 78.125434,
+    "position": {
+      "x": 182.17,
+      "y": 0,
+      "z": -496.7
+    },
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "entranceNodeId": "ENT-IITH-NODE-HOSTEL-CIRCLE"
+  },
+  {
+    "id": "IITH-LOC-062",
+    "name": "TiHAN Autonomous Navigation Testbed",
+    "category": "Research",
+    "buildingId": "IITH-NODE-TIHAN",
+    "floor": null,
+    "latitude": 17.601393,
+    "longitude": 78.126522,
+    "position": {
+      "x": 297.62,
+      "y": 0,
+      "z": -1006.71
+    },
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "entranceNodeId": "ENT-IITH-NODE-TIHAN"
+  },
+  {
+    "id": "IITH-LOC-063",
+    "name": "Staff Tower & Faculty Plaza",
+    "category": "Residential",
+    "buildingId": "IITH-NODE-STAFF-STOP",
+    "floor": null,
+    "latitude": 17.584857,
+    "longitude": 78.120239,
+    "position": {
+      "x": -369.1,
+      "y": 0,
+      "z": 823.49
+    },
+    "verificationStatus": "OSM_NODE_REFERENCE",
+    "entranceNodeId": "ENT-IITH-NODE-STAFF-STOP"
+  },
+  {
+    "id": "IITH-LOC-064",
+    "name": "Dr. BVR Mohan Reddy School / IITH Tower Zone",
+    "category": "Academic",
+    "buildingId": "IITH-NODE-BVR",
+    "floor": null,
+    "latitude": 17.589713,
+    "longitude": 78.124092,
+    "position": {
+      "x": 39.76,
+      "y": 0,
+      "z": 286.03
+    },
+    "verificationStatus": "PENDING_VERIFICATION",
+    "entranceNodeId": "ENT-IITH-NODE-BVR"
+  }
+]

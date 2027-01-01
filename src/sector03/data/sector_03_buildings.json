@@ -1,0 +1,590 @@
+{
+  "sector": "Sector 03",
+  "buildings": [
+    {
+      "id": "IITH-OSM-1242150847",
+      "osmId": "way/1242150847",
+      "name": "Sports and Cultural Complex (SNCC)",
+      "shortName": "SNCC",
+      "subzone": "SPORTS_SNCC",
+      "category": "sports_complex",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": -9.73,
+        "y": 0,
+        "z": -1076.64
+      },
+      "latLon": {
+        "lat": 17.602025,
+        "lon": 78.123626
+      },
+      "dimensions": {
+        "width": 157.87,
+        "depth": 159.22,
+        "height": 15.5
+      },
+      "areaM2": 19292.6,
+      "footprint": [
+        {
+          "x": -88.66,
+          "z": -1156.25
+        },
+        {
+          "x": -84.11,
+          "z": -1028.73
+        },
+        {
+          "x": -63.62,
+          "z": -1027.21
+        },
+        {
+          "x": -60.58,
+          "z": -997.03
+        },
+        {
+          "x": 41.88,
+          "z": -998.54
+        },
+        {
+          "x": 41.13,
+          "z": -1034.76
+        },
+        {
+          "x": 69.21,
+          "z": -1037.78
+        },
+        {
+          "x": 67.33,
+          "z": -1100.55
+        },
+        {
+          "x": 7.82,
+          "z": -1102.12
+        },
+        {
+          "x": 6.2,
+          "z": -1154.4
+        }
+      ],
+      "source": "OSM way/1242150847 + ArchDaily 1039548 (U. Tokyo / Nihon Sekkei / APL)",
+      "notes": "Three indoor gymnasium wings + cultural activity building with Jor-Bangla inspired folded-plate concrete roofs (~30,881 m² reported built-up area, 49-56 m clear spans).",
+      "entranceNodeId": "S03-ENT-SNCC-SOUTH"
+    },
+    {
+      "id": "IITH-S03-SNCC-GYM-1",
+      "osmId": "way/1242150847",
+      "name": "SNCC Indoor Gymnasium 1 (West Arena)",
+      "shortName": "Gym 1",
+      "subzone": "SPORTS_SNCC",
+      "category": "indoor_gymnasium",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": -41,
+        "y": 0,
+        "z": -1126
+      },
+      "latLon": {
+        "lat": 17.602471,
+        "lon": 78.123331
+      },
+      "dimensions": {
+        "width": 58,
+        "depth": 46,
+        "height": 14.5
+      },
+      "areaM2": 2668,
+      "footprint": [
+        {
+          "x": -70,
+          "z": -1149
+        },
+        {
+          "x": -12,
+          "z": -1149
+        },
+        {
+          "x": -12,
+          "z": -1103
+        },
+        {
+          "x": -70,
+          "z": -1103
+        }
+      ],
+      "source": "ArchDaily 1039548 subdivision within OSM way/1242150847",
+      "notes": "Sub-wing inside SNCC polygon. Houses indoor multi-purpose court / badminton / basketball.",
+      "entranceNodeId": "S03-ENT-SNCC-WEST",
+      "parentBuildingId": "IITH-OSM-1242150847"
+    },
+    {
+      "id": "IITH-S03-SNCC-GYM-2",
+      "osmId": "way/1242150847",
+      "name": "SNCC Indoor Gymnasium 2 (Central Arena)",
+      "shortName": "Gym 2",
+      "subzone": "SPORTS_SNCC",
+      "category": "indoor_gymnasium",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": -41,
+        "y": 0,
+        "z": -1064
+      },
+      "latLon": {
+        "lat": 17.601911,
+        "lon": 78.123331
+      },
+      "dimensions": {
+        "width": 58,
+        "depth": 46,
+        "height": 15.5
+      },
+      "areaM2": 2668,
+      "footprint": [
+        {
+          "x": -70,
+          "z": -1087
+        },
+        {
+          "x": -12,
+          "z": -1087
+        },
+        {
+          "x": -12,
+          "z": -1041
+        },
+        {
+          "x": -70,
+          "z": -1041
+        }
+      ],
+      "source": "ArchDaily 1039548 subdivision within OSM way/1242150847",
+      "notes": "Sub-wing inside SNCC polygon. Folded-plate concrete roof hall; houses indoor squash & badminton courts.",
+      "entranceNodeId": "S03-ENT-SNCC-SOUTH",
+      "parentBuildingId": "IITH-OSM-1242150847"
+    },
+    {
+      "id": "IITH-S03-SNCC-GYM-3",
+      "osmId": "way/1242150847",
+      "name": "SNCC Indoor Gymnasium 3 (East Arena)",
+      "shortName": "Gym 3",
+      "subzone": "SPORTS_SNCC",
+      "category": "indoor_gymnasium",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 35,
+        "y": 0,
+        "z": -1068
+      },
+      "latLon": {
+        "lat": 17.601947,
+        "lon": 78.124047
+      },
+      "dimensions": {
+        "width": 52,
+        "depth": 48,
+        "height": 14.2
+      },
+      "areaM2": 2496,
+      "footprint": [
+        {
+          "x": 9,
+          "z": -1092
+        },
+        {
+          "x": 61,
+          "z": -1092
+        },
+        {
+          "x": 61,
+          "z": -1044
+        },
+        {
+          "x": 9,
+          "z": -1044
+        }
+      ],
+      "source": "ArchDaily 1039548 subdivision within OSM way/1242150847",
+      "notes": "Sub-wing inside SNCC polygon facing OAT plaza; houses table tennis, indoor fitness & martial arts.",
+      "entranceNodeId": "S03-ENT-SNCC-EAST",
+      "parentBuildingId": "IITH-OSM-1242150847"
+    },
+    {
+      "id": "IITH-S03-SNCC-CULTURAL",
+      "osmId": "way/1242150847",
+      "name": "SNCC Cultural Activity Building",
+      "shortName": "Cultural Bldg",
+      "subzone": "SPORTS_SNCC",
+      "category": "cultural_building",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": -12,
+        "y": 0,
+        "z": -1016
+      },
+      "latLon": {
+        "lat": 17.601477,
+        "lon": 78.123604
+      },
+      "dimensions": {
+        "width": 82,
+        "depth": 28,
+        "height": 11.4
+      },
+      "areaM2": 2296,
+      "footprint": [
+        {
+          "x": -53,
+          "z": -1030
+        },
+        {
+          "x": 29,
+          "z": -1030
+        },
+        {
+          "x": 29,
+          "z": -1002
+        },
+        {
+          "x": -53,
+          "z": -1002
+        }
+      ],
+      "source": "ArchDaily 1039548 subdivision within OSM way/1242150847",
+      "notes": "South wing of SNCC dedicated to cultural clubs, music, dance, drama, and student recreation spaces.",
+      "entranceNodeId": "S03-ENT-SNCC-SOUTH",
+      "parentBuildingId": "IITH-OSM-1242150847"
+    },
+    {
+      "id": "IITH-S03-POOL-01",
+      "osmId": null,
+      "name": "SNCC Swimming Pool Complex",
+      "shortName": "Swimming Pool",
+      "subzone": "SPORTS_SNCC",
+      "category": "swimming_pool",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 36,
+        "y": 0,
+        "z": -1134
+      },
+      "latLon": {
+        "lat": 17.602543,
+        "lon": 78.124057
+      },
+      "dimensions": {
+        "width": 52,
+        "depth": 27,
+        "height": 1.8
+      },
+      "areaM2": 1404,
+      "footprint": [
+        {
+          "x": 10,
+          "z": -1147.5
+        },
+        {
+          "x": 62,
+          "z": -1147.5
+        },
+        {
+          "x": 62,
+          "z": -1120.5
+        },
+        {
+          "x": 10,
+          "z": -1120.5
+        }
+      ],
+      "source": "sports.iith.ac.in + ArchDaily 1039548 (no standalone OSM polygon; placed in open NE notch of SNCC enclave)",
+      "notes": "8-lane 50×25 m competition-style aquatic basin with surrounding tiled deck and safety perimeter; exact OSM polygon not separately tagged.",
+      "entranceNodeId": "S03-ENT-POOL"
+    },
+    {
+      "id": "IITH-OSM-1242150846",
+      "osmId": "way/1242150846",
+      "name": "Open Amphitheatre, SNCC (OAT)",
+      "shortName": "OAT / Amphitheatre",
+      "subzone": "SPORTS_SNCC",
+      "category": "amphitheatre",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": 120.88,
+        "y": 0,
+        "z": -1052.9
+      },
+      "latLon": {
+        "lat": 17.60181,
+        "lon": 78.124856
+      },
+      "dimensions": {
+        "width": 81.31,
+        "depth": 80.88,
+        "height": 6.5
+      },
+      "areaM2": 5105.9,
+      "footprint": [
+        {
+          "x": 149.84,
+          "z": -1024.14
+        },
+        {
+          "x": 157.79,
+          "z": -1035.34
+        },
+        {
+          "x": 161.54,
+          "z": -1048.53
+        },
+        {
+          "x": 160.65,
+          "z": -1062.21
+        },
+        {
+          "x": 155.22,
+          "z": -1074.81
+        },
+        {
+          "x": 145.89,
+          "z": -1084.9
+        },
+        {
+          "x": 133.7,
+          "z": -1091.33
+        },
+        {
+          "x": 120.07,
+          "z": -1093.34
+        },
+        {
+          "x": 107.17,
+          "z": -1090.97
+        },
+        {
+          "x": 95.7,
+          "z": -1084.65
+        },
+        {
+          "x": 86.84,
+          "z": -1075.05
+        },
+        {
+          "x": 81.51,
+          "z": -1063.14
+        },
+        {
+          "x": 80.23,
+          "z": -1050.17
+        },
+        {
+          "x": 83.17,
+          "z": -1037.46
+        },
+        {
+          "x": 90.02,
+          "z": -1026.34
+        },
+        {
+          "x": 100.05,
+          "z": -1017.95
+        },
+        {
+          "x": 112.25,
+          "z": -1013.15
+        },
+        {
+          "x": 125.34,
+          "z": -1012.46
+        },
+        {
+          "x": 138.6,
+          "z": -1016.21
+        }
+      ],
+      "source": "OSM way/1242150846 (20-vertex circular bowl)",
+      "notes": "Tiered curved open-air amphitheatre with west-facing stage between SNCC and the 400 m Athletics Track.",
+      "entranceNodeId": "S03-ENT-OAT"
+    },
+    {
+      "id": "IITH-OSM-1110938615",
+      "osmId": "way/1110938615",
+      "name": "Technology Research Park (TRP)",
+      "shortName": "TRP",
+      "subzone": "RESEARCH_TRP",
+      "category": "research_park",
+      "verificationStatus": "VERIFIED",
+      "position": {
+        "x": -391.78,
+        "y": 0,
+        "z": 366.31
+      },
+      "latLon": {
+        "lat": 17.588988,
+        "lon": 78.120025
+      },
+      "dimensions": {
+        "width": 107.99,
+        "depth": 70.35,
+        "height": 22
+      },
+      "areaM2": 7400.7,
+      "footprint": [
+        {
+          "x": -445.78,
+          "z": 333.6
+        },
+        {
+          "x": -444.6,
+          "z": 401.4
+        },
+        {
+          "x": -338.32,
+          "z": 401.48
+        },
+        {
+          "x": -337.79,
+          "z": 331.13
+        }
+      ],
+      "source": "OSM way/1110938615 + trp.iith.ac.in (May 2024 brochure & project profile)",
+      "notes": "150,000 sq.ft research park with interconnected tower & square lab blocks, cantilevered slabs (0.6-1.5m), exposed concrete + glazing, and courtyard tensile canopies. Metadata discrepancy logged: earlier official profile lists 16 dry + 16 wet labs; user brief lists 27 dry + 20 wet labs, 2 seminar rooms, 2 admin offices, 15 conference rooms.",
+      "entranceNodeId": "S03-ENT-TRP-EAST"
+    },
+    {
+      "id": "IITH-S03-TIHAN-MAIN",
+      "osmId": null,
+      "name": "TiHAN Main Building & Control Hub",
+      "shortName": "TiHAN Main",
+      "subzone": "RESEARCH_TIHAN",
+      "category": "tihan_building",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 236,
+        "y": 0,
+        "z": -935
+      },
+      "latLon": {
+        "lat": 17.600745,
+        "lon": 78.125941
+      },
+      "dimensions": {
+        "width": 36,
+        "depth": 22,
+        "height": 10.5
+      },
+      "areaM2": 792,
+      "footprint": [
+        {
+          "x": 218,
+          "z": -946
+        },
+        {
+          "x": 254,
+          "z": -946
+        },
+        {
+          "x": 254,
+          "z": -924
+        },
+        {
+          "x": 218,
+          "z": -924
+        }
+      ],
+      "source": "tihan.iith.ac.in/infrastructure.html (placed beside OSM TiHAN way/1468710404 access road; no standalone building polygon in OSM)",
+      "notes": "Administrative & research hub housing Maker & Mobility Lab, Edge Cloud Lab, and C-V2X operations metadata POIs.",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE"
+    },
+    {
+      "id": "IITH-S03-TIHAN-HANGAR",
+      "osmId": null,
+      "name": "TiHAN UAV & Autonomous Vehicle Hangar",
+      "shortName": "TiHAN Hangar",
+      "subzone": "RESEARCH_TIHAN",
+      "category": "tihan_hangar",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 412,
+        "y": 0,
+        "z": -1042
+      },
+      "latLon": {
+        "lat": 17.601712,
+        "lon": 78.1276
+      },
+      "dimensions": {
+        "width": 42,
+        "depth": 30,
+        "height": 12
+      },
+      "areaM2": 1260,
+      "footprint": [
+        {
+          "x": 391,
+          "z": -1057
+        },
+        {
+          "x": 433,
+          "z": -1057
+        },
+        {
+          "x": 433,
+          "z": -1027
+        },
+        {
+          "x": 391,
+          "z": -1027
+        }
+      ],
+      "source": "tihan.iith.ac.in/images/Hanger1.jpg (architectural typology); exact building footprint not separately tagged in OSM",
+      "notes": "Clear-span steel-framed hangar bay with sliding blast doors, industrial floor slab, and UAV integration apron east of the 3-lane proving track.",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE",
+      "restricted": true
+    },
+    {
+      "id": "IITH-S03-TIHAN-GCS",
+      "osmId": null,
+      "name": "TiHAN Ground Control Station (GCS)",
+      "shortName": "TiHAN GCS",
+      "subzone": "RESEARCH_TIHAN",
+      "category": "tihan_gcs",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "position": {
+        "x": 408,
+        "y": 0,
+        "z": -1084
+      },
+      "latLon": {
+        "lat": 17.602091,
+        "lon": 78.127562
+      },
+      "dimensions": {
+        "width": 14,
+        "depth": 10,
+        "height": 7.2
+      },
+      "areaM2": 140,
+      "footprint": [
+        {
+          "x": 401,
+          "z": -1089
+        },
+        {
+          "x": 415,
+          "z": -1089
+        },
+        {
+          "x": 415,
+          "z": -1079
+        },
+        {
+          "x": 401,
+          "z": -1079
+        }
+      ],
+      "source": "tihan.iith.ac.in/infrastructure.html",
+      "notes": "Telemetry control tower and antenna mast overlooking drone landing pads and autonomous test loop.",
+      "entranceNodeId": "S03-ENT-TIHAN-GATE",
+      "restricted": true
+    }
+  ]
+}

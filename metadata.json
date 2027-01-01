@@ -1,0 +1,6 @@
+{
+  "name": "IIT Hyderabad Campus360",
+  "description": "Interactive 3D architectural digital twin of Indian Institute of Technology Hyderabad, Kandi, Sangareddy, Telangana with A* pedestrian navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

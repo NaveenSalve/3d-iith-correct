@@ -1,0 +1,212 @@
+{
+  "manifestVersion": "1.0.0",
+  "sector": "Sector 01 — Central Academic Core",
+  "institute": "Indian Institute of Technology Hyderabad (IITH), Kandi, Sangareddy, Telangana 502284",
+  "licensingPolicy": "Source catalog metadata only. No copyrighted architectural photographs are downloaded, bundled, or applied as 3D textures. All 3D PBR textures are procedurally generated on HTML5 Canvas.",
+  "missingSuppliedArchives": [
+    "IITH_Campus360_Buildings.glb (not present in workspace)",
+    "IITH_Campus360_First_Asset_Collection.zip (not present in workspace)"
+  ],
+  "buildings": [
+    {
+      "id": "IITH-AC-001",
+      "name": "Admin Block / Hall of Fame",
+      "osmWayId": 1249792332,
+      "status": "PARTIALLY_VERIFIED",
+      "references": [
+        {
+          "refId": "ADM-01",
+          "type": "official_visitor_page",
+          "title": "IIT Hyderabad Official Campus Visit & Hall of Fame Tour Information",
+          "url": "https://www.iith.ac.in/visit/",
+          "credit": "Indian Institute of Technology Hyderabad",
+          "licenseStatus": "Official reference link only (do not redistribute photos)",
+          "confidence": "HIGH",
+          "notes": "Confirms Administrative Block / Hall of Fame as official tour starting point."
+        },
+        {
+          "refId": "ADM-02",
+          "type": "official_brochure",
+          "title": "IIT Hyderabad Official Brochure 2026",
+          "url": "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+          "credit": "Public Relations, IIT Hyderabad",
+          "licenseStatus": "Reference link only",
+          "confidence": "MEDIUM",
+          "notes": "Overview imagery and campus identity context; individual rear elevation details remain unverified."
+        },
+        {
+          "refId": "ADM-03",
+          "type": "official_map_pdf",
+          "title": "How to Reach IIT Hyderabad (ICoRD'25 / Math Dept. PDF p.3)",
+          "url": "https://design.iith.ac.in/icord25/wp-content/uploads/2025/01/How-to-reach-IIT-Hyderabad.pdf#page=3",
+          "credit": "IIT Hyderabad",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH",
+          "notes": "Used for relative campus orientation cross-checking."
+        },
+        {
+          "refId": "ADM-04",
+          "type": "gis_footprint",
+          "title": "OpenStreetMap Way 1249792332 — Administrative Block",
+          "url": "https://www.openstreetmap.org/way/1249792332",
+          "credit": "© OpenStreetMap contributors",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH",
+          "notes": "12-vertex footprint (~58.2 m x 58.7 m, 1,724.2 sq.m) at 17.591579° N, 78.124546° E."
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-002",
+      "name": "Knowledge Resource Centre (KRC)",
+      "osmWayId": 1249792333,
+      "status": "VERIFIED",
+      "references": [
+        {
+          "refId": "KRC-01",
+          "type": "official_brochure",
+          "title": "IIT Hyderabad Brochure 2026 — KRC Architectural & GRIHA-4 Specs",
+          "url": "https://pr.iith.ac.in/reports/brochure/IITH%20Brochure%202026.pdf",
+          "credit": "Public Relations, IIT Hyderabad",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH",
+          "notes": "Documents G+3 structure, 9,325.61 sq.m built-up area, dry-stone cladding up to 11 m, central square surrounded by 4 hyperbolic paraboloid shell roofs, double-glazed performance facade, and GRIHA-4 rating."
+        },
+        {
+          "refId": "KRC-02",
+          "type": "official_portal",
+          "title": "IIT Hyderabad Knowledge Resource Centre (Library)",
+          "url": "https://library.iith.ac.in/",
+          "credit": "KRC, IIT Hyderabad",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH",
+          "notes": "Confirms relocation to current facility (March 27, 2024), atrium/reading hall, multimedia rooms, and tiered stacks."
+        },
+        {
+          "refId": "KRC-03",
+          "type": "gis_footprint",
+          "title": "OpenStreetMap Way 1249792333 — Knowledge Research Centre",
+          "url": "https://www.openstreetmap.org/way/1249792333",
+          "credit": "© OpenStreetMap contributors",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH",
+          "notes": "4-vertex square footprint (~61.55 m x 61.22 m, 3,565.3 sq.m) at 17.592282° N, 78.124483° E."
+        },
+        {
+          "refId": "KRC-04",
+          "type": "gis_node",
+          "title": "OpenStreetMap Node 11813562072 — KRC Food Court",
+          "url": "https://www.openstreetmap.org/node/11813562072",
+          "credit": "© OpenStreetMap contributors",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH",
+          "notes": "Verified adjacent amenity node at 17.592190° N, 78.124583° E."
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-003",
+      "name": "Lecture Hall Complex (LHC)",
+      "osmWayId": 1249792334,
+      "status": "VERIFIED",
+      "references": [
+        {
+          "refId": "LHC-01",
+          "type": "architect_monograph",
+          "title": "CCBA Designs — Lecture Hall Complex, IIT Hyderabad",
+          "url": "https://www.ccba.in/project/indian-institute-of-technology-%28iit%29",
+          "credit": "CCBA Designs (Prof. Christopher Charles Benninger)",
+          "licenseStatus": "Reference link only (do not extract/redistribute photos)",
+          "confidence": "HIGH",
+          "notes": "Primary architect record confirming 15 auditoria, sweeping curved white RC shear walls, open-air two-level central pedestrian street (~29 ft / 8.84 m wide), fluid ramps, and sculptural staircases."
+        },
+        {
+          "refId": "LHC-02",
+          "type": "architectural_press",
+          "title": "ArchDaily — Lecture Hall Complex, IIT Hyderabad / CCBA Designs (1027596)",
+          "url": "https://www.archdaily.com/1027596/lecture-hall-complex-iit-hyderabad-ccba-designs",
+          "credit": "Photographers: Ramprasad Akkisetti, Ashish Bhonde, Achyuth Rb, Venessa Thomas Image",
+          "licenseStatus": "Copyrighted editorial photography — cataloged as URL/credit only",
+          "confidence": "HIGH",
+          "notes": "Documents 15,763 sq.m built-up area, 12,050 sq.m site area, curved auditorium shells, and clerestory skylights."
+        },
+        {
+          "refId": "LHC-03",
+          "type": "gis_footprint",
+          "title": "OpenStreetMap Way 1249792334 — Lecture Hall Complex",
+          "url": "https://www.openstreetmap.org/way/1249792334",
+          "credit": "© OpenStreetMap contributors",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH",
+          "notes": "37-vertex curved footprint (~191.3 m x 76.3 m, 8,308.6 sq.m) at 17.592549° N, 78.122985° E."
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-004",
+      "name": "Department of Design (DoD)",
+      "osmWayId": 1252801129,
+      "status": "PARTIALLY_VERIFIED",
+      "references": [
+        {
+          "refId": "DOD-01",
+          "type": "official_department_page",
+          "title": "Department of Design — Facilities & Studios",
+          "url": "https://design.iith.ac.in/about/facilities/",
+          "credit": "Department of Design, IIT Hyderabad",
+          "licenseStatus": "Reference link only",
+          "confidence": "HIGH",
+          "notes": "Documents wood/metal workshops, photography/animation/clay studios, 3D printing lab, printing lab, and DIC."
+        },
+        {
+          "refId": "DOD-02",
+          "type": "official_department_page",
+          "title": "Department of Design — About",
+          "url": "https://code.design.iith.ac.in/about",
+          "credit": "Department of Design, IIT Hyderabad",
+          "licenseStatus": "Reference link only",
+          "confidence": "MEDIUM",
+          "notes": "Confirms Indo-Japanese campus architectural collaboration context and climate-responsive studio approach."
+        },
+        {
+          "refId": "DOD-03",
+          "type": "gis_footprint",
+          "title": "OpenStreetMap Way 1252801129 — Department of Design",
+          "url": "https://www.openstreetmap.org/way/1252801129",
+          "credit": "© OpenStreetMap contributors",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH",
+          "notes": "7-vertex stepped L-plan footprint (~95.4 m x 50.8 m, 4,104.5 sq.m, tagged building:levels=4) at 17.591676° N, 78.123515° E."
+        }
+      ]
+    },
+    {
+      "id": "IITH-AC-005",
+      "name": "Research Centre / Research Complex",
+      "osmWayId": 1110938613,
+      "status": "PENDING_VERIFICATION",
+      "references": [
+        {
+          "refId": "RES-01",
+          "type": "gis_footprint",
+          "title": "OpenStreetMap Way 1110938613 — Research Complex",
+          "url": "https://www.openstreetmap.org/way/1110938613",
+          "credit": "© OpenStreetMap contributors",
+          "licenseStatus": "ODbL 1.0",
+          "confidence": "HIGH",
+          "notes": "10-vertex faceted footprint (~54.3 m x 72.0 m, 3,103.6 sq.m) at 17.594589° N, 78.124260° E."
+        },
+        {
+          "refId": "RES-02",
+          "type": "verification_note",
+          "title": "Architectural Elevation Evidence Gap",
+          "url": "https://www.iith.ac.in/visit/",
+          "credit": "Internal audit record",
+          "licenseStatus": "N/A",
+          "confidence": "LOW",
+          "notes": "Insufficient multi-angle public exterior photographs verified to lock exact facade rhythm. Neutral footprint-accurate blockout retained with PENDING_VERIFICATION status."
+        }
+      ]
+    }
+  ]
+}

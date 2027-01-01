@@ -1,0 +1,112 @@
+{
+  "nodesTotal": 33,
+  "edgesTotal": 35,
+  "nodesInsideBuildingsOrPitches": 0,
+  "edgesCrossingBuildingsOrPitches": 0,
+  "restrictedTihanTracksExcluded": true,
+  "routesPassed": "8/8",
+  "allPassed": true,
+  "cases": [
+    {
+      "label": "SNCC → Swimming Pool",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 243,
+      "waypoints": 5,
+      "turnByTurnPreview": [
+        "Head east 87 m",
+        "Continue north 156 m to Swimming Pool Deck Entrance"
+      ],
+      "message": "Verified public exterior route (243 m, excludes TiHAN restricted tracks & sports pitches)."
+    },
+    {
+      "label": "SNCC → Amphitheatre (OAT)",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 133,
+      "waypoints": 3,
+      "turnByTurnPreview": [
+        "Head east 133 m to Open Amphitheatre (OAT) Entrance"
+      ],
+      "message": "Verified public exterior route (133 m, excludes TiHAN restricted tracks & sports pitches)."
+    },
+    {
+      "label": "Old Sports Ground → SNCC",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 789,
+      "waypoints": 10,
+      "turnByTurnPreview": [
+        "Head north 87 m",
+        "Continue north-west 126 m",
+        "Continue north 210 m",
+        "Continue west 124 m",
+        "Continue north 68 m",
+        "Continue west 174 m to SNCC Main South Entrance"
+      ],
+      "message": "Verified public exterior route (789 m, excludes TiHAN restricted tracks & sports pitches)."
+    },
+    {
+      "label": "TRP → SNCC",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 1435,
+      "waypoints": 7,
+      "turnByTurnPreview": [
+        "Head north 1051 m",
+        "Continue north-east 384 m to SNCC Main South Entrance"
+      ],
+      "message": "Verified public exterior route (1435 m, excludes TiHAN restricted tracks & sports pitches)."
+    },
+    {
+      "label": "TiHAN Gate → Main Campus Road",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 152,
+      "waypoints": 4,
+      "turnByTurnPreview": [
+        "Head west 28 m",
+        "Continue south 46 m",
+        "Continue east 78 m to Main Campus Road — TiHAN Turnoff"
+      ],
+      "message": "Verified public exterior route (152 m, excludes TiHAN restricted tracks & sports pitches)."
+    },
+    {
+      "label": "Main Campus Road → TRP Verified Entrance",
+      "expectedStatus": "RESOLVED",
+      "actualStatus": "RESOLVED",
+      "passed": true,
+      "distanceM": 48,
+      "waypoints": 2,
+      "turnByTurnPreview": [
+        "Head south 48 m to TRP Verified Research Entrance (East)"
+      ],
+      "message": "Verified public exterior route (48 m, excludes TiHAN restricted tracks & sports pitches)."
+    },
+    {
+      "label": "SNCC → TiHAN Test Track (must block RESTRICTED_ZONE)",
+      "expectedStatus": "RESTRICTED_ZONE",
+      "actualStatus": "RESTRICTED_ZONE",
+      "passed": true,
+      "distanceM": null,
+      "waypoints": 0,
+      "turnByTurnPreview": [],
+      "message": "TiHAN Autonomous Vehicle Test Track is inside a restricted TiHAN operational testbed; route to the TiHAN Public Entry Gate instead."
+    },
+    {
+      "label": "SNCC → Unmapped Building (must return INVALID_LOCATION)",
+      "expectedStatus": "INVALID_LOCATION",
+      "actualStatus": "INVALID_LOCATION",
+      "passed": true,
+      "distanceM": null,
+      "waypoints": 0,
+      "turnByTurnPreview": [],
+      "message": "Location \"NonExistentHall\" is not mapped in Sector 03 public routing (no fallback substituted)."
+    }
+  ]
+}
